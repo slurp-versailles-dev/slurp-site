@@ -61,12 +61,13 @@ window.SLURP_CONFIG = {
     couvertsMax: 6,          // au-delà : on invite à appeler (groupes / privatisation)
     delaiMinutes: 60,        // on ne peut pas réserver un créneau qui commence dans moins de X minutes
 
-    /* ZENCHEF : collez ici votre identifiant restaurant (le nombre après « rid= »
-       dans votre lien de réservation Zenchef). Dès qu'il est renseigné, le bouton
-       de réservation ouvre le module Zenchef avec les disponibilités en temps réel. */
-    zenchefRid: "",
+    /* ZENCHEF : identifiant restaurant, c'est la valeur de data-restaurant dans le
+       code du widget Zenchef (rpid_…). Tant qu'il est renseigné, le bouton de
+       réservation ouvre le module Zenchef avec les disponibilités en temps réel.
+       Videz-le ("") pour revenir aux demandes de réservation par e-mail. */
+    zenchefRid: "rpid_39W1JW80",
 
-    /* Tant que zenchefRid est vide, la demande est envoyée par e-mail :
+    /* Si zenchefRid est vide, la demande est envoyée par e-mail :
        - "mailto"    : ouvre la messagerie du client avec la demande pré-remplie
        - "formspree" : envoie la demande directement par e-mail via Formspree (renseigner formspreeId) */
     modeSecours: "mailto",

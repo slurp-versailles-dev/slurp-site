@@ -681,22 +681,6 @@ body::after {
 .booking__done p { max-width: 26rem; color: var(--ink-soft); }
 .booking__done button { margin-top: 1rem; font-weight: 600; color: var(--terracotta-ink); }
 
-/* Fenêtre Zenchef */
-.zc-modal { position: fixed; inset: 0; z-index: 220; display: grid; place-items: center; pointer-events: none; visibility: hidden; }
-.zc-modal.is-open { pointer-events: auto; visibility: visible; }
-.zc-modal__backdrop { position: absolute; inset: 0; background: rgba(46, 44, 29, .5); backdrop-filter: blur(6px); opacity: 0; transition: opacity .5s; }
-.zc-modal.is-open .zc-modal__backdrop { opacity: 1; }
-.zc-modal__panel {
-  position: relative; width: min(520px, 94vw); height: min(780px, 90svh);
-  border-radius: 1.8rem; overflow: hidden; background: var(--creme);
-  transform: translateY(40px) scale(.96); opacity: 0;
-  transition: transform .6s var(--ease-out), opacity .4s;
-}
-.zc-modal.is-open .zc-modal__panel { transform: none; opacity: 1; }
-.zc-modal__panel iframe { width: 100%; height: 100%; border: 0; }
-.zc-modal__close { position: absolute; top: .8rem; right: .8rem; z-index: 2; display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: var(--sousbois); color: var(--creme); transition: transform .5s var(--ease-out); }
-.zc-modal__close:hover { transform: rotate(90deg); }
-.zc-modal__close svg { width: 1.1rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
 
 /* ==========================================================================
    Infos pratiques

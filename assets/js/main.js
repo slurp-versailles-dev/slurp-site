@@ -383,25 +383,32 @@
       if (animate) gsap.fromTo(error, { x: -8 }, { x: 0, duration: .5, ease: "elastic.out(1, .4)" });
     }
 
+    /* Module Zenchef officiel (SDK), chargé seulement au premier clic :
+       aucun service tiers n'est contacté tant que le visiteur ne veut pas réserver. */
+    const zcLang = (I18N.info && I18N.info.zenchef) || "fr";
+    const zcUrl = () => `https://bookings.zenchef.com/results?rid=${encodeURIComponent(R.zenchefRid)}&lang=${zcLang}`;
+    let zcState = null;
     function openZenchef() {
-      const url = `https://bookings.zenchef.com/results?rid=${encodeURIComponent(R.zenchefRid)}&pid=1001&lang=${(I18N.info && I18N.info.zenchef) || "fr"}`;
-      const modal = $("[data-zc-modal]");
-      const frame = $("[data-zc-frame]");
-      if (!modal || !frame) { window.open(url, "_blank", "noopener"); return; }
-      if (frame.src !== url) frame.src = url;
-      modal.classList.add("is-open");
-      modal.setAttribute("aria-hidden", "false");
-      lenis && lenis.stop();
-      $(".zc-modal__close", modal).focus();
+      if (window.ZenchefWidget) { window.ZenchefWidget.open(); return; }
+      if (zcState === "loading") return;
+      if (zcState === "failed") { window.open(zcUrl(), "_blank", "noopener"); return; }
+      zcState = "loading";
+      const cfg = document.createElement("div");
+      cfg.className = "zc-widget-config";
+      cfg.setAttribute("data-restaurant", R.zenchefRid);
+      cfg.setAttribute("data-lang", zcLang);
+      cfg.setAttribute("data-open", "true");
+      cfg.setAttribute("data-hide-default-button", "");
+      document.body.appendChild(cfg);
+      const js = document.createElement("script");
+      js.id = "zenchef-sdk"; js.async = true;
+      js.src = "https://sdk.zenchef.com/v1/sdk.min.js";
+      js.onload = () => { zcState = "ready"; };
+      js.onerror = () => { zcState = "failed"; cfg.remove(); window.open(zcUrl(), "_blank", "noopener"); };
+      document.head.appendChild(js);
     }
-    function closeZenchef() {
-      const modal = $("[data-zc-modal]");
-      modal.classList.remove("is-open");
-      modal.setAttribute("aria-hidden", "true");
-      lenis && lenis.start();
-    }
-    $$("[data-zc-close]").forEach((b) => b.addEventListener("click", closeZenchef));
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeZenchef(); });
+    window.addEventListener("zc-widget-opened", () => lenis && lenis.stop());
+    window.addEventListener("zc-widget-closed", () => lenis && lenis.start());
 
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
