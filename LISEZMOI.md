@@ -52,7 +52,7 @@ Le site est statique : il suffit de déposer le dossier sur un hébergeur (Netli
 - La page `404.html` est utilisée automatiquement pour toute adresse introuvable.
 - `.vercelignore` empêche la mise en ligne des fichiers de travail (`index.src.html`, `LISEZMOI.md`, `.htaccess`).
 - `.htaccess` ne sert que si vous revenez un jour vers un hébergeur Apache (Hostinger, OVH…) ; Vercel l'ignore.
-- Nom de domaine du site : `https://slurp-versailles.com` (balises de partage, adresse canonique, sitemap, robots.txt). Dans Vercel → Settings → Domains, faites de `slurp-versailles.com` le domaine principal et laissez `www.slurp-versailles.com` rediriger vers lui. Pour changer de domaine plus tard, remplacez cette adresse dans `index.html`, `mentions-legales.html`, `confidentialite.html`, `cgu.html`, `404.html`, `sitemap.xml` et `robots.txt` (rechercher / remplacer).
+- Nom de domaine du site : `https://www.slurp-versailles.com` (balises de partage, adresse canonique, sitemap, robots.txt). Dans Vercel, `www.slurp-versailles.com` est le domaine principal et `slurp-versailles.com` redirige vers lui. Pour changer de domaine plus tard, remplacez cette adresse dans `index.html`, `mentions-legales.html`, `confidentialite.html`, `cgu.html`, `404.html`, `sitemap.xml` et `robots.txt` (rechercher / remplacer).
 - Après la mise en ligne, déclarez `sitemap.xml` dans Google Search Console.
 - Pour mettre le site à jour : envoyez les fichiers modifiés sur GitHub (Vercel republie tout seul en une minute), ou relancez `npx vercel --prod`.
 
