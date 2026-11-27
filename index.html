@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slurp · Coffee shop, brunch & bar à vins nature à Versailles</title>
+  <meta name="description" content="Slurp, coffee shop et bar à vins naturels au cœur de Versailles. Cafés de spécialité, brunch généreux et végétal, vins naturels. Réservez votre table pour le brunch ou le soir.">
+  <meta name="theme-color" content="#f1e7d8">
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+  <link rel="canonical" href="https://slurp-versailles.com/">
+  <link rel="alternate" hreflang="fr" href="https://slurp-versailles.com/">
+  <link rel="alternate" hreflang="en" href="https://slurp-versailles.com/?lang=en">
+  <link rel="alternate" hreflang="de" href="https://slurp-versailles.com/?lang=de">
+  <link rel="alternate" hreflang="es" href="https://slurp-versailles.com/?lang=es">
+  <link rel="alternate" hreflang="zh-Hans" href="https://slurp-versailles.com/?lang=zh">
+  <link rel="alternate" hreflang="ja" href="https://slurp-versailles.com/?lang=ja">
+  <link rel="alternate" hreflang="x-default" href="https://slurp-versailles.com/">
+  <!-- Aperçu sur les réseaux sociaux (Facebook, WhatsApp, LinkedIn, X…) -->
+  <meta property="og:type" content="restaurant">
+  <meta property="og:site_name" content="Slurp Versailles">
+  <meta property="og:url" content="https://slurp-versailles.com/">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:title" content="Slurp · Coffee shop, brunch & vins nature à Versailles">
+  <meta property="og:description" content="Du premier café au dernier verre : brunch végétal, cafés de spécialité et vins naturels, rue Royale à Versailles.">
+  <meta property="og:image" content="https://slurp-versailles.com/assets/img/og-slurp.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Slurp, café, brunch et vins naturels au 31 rue Royale à Versailles">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <!-- Langues : FR (texte d'origine), EN, DE, ES, 中文, 日本語. Traductions dans assets/i18n/ -->
+  <script src="assets/js/i18n.js"></script>
+
+  <!-- Polices hébergées sur le site (assets/fonts) : National Park (texte, charte) · Fira Sans Light (titres, la plus proche d'Auster) · Caprasimo (accents, la plus proche de Decoy) -->
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/fira-sans-latin-3edac7.woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+
+  <link rel="preload" as="image" type="image/webp" fetchpriority="high"
+        imagesrcset="assets/img/lieu-interieur-640.webp 640w, assets/img/lieu-interieur-960.webp 960w, assets/img/lieu-interieur-1400.webp 1400w, assets/img/lieu-interieur-2050.webp 2050w"
+        imagesizes="(max-width: 600px) 270vw, (max-width: 900px) 185vw, 95vw">
+  <link rel="stylesheet" href="assets/vendor/lenis.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Slurp",
+    "url": "https://slurp-versailles.com/",
+    "image": "https://slurp-versailles.com/assets/img/og-slurp.jpg",
+    "description": "Coffee shop, brunch et bar à vins naturels à Versailles",
+    "servesCuisine": ["Brunch", "Café de spécialité", "Cuisine végétale", "Vins naturels"],
+    "address": { "@type": "PostalAddress", "streetAddress": "31 rue Royale", "postalCode": "78000", "addressLocality": "Versailles", "addressCountry": "FR" },
+    "telephone": "+33627912661",
+    "email": "slurp.versailles@gmail.com",
+    "acceptsReservations": "True",
+    "sameAs": ["https://www.instagram.com/slurp_versailles/"]
+  }
+  </script>
+</head>
+
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="sym-wordmark" viewBox="234 480 364 130"><path d="M 241.9375 554.230469 C 241.9375 544.648438 244.726562 537.371094 249.820312 537.371094 C 254.429688 537.371094 256.855469 542.222656 259.644531 547.800781 C 265.953125 560.539062 271.773438 565.386719 280.628906 565.386719 C 287.054688 565.386719 291.546875 561.628906 291.546875 555.199219 C 291.546875 549.742188 287.421875 546.464844 273.835938 541.25 C 253.578125 533.246094 246.179688 525.605469 246.179688 512.746094 C 246.179688 498.675781 256.613281 486.667969 275.292969 486.667969 C 286.328125 486.667969 292.394531 490.914062 294.941406 493.945312 C 297.730469 490.550781 301.371094 486.667969 305.980469 486.667969 C 312.769531 486.667969 317.746094 497.585938 317.746094 508.503906 C 317.746094 515.414062 315.320312 520.144531 310.46875 520.144531 C 305.128906 520.144531 301.246094 514.808594 297.125 508.988281 C 291.179688 500.617188 287.421875 496.613281 281.71875 496.613281 C 276.625 496.613281 273.59375 499.890625 273.59375 504.375 C 273.59375 510.199219 277.839844 513.71875 292.152344 519.660156 C 313.015625 528.273438 320.535156 536.15625 320.535156 549.015625 C 320.535156 563.570312 309.132812 578.730469 289.605469 578.730469 C 281.597656 578.730469 275.535156 575.09375 270.074219 575.09375 C 264.980469 575.09375 262.191406 578.730469 257.582031 578.730469 C 247.878906 578.730469 241.9375 566.359375 241.9375 554.230469 "/><path d="M 322.351562 569.027344 C 322.351562 565.875 323.5625 564.296875 327.445312 561.265625 C 329.871094 559.566406 332.054688 557.746094 332.054688 554.109375 L 332.054688 510.683594 C 332.054688 506.804688 330.839844 505.589844 327.324219 504.742188 C 322.957031 503.648438 321.625 502.316406 321.625 498.675781 C 321.625 490.792969 329.871094 486.789062 342.972656 486.789062 C 355.585938 486.789062 358.859375 490.550781 358.859375 496.855469 C 358.859375 504.5 356.3125 510.925781 356.3125 526.9375 L 356.3125 553.621094 C 356.3125 557.988281 358.132812 559.324219 360.558594 560.902344 C 364.199219 563.449219 365.410156 565.386719 365.410156 568.179688 C 365.410156 575.214844 358.617188 578.730469 344.183594 578.730469 C 329.628906 578.730469 322.351562 575.457031 322.351562 569.027344 "/><path d="M 371.960938 558.113281 C 371.960938 550.589844 372.6875 536.761719 372.6875 532.03125 C 372.6875 529.121094 370.988281 527.910156 368.078125 527.179688 C 364.804688 526.332031 362.011719 525.117188 362.011719 520.632812 C 362.011719 514.445312 368.441406 508.621094 383.605469 508.621094 C 396.824219 508.621094 399.492188 513.597656 399.492188 520.023438 C 399.492188 528.273438 397.308594 542.585938 397.308594 548.164062 C 397.308594 555.078125 400.101562 558.113281 404.34375 558.113281 C 410.167969 558.113281 415.140625 553.136719 415.140625 545.980469 L 415.140625 532.398438 C 415.140625 527.546875 413.5625 526.089844 410.894531 524.875 C 408.832031 523.90625 407.253906 522.328125 407.253906 518.933594 C 407.253906 512.746094 411.257812 508.621094 426.785156 508.621094 C 438.550781 508.621094 441.339844 512.625 441.339844 518.085938 C 441.339844 524.148438 439.398438 525.96875 439.398438 532.519531 L 439.398438 546.832031 C 439.398438 551.441406 440.734375 553.625 443.28125 553.625 C 444.371094 553.625 445.34375 553.015625 446.433594 553.015625 C 448.496094 553.015625 449.585938 555.320312 449.585938 558.355469 C 449.585938 565.875 441.339844 578.730469 427.996094 578.730469 C 420.597656 578.730469 416.839844 573.878906 416.839844 566.480469 C 416.839844 563.8125 417.324219 561.023438 417.6875 558.597656 L 416.109375 558.355469 C 411.015625 574.847656 400.222656 578.730469 390.761719 578.730469 C 380.207031 578.730469 371.960938 572.304688 371.960938 558.113281 "/><path d="M 508.777344 528.878906 C 508.777344 539.066406 505.867188 545.496094 499.679688 545.496094 C 495.433594 545.496094 493.492188 542.949219 490.945312 537.855469 C 488.398438 532.882812 488.15625 532.398438 486.945312 532.398438 C 485.609375 532.398438 484.394531 535.066406 484.394531 538.824219 L 484.394531 554.714844 C 484.394531 557.261719 485.246094 558.472656 488.882812 561.265625 C 492.160156 563.691406 493.371094 565.511719 493.371094 568.300781 C 493.371094 575.699219 487.066406 578.730469 472.507812 578.730469 C 457.710938 578.730469 451.769531 575.457031 451.769531 569.148438 C 451.769531 565.996094 452.980469 563.691406 455.890625 561.265625 C 458.5625 558.960938 460.136719 557.140625 460.136719 554.472656 L 460.136719 537.125 C 460.136719 533.609375 459.046875 532.15625 457.105469 532.15625 C 455.648438 532.15625 454.679688 532.640625 453.222656 532.640625 C 451.039062 532.640625 449.464844 531.0625 449.464844 526.816406 C 449.464844 518.085938 457.832031 508.621094 470.328125 508.621094 C 478.695312 508.621094 482.210938 512.867188 482.210938 522.933594 L 482.089844 529.363281 L 483.546875 529.605469 C 486.699219 513.230469 490.824219 508.621094 497.375 508.621094 C 504.773438 508.621094 508.777344 517.355469 508.777344 528.878906 "/><path d="M 562.75 544.28125 C 562.75 532.03125 559.71875 525.847656 555.59375 525.847656 C 550.984375 525.847656 546.738281 536.761719 546.738281 547.800781 C 546.738281 559.929688 549.894531 566.359375 554.5 566.359375 C 559.230469 566.359375 562.75 558.839844 562.75 544.28125 M 513.261719 593.285156 C 513.261719 588.796875 516.414062 586.738281 518.960938 584.308594 C 521.507812 581.886719 521.996094 580.914062 521.996094 577.398438 L 521.996094 537.371094 C 521.996094 534.09375 521.265625 532.152344 518.960938 532.152344 C 517.75 532.152344 516.535156 532.640625 515.082031 532.640625 C 512.167969 532.640625 511.320312 530.089844 511.320312 526.816406 C 511.320312 518.570312 518.960938 508.621094 532.425781 508.621094 C 540.550781 508.621094 544.3125 513.351562 544.3125 522.449219 L 544.3125 530.335938 L 545.523438 530.578125 C 548.800781 514.324219 558.625 508.503906 566.871094 508.503906 C 581.550781 508.503906 589.3125 522.691406 589.3125 539.3125 C 589.3125 562.960938 579.851562 578.730469 563.960938 578.730469 C 556.199219 578.730469 550.011719 574.972656 546.980469 566.964844 L 546.132812 567.207031 C 546.253906 570.238281 546.617188 574.484375 546.859375 577.03125 C 547.222656 580.914062 548.800781 583.097656 551.46875 585.160156 C 554.5 587.707031 555.714844 589.527344 555.714844 592.679688 C 555.714844 598.863281 551.105469 602.992188 533.761719 602.992188 C 519.445312 602.992188 513.261719 599.714844 513.261719 593.285156 "/></symbol><symbol id="sym-emblem" viewBox="308 170 216 330"><path d="M 358.019531 335.859375 C 360.835938 330.734375 366.273438 327.757812 370.082031 326.957031 C 376.253906 325.65625 384.753906 325.433594 391.925781 326.015625 C 402.089844 326.839844 405.398438 328.378906 414.121094 331.9375 C 420.257812 334.4375 417.050781 344.203125 406.457031 339.871094 C 401.714844 337.933594 394.679688 336.066406 388.113281 334.898438 C 369.789062 331.632812 365.730469 344.058594 376.257812 358.339844 C 390.429688 377.566406 411.429688 394.347656 442.789062 407.820312 C 453.714844 412.511719 461.152344 413.042969 467.054688 414.3125 C 469.714844 414.886719 478.738281 415.953125 472.550781 427.695312 C 469.933594 432.664062 466.214844 437.65625 462.113281 441.777344 C 435.265625 468.78125 406.351562 472.046875 373.0625 451.007812 C 349.992188 436.425781 346.257812 422.945312 343.484375 398.914062 C 341.164062 378.8125 352.503906 345.878906 358.019531 335.859375 "/><path d="M 454.226562 269.28125 C 461.195312 263.601562 466.4375 251.273438 468.136719 234.027344 C 468.835938 227.039062 469.027344 220.699219 468.796875 215.011719 C 468.734375 213.511719 470.15625 212.421875 471.605469 212.800781 C 473.746094 213.390625 475.542969 213.941406 477.054688 214.449219 C 479.0625 215.140625 480.414062 216.988281 480.425781 219.109375 C 480.433594 223.707031 480.203125 228.6875 479.664062 234.027344 C 477.183594 259.210938 467.136719 273.921875 455.207031 272.75 L 455.15625 272.75 C 453.4375 272.570312 452.878906 270.371094 454.226562 269.28125 M 504.089844 430.464844 C 504.089844 387.859375 438.796875 376.457031 435.070312 352.945312 C 433.703125 344.316406 433.703125 313.855469 433.703125 313.855469 C 433.703125 305.585938 439.171875 298.214844 447.148438 296.046875 C 476.023438 288.226562 495.25 263.210938 495.25 224.4375 C 495.25 219.21875 494.863281 214.261719 494.101562 209.542969 C 493.230469 204.140625 490.28125 199.28125 485.792969 196.183594 C 475.574219 189.113281 459.816406 183.996094 439.710938 182.015625 C 412.09375 179.285156 390.929688 181.644531 376.761719 187.515625 C 371.550781 189.664062 367.523438 194.011719 365.722656 199.363281 C 362.792969 208.019531 361.222656 217.757812 361.222656 228.449219 C 361.222656 264.550781 380.121094 288.867188 407.765625 296.285156 C 415.894531 298.476562 421.574219 305.824219 421.574219 314.234375 L 421.574219 336.964844 C 421.574219 340.316406 420.375 343.632812 417.96875 345.964844 C 414.179688 349.636719 408.492188 350.214844 402.507812 348.527344 C 396.90625 346.949219 392.617188 344.609375 387.539062 343.167969 C 377.402344 340.289062 382.058594 348.386719 386.179688 354.167969 C 398.417969 371.304688 426.84375 392.058594 454.007812 401.390625 C 470.234375 406.957031 480.105469 406.257812 483.742188 416.015625 C 486.03125 422.164062 486.824219 426.933594 483.492188 446.292969 C 479.222656 471.1875 500.601562 483.304688 503.210938 455.808594 C 504.480469 442.433594 504.089844 442.441406 504.089844 430.464844 "/><path d="M 367.746094 389.1875 C 359.863281 389.1875 353.191406 385.304688 345.308594 374.265625 C 341.425781 368.6875 337.667969 364.199219 333.054688 364.199219 C 329.660156 364.199219 326.992188 366.625 326.992188 371.722656 C 326.992188 379.238281 333.054688 382.152344 339.847656 384.214844 C 347.734375 386.394531 350.644531 389.066406 350.644531 394.28125 C 350.644531 399.617188 346.640625 402.527344 341.0625 402.527344 C 329.539062 402.527344 315.953125 393.308594 315.953125 369.414062 C 315.953125 347.582031 325.660156 337.757812 337.300781 337.757812 C 347.976562 337.757812 352.707031 342.730469 359.136719 353.039062 C 361.925781 357.648438 364.714844 361.167969 368.109375 361.167969 C 369.445312 361.167969 370.417969 360.316406 370.417969 358.984375 C 370.417969 358.378906 370.171875 358.015625 370.171875 357.769531 C 370.171875 356.921875 370.902344 356.316406 371.992188 356.316406 C 376.722656 356.316406 380.605469 363.835938 380.605469 372.933594 C 380.605469 382.636719 375.511719 389.1875 367.746094 389.1875 "/><path d="M 504.238281 435.277344 C 504.238281 442.796875 504.621094 460.578125 504.621094 465.308594 C 504.621094 468.21875 506.320312 469.433594 509.230469 470.160156 C 512.503906 471.007812 515.292969 472.222656 515.292969 476.707031 C 515.292969 482.894531 508.296875 490.390625 493.703125 488.71875 C 480.566406 487.210938 480.101562 477.9375 480.101562 471.507812 C 480.101562 463.261719 482.371094 453.96875 483.863281 443.804688 C 484.863281 436.960938 504.238281 421.085938 504.238281 435.277344 "/><path d="M 447.246094 348.726562 C 443.863281 347.3125 441.929688 349.066406 441.496094 350.71875 C 440.308594 355.273438 443.480469 356.921875 457.914062 367.632812 C 463.992188 372.148438 475.84375 381.457031 481.957031 386.160156 C 486.15625 389.386719 482.125 379.710938 471.628906 368.855469 C 466.972656 364.039062 453.996094 351.542969 447.246094 348.726562 "/></symbol><symbol id="sym-drop" viewBox="80 258 168 308"><path d="M90.2,561.7C89.4,560.7 89.5,559 90.6,555.4C105.5,506.4 105.5,444.8 90.4,365C81.5,318.1 97.1,277.5 128.6,265.8C137.7,262.4 168.1,262.4 179,265.8C200.9,272.7 215.3,285.9 222.3,305.7C243.7,365.5 214.9,445.1 146.9,514C129.3,531.8 94.3,563 91.9,563C91.5,563 90.8,562.4 90.2,561.7Z"/></symbol></svg>
+
+<!-- ============ Loader ============ -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <div class="loader__emblem">
+      <svg class="loader__emblem-base"><use href="#sym-emblem"/></svg>
+      <svg class="loader__emblem-fill"><use href="#sym-emblem"/></svg>
+    </div>
+    <svg class="loader__word"><use href="#sym-wordmark"/></svg>
+  </div>
+</div>
+
+<!-- ============ Curseur ============ -->
+<div class="cursor" aria-hidden="true">
+  <div class="cursor__ring"><span class="cursor__label"></span></div>
+  <div class="cursor__dot"></div>
+</div>
+
+<a class="skip-link" href="#reserver">Aller directement à la réservation</a>
+
+<!-- ============ En-tête ============ -->
+<header class="header" data-header>
+  <a class="header__logo" href="#top" aria-label="Slurp, retour en haut de page">
+    <svg><use href="#sym-wordmark"/></svg>
+  </a>
+
+  <nav class="nav" aria-label="Navigation principale">
+    <a class="nav__link" href="#lieu"><span class="roll"><span data-text="Le lieu">Le lieu</span></span></a>
+    <a class="nav__link" href="#carte"><span class="roll"><span data-text="La carte">La carte</span></span></a>
+    <a class="nav__link" href="#evenements"><span class="roll"><span data-text="Privatisation">Privatisation</span></span></a>
+    <a class="nav__link" href="#infos"><span class="roll"><span data-text="Nous trouver">Nous trouver</span></span></a>
+  </nav>
+
+  <div class="header__right">
+    <span class="status" data-status><span class="status__dot"></span><span class="status__text">Horaires</span></span>
+    <div class="lang" data-lang-switch>
+      <button class="lang__btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Changer de langue" data-lang-toggle>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9M12 3C9.4 5.6 8.1 8.6 8.1 12s1.3 6.4 3.9 9"/></svg><span data-lang-current translate="no">FR</span>
+      </button>
+      <div class="lang__list" data-lang-list></div>
+    </div>
+    <a class="btn btn--primary btn--sm magnetic" href="#reserver" data-cursor="Réserver">
+      <span class="btn__label roll"><span data-text="Réserver">Réserver</span></span>
+    </a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu" data-burger>
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Menu mobile -->
+<div class="menu" id="menu" data-menu aria-hidden="true">
+  <div class="menu__bg"></div>
+  <nav class="menu__nav" aria-label="Menu mobile">
+    <a href="#lieu"><span>Le lieu</span></a>
+    <a href="#carte"><span>La carte</span></a>
+    <a href="#reserver"><span>Réserver</span></a>
+    <a href="#evenements"><span>Privatisation</span></a>
+    <a href="#infos"><span>Nous trouver</span></a>
+  </nav>
+  <div class="menu__langs" data-lang-switch aria-label="Langue"><div class="menu__langs-list" data-lang-list></div></div>
+  <div class="menu__foot">
+    <p data-contact="adresse-complete">31 rue Royale, 78000 Versailles</p>
+    <a href="https://www.instagram.com/slurp_versailles/" target="_blank" rel="noopener" translate="no">@slurp_versailles</a>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ============ Hero ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+
+    <div class="hero__text">
+      <p class="pill hero__eyebrow" data-hero-fade><span class="pill__dot"></span>Versailles · Quartier Saint-Louis</p>
+      <h1 class="hero__title" id="hero-title" data-hero-title>
+        Café, brunch <br>&amp; vins <em>naturels</em>
+      </h1>
+      <p class="hero__lead" data-hero-fade>
+        Une oasis urbaine au cœur de Versailles. Du premier café du matin au dernier verre du soir&nbsp;: une cuisine généreuse et végétale, des cafés de spécialité et des vins naturels.
+      </p>
+      <div class="hero__ctas" data-hero-fade>
+        <a class="btn btn--primary magnetic" href="#reserver" data-book="brunch" data-cursor="Brunch">
+          <span class="btn__label roll"><span data-text="Réserver un brunch">Réserver un brunch</span></span>
+          <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="btn btn--ghost magnetic" href="#reserver" data-book="soir" data-cursor="Le soir">
+          <span class="btn__label roll"><span data-text="Réserver pour le soir">Réserver pour le soir</span></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <div class="hero__drops drops" data-drops="hero" aria-hidden="true"></div>
+      <div class="hero__arch" data-hero-arch>
+        <picture>
+          <source type="image/webp"
+                  srcset="assets/img/lieu-interieur-640.webp 640w, assets/img/lieu-interieur-960.webp 960w, assets/img/lieu-interieur-1400.webp 1400w, assets/img/lieu-interieur-2050.webp 2050w"
+                  sizes="(max-width: 600px) 270vw, (max-width: 900px) 185vw, 95vw">
+          <img src="assets/img/lieu-interieur-1400.jpg" alt="L'intérieur de Slurp : comptoir en céramique terracotta, banquette verte et cave à vins en bois" width="1400" height="799" fetchpriority="high" decoding="async" data-parallax="0.12">
+        </picture>
+      </div>
+
+      <div class="badge" aria-hidden="true" data-hero-badge>
+        <svg class="badge__text" viewBox="0 0 200 200">
+          <defs><path id="badge-circle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <text><textPath href="#badge-circle" textLength="486" lengthAdjust="spacing">Café de spécialité · Brunch · Vins naturels · </textPath></text>
+        </svg>
+        <svg class="badge__emblem"><use href="#sym-emblem"/></svg>
+      </div>
+
+      <div class="hero__card" data-hero-card>
+        <span class="status status--light" data-status><span class="status__dot"></span><span class="status__text">Horaires</span></span>
+        <p class="hero__card-hours" data-today-hours>&nbsp;</p>
+        <a class="hero__card-addr link-underline" data-contact-maps href="#infos" translate="no">31 rue Royale</a>
+      </div>
+    </div>
+
+    <a class="scroll-cue" href="#lieu" aria-label="Découvrir le lieu">
+      <span class="scroll-cue__line"></span>
+    </a>
+  </section>
+
+  <!-- ============ Bandeau défilant ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" data-marquee>
+      <div class="marquee__group">
+        <span>Café de spécialité</span><svg class="marquee__drop"><use href="#sym-drop"/></svg>
+        <span>Brunch généreux &amp; végétal</span><svg class="marquee__drop"><use href="#sym-drop"/></svg>
+        <span>Vins naturels</span><svg class="marquee__drop"><use href="#sym-drop"/></svg>
+        <span>Produits de saison</span><svg class="marquee__drop"><use href="#sym-drop"/></svg>
+        <span>Producteurs locaux</span><svg class="marquee__drop"><use href="#sym-drop"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ Réservation ============ -->
+  <section class="reserver section" id="reserver" aria-labelledby="reserver-title">
+    <div class="reserver__motif drops" data-drops="bg" aria-hidden="true"></div>
+    <div class="container reserver__grid">
+
+      <div class="reserver__intro">
+        <p class="eyebrow eyebrow--light" data-reveal>Réservation</p>
+        <h2 class="title-xl" id="reserver-title" data-split>On vous garde <em>une <span class="nowrap">table&nbsp;?</span></em></h2>
+        <p class="reserver__text" data-reveal>Pour un brunch ou un verre le soir, réservez en quelques secondes. Pour le café, passez quand vous voulez&nbsp;!</p>
+        <div class="reserver__help" data-reveal>
+          <p>Plus de <span data-max-pax>8</span> personnes, anniversaire ou événement&nbsp;?</p>
+          <a class="link-underline" href="#evenements">Demander une privatisation</a>
+        </div>
+      </div>
+
+      <form class="booking" data-booking novalidate>
+        <!-- Étape 1 -->
+        <fieldset class="booking__step">
+          <legend class="booking__legend"><span>1</span>Quel moment&nbsp;?</legend>
+          <div class="services">
+            <label class="service">
+              <input type="radio" name="service" value="brunch" checked>
+              <span class="service__card">
+                <span class="service__icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48"><path d="M10 20h24v8a12 12 0 0 1-24 0z"/><path d="M34 22h3a5 5 0 0 1 0 10h-4"/><path d="M17 8c0 3-3 3-3 6M24 8c0 3-3 3-3 6"/></svg>
+                </span>
+                <span class="service__name">Brunch</span>
+                <span class="service__hint" data-service-hint="brunch">Mardi → dimanche</span>
+              </span>
+            </label>
+            <label class="service">
+              <input type="radio" name="service" value="soir">
+              <span class="service__card">
+                <span class="service__icon" aria-hidden="true">
+                  <svg viewBox="0 0 48 48"><path d="M15 6h18l-1 12a8 8 0 0 1-16 0z"/><path d="M24 26v14M17 41h14"/><path d="M16.2 14h15.6"/></svg>
+                </span>
+                <span class="service__name">Le soir</span>
+                <span class="service__hint" data-service-hint="soir">Mardi → samedi, dès 18h30</span>
+              </span>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Étape 2 -->
+        <fieldset class="booking__step" data-fallback-only>
+          <legend class="booking__legend"><span>2</span>Combien de personnes&nbsp;?</legend>
+          <div class="chips chips--pax" data-pax></div>
+        </fieldset>
+
+        <!-- Étape 3 -->
+        <fieldset class="booking__step" data-fallback-only>
+          <legend class="booking__legend"><span>3</span>Quel jour&nbsp;?</legend>
+          <div class="days">
+            <button type="button" class="days__nav days__nav--prev" aria-label="Jours précédents" data-days-prev><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+            <div class="days__rail" data-days></div>
+            <button type="button" class="days__nav days__nav--next" aria-label="Jours suivants" data-days-next><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+          </div>
+        </fieldset>
+
+        <!-- Étapes 2 à 5 : affichées seulement sans Zenchef (demande par e-mail). Avec Zenchef, ces choix se font dans le module Zenchef. -->
+        <fieldset class="booking__step" data-fallback-only>
+          <legend class="booking__legend"><span>4</span>À quelle heure&nbsp;?</legend>
+          <div class="chips chips--slots" data-slots></div>
+          <p class="booking__empty" data-slots-empty hidden>Aucun créneau disponible ce jour-là pour ce service. Essayez un autre jour&nbsp;!</p>
+        </fieldset>
+
+        <fieldset class="booking__step" data-fallback-only>
+          <legend class="booking__legend"><span>5</span>Vos coordonnées</legend>
+          <div class="fields">
+            <label class="field">
+              <input type="text" name="nom" autocomplete="name" placeholder=" " required>
+              <span>Nom et prénom</span>
+            </label>
+            <label class="field">
+              <input type="tel" name="telephone" autocomplete="tel" placeholder=" " required>
+              <span>Téléphone</span>
+            </label>
+            <label class="field field--full">
+              <input type="email" name="email" autocomplete="email" placeholder=" " required>
+              <span>E-mail</span>
+            </label>
+            <label class="field field--full">
+              <textarea name="message" rows="2" placeholder=" "></textarea>
+              <span>Une précision&nbsp;? (allergie, poussette, anniversaire…)</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="booking__summary" aria-live="polite">
+          <p class="booking__recap" data-recap>&nbsp;</p>
+          <button type="submit" class="btn btn--primary btn--lg magnetic" data-submit data-cursor="Go&nbsp;!">
+            <span class="btn__label roll"><span data-text="Réserver">Réserver</span></span>
+            <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </button>
+        </div>
+        <p class="booking__error" data-booking-error role="alert" hidden></p>
+
+        <!-- Confirmation -->
+        <div class="booking__done" data-booking-done hidden>
+          <svg class="booking__done-emblem"><use href="#sym-emblem"/></svg>
+          <h3>Merci&nbsp;!</h3>
+          <p data-done-text>Votre demande est prête à partir.</p>
+          <button type="button" class="link-underline" data-booking-reset>Faire une autre demande</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ Le lieu ============ -->
+  <section class="concept section" id="lieu" aria-labelledby="concept-title">
+    <div class="container">
+      <p class="eyebrow" data-reveal>Le lieu</p>
+      <h2 class="concept__statement" id="concept-title" data-fill-words>
+        Slurp est un coffee shop &amp; bar à vins naturels imaginé comme une véritable <em>oasis urbaine</em> au cœur de Versailles.
+      </h2>
+
+      <div class="concept__grid">
+        <figure class="concept__media img-hover" data-reveal-img>
+          <picture>
+            <source type="image/webp" srcset="assets/img/moodboard-420.webp 420w, assets/img/moodboard-708.webp 708w" sizes="(max-width: 900px) 90vw, 524px">
+            <img src="assets/img/moodboard-708.jpg" alt="Matières de Slurp : céramiques terracotta, bois, osier et feuillages" width="708" height="768" loading="lazy" decoding="async" data-parallax="0.1">
+          </picture>
+        </figure>
+
+        <div class="concept__body">
+          <p class="concept__text" data-reveal>
+            Pensé autour du partage et de la convivialité, Slurp met à l'honneur les produits de saison, les producteurs locaux et une approche majoritairement végétale. Un endroit où l'on vient prendre son café le matin, bruncher le midi, boire un verre le soir et surtout&nbsp;: <strong>prendre le temps</strong>.
+          </p>
+
+          <ul class="values">
+            <li class="value" data-reveal>
+              <span class="value__num">01</span>
+              <h3>Produits de saison</h3>
+              <p>Une carte qui suit le marché et change au rythme des récoltes.</p>
+            </li>
+            <li class="value" data-reveal>
+              <span class="value__num">02</span>
+              <h3>Producteurs locaux</h3>
+              <p>Maraîchers, fromagers et torréfacteurs choisis avec soin.</p>
+            </li>
+            <li class="value" data-reveal>
+              <span class="value__num">03</span>
+              <h3>Majoritairement végétal</h3>
+              <p>Une cuisine généreuse, colorée et réconfortante.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Matin, midi & soir ============ -->
+  <section class="moments" id="moments" aria-labelledby="moments-title" data-moments>
+    <h2 class="sr-only" id="moments-title">Matin, midi et soir chez Slurp</h2>
+    <div class="moments__pin">
+      <div class="moments__progress" aria-hidden="true">
+        <span data-moment-dot class="is-active">Matin</span>
+        <span data-moment-dot>Midi</span>
+        <span data-moment-dot>Soir</span>
+      </div>
+      <div class="moments__track" data-moments-track>
+
+        <article class="moment" data-theme="matin">
+          <div class="moment__media img-hover">
+            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=1200&q=75&auto=format&fit=crop" alt="Un latte art versé au comptoir (photo d'illustration)" loading="lazy">
+          </div>
+          <div class="moment__body">
+            <p class="moment__time">Dès 8h30 en semaine, 9h30 le week-end</p>
+            <h3 class="moment__title">Le matin, <em>un café</em></h3>
+            <p class="moment__text">Espresso, filtre V60, flat white ou matcha latte&nbsp;: des cafés de spécialité de torréfacteurs indépendants et des douceurs maison pour bien commencer.</p>
+            <a class="link-arrow" href="#carte" data-tab-link="coffee">Voir les cafés <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="moment" data-theme="midi">
+          <div class="moment__media img-hover">
+            <img src="https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=1200&q=75&auto=format&fit=crop" alt="Une pile de pancakes aux myrtilles pour le brunch (photo d'illustration)" loading="lazy">
+          </div>
+          <div class="moment__body">
+            <p class="moment__time">De 10h à 14h, du mardi au dimanche</p>
+            <h3 class="moment__title">Le midi, <em>on brunche</em></h3>
+            <p class="moment__text">Salé ou sucré, des assiettes généreuses faites maison&nbsp;: toast Burratissima, gaufres moelleuses, pancakes, dahl en velouté… avec des produits de saison et des producteurs locaux.</p>
+            <a class="btn btn--primary magnetic" href="#reserver" data-book="brunch" data-cursor="Brunch">
+              <span class="btn__label roll"><span data-text="Réserver un brunch">Réserver un brunch</span></span>
+            </a>
+          </div>
+        </article>
+
+        <article class="moment" data-theme="soir">
+          <div class="moment__media img-hover">
+            <img src="https://images.unsplash.com/photo-1762922425277-52f62cac2916?w=1200&q=75&auto=format&fit=crop" alt="Du vin rouge versé dans un verre à table (photo d'illustration)" loading="lazy">
+          </div>
+          <div class="moment__body">
+            <p class="moment__time">Du mardi au samedi, de 18h30 à 22h</p>
+            <h3 class="moment__title">Le soir, <em>un verre</em></h3>
+            <p class="moment__text">Des vins naturels au verre ou à la bouteille, plus de 50 références en cave, et des tapas à partager&nbsp;: planche Slurp, camembert rôti, trio de dips…</p>
+            <a class="btn btn--light magnetic" href="#reserver" data-book="soir" data-cursor="Le soir">
+              <span class="btn__label roll"><span data-text="Réserver pour le soir">Réserver pour le soir</span></span>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ La carte ============ -->
+  <section class="carte section" id="carte" aria-labelledby="carte-title">
+    <div class="container">
+      <div class="carte__head">
+        <div>
+          <p class="eyebrow" data-reveal>La carte</p>
+          <h2 class="title-xl" id="carte-title" data-split>Au rythme <em>des saisons</em></h2>
+        </div>
+        <p class="carte__intro" data-reveal>Des recettes qui changent avec les récoltes, des cafés de terroir et une cave de vins naturels qui tourne au fil des arrivages.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Catégories de la carte" data-tabs data-reveal>
+        <span class="tabs__indicator" aria-hidden="true"></span>
+        <!-- onglets générés depuis assets/data/carte.js -->
+      </div>
+
+      <div class="carte__panels" data-carte-panels>
+        <!-- panneaux générés depuis assets/data/carte.js -->
+      </div>
+
+      <div class="carte__foot" data-reveal>
+        <p>Carte de saison, susceptible d'évoluer. Prix nets, en euros. Allergènes disponibles sur demande.</p>
+        <a class="btn btn--ghost magnetic" href="#reserver" data-cursor="Réserver">
+          <span class="btn__label roll"><span data-text="Réserver une table">Réserver une table</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Événements & privatisations ============ -->
+  <section class="events section" id="evenements" aria-labelledby="events-title">
+    <div class="container events__grid">
+      <div class="events__intro">
+        <p class="eyebrow" data-reveal>Événements &amp; privatisations</p>
+        <h2 class="title-xl" id="events-title" data-split>Votre fête <em>chez Slurp</em></h2>
+        <p class="events__text" data-reveal>Anniversaire, fête entre amis ou événement professionnel&nbsp;: privatisez Slurp et profitez d'un lieu chaleureux, de vins naturels et d'une cuisine faite maison, pensée pour vous.</p>
+
+        <div class="events__facts" data-reveal>
+          <div class="capacity">
+            <span class="capacity__num">25</span>
+            <span class="capacity__label">personnes<br>maximum</span>
+          </div>
+          <ul class="occasions">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21h16M5 21v-7h14v7M8 14v-3h8v3M12 11V8M12 8c-1.2 0-1.6-1.4 0-3 1.6 1.6 1.2 3 0 3z"/></svg>Anniversaires</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l-.6 7.2a3.4 3.4 0 0 1-6.8 0zM12 13.5V20M8.5 21h7"/></svg>Fêtes &amp; apéros</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16"/></svg>Événements pros</li>
+          </ul>
+        </div>
+
+        <div class="events__card" aria-hidden="true">
+          <div class="drops" data-drops="card"></div>
+          <div class="events__card-circle">
+            <svg class="events__card-emblem"><use href="#sym-emblem"/></svg>
+            <svg class="events__card-word"><use href="#sym-wordmark"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <form class="booking events__form" data-events-form novalidate>
+        <fieldset class="booking__step">
+          <legend class="booking__legend"><span>1</span>Quel événement&nbsp;?</legend>
+          <div class="chips">
+            <label class="chip-radio"><input type="radio" name="type" value="Anniversaire" checked><span>Anniversaire</span></label>
+            <label class="chip-radio"><input type="radio" name="type" value="Fête"><span>Fête</span></label>
+            <label class="chip-radio"><input type="radio" name="type" value="Événement professionnel"><span>Événement pro</span></label>
+            <label class="chip-radio"><input type="radio" name="type" value="Autre"><span>Autre</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="booking__step">
+          <legend class="booking__legend"><span>2</span>Quand et combien&nbsp;?</legend>
+          <div class="fields fields--3">
+            <label class="field">
+              <input type="date" name="date" placeholder=" " required>
+              <span>Date souhaitée</span>
+            </label>
+            <label class="field">
+              <input type="number" name="personnes" min="2" max="25" inputmode="numeric" placeholder=" " required>
+              <span>Nb de personnes</span>
+            </label>
+            <label class="field field--select">
+              <select name="moment">
+                <option value="Soirée">Soirée</option>
+                <option value="Journée">Journée</option>
+                <option value="Brunch">Brunch</option>
+              </select>
+              <span>Moment</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="booking__step">
+          <legend class="booking__legend"><span>3</span>Vos coordonnées</legend>
+          <div class="fields">
+            <label class="field">
+              <input type="text" name="nom" autocomplete="name" placeholder=" " required>
+              <span>Nom et prénom</span>
+            </label>
+            <label class="field">
+              <input type="tel" name="telephone" autocomplete="tel" placeholder=" " required>
+              <span>Téléphone</span>
+            </label>
+            <label class="field">
+              <input type="email" name="email" autocomplete="email" placeholder=" " required>
+              <span>E-mail</span>
+            </label>
+            <label class="field">
+              <input type="text" name="societe" autocomplete="organization" placeholder=" ">
+              <span>Société (facultatif)</span>
+            </label>
+            <label class="field field--full">
+              <textarea name="message" rows="3" placeholder=" "></textarea>
+              <span>Parlez-nous de votre projet (budget, ambiance, envies…)</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="booking__summary">
+          <p class="booking__recap">Nous vous répondons sous 48&nbsp;h avec une proposition sur mesure.</p>
+          <button type="submit" class="btn btn--primary btn--lg magnetic" data-cursor="Envoyer">
+            <span class="btn__label roll"><span data-text="Envoyer ma demande">Envoyer ma demande</span></span>
+            <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </button>
+        </div>
+        <p class="booking__error" data-events-error role="alert" hidden></p>
+
+        <div class="booking__done" data-events-done hidden>
+          <svg class="booking__done-emblem"><use href="#sym-emblem"/></svg>
+          <h3>Merci&nbsp;!</h3>
+          <p data-events-done-text>Votre demande est prête à partir.</p>
+          <button type="button" class="link-underline" data-events-reset>Faire une autre demande</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ Galerie (photos d'illustration Unsplash, à remplacer) ============ -->
+  <section class="gallery" aria-labelledby="gallery-title">
+    <div class="container gallery__head">
+      <h2 class="title-xl" id="gallery-title" data-split>Un œil <em>sur Slurp</em></h2>
+      <a class="link-arrow" href="https://www.instagram.com/slurp_versailles/" target="_blank" rel="noopener" data-reveal>Suivre @slurp_versailles <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="gallery__track" data-gallery>
+        <a class="gallery__item img-hover" href="https://www.instagram.com/slurp_versailles/" target="_blank" rel="noopener" data-cursor="Instagram">
+          <img src="https://images.unsplash.com/photo-1497636577773-f1231844b336?w=700&q=75&auto=format&fit=crop" alt="Latte art (photo d'illustration)" loading="lazy">
+        </a>
+        <a class="gallery__item img-hover" href="https://www.instagram.com/slurp_versailles/" target="_blank" rel="noopener" data-cursor="Instagram">
+          <img src="https://images.unsplash.com/photo-1612182062633-9ff3b3598e96?w=700&q=75&auto=format&fit=crop" alt="Pancakes aux fruits rouges (photo d'illustration)" loading="lazy">
+        </a>
+        <a class="gallery__item img-hover" href="https://www.instagram.com/slurp_versailles/" target="_blank" rel="noopener" data-cursor="Instagram">
+          <img src="https://images.unsplash.com/photo-1759283338897-bc2d45313e03?w=700&q=75&auto=format&fit=crop" alt="Un verre de vin rosé (photo d'illustration)" loading="lazy">
+        </a>
+        <a class="gallery__item img-hover" href="https://www.instagram.com/slurp_versailles/" target="_blank" rel="noopener" data-cursor="Instagram">
+          <img src="https://images.unsplash.com/photo-1759269106058-a52e5ac35e01?w=700&q=75&auto=format&fit=crop" alt="Table en bois et bouquet de fleurs (photo d'illustration)" loading="lazy">
+        </a>
+        <a class="gallery__item img-hover" href="https://www.instagram.com/slurp_versailles/" target="_blank" rel="noopener" data-cursor="Instagram">
+          <img src="https://images.unsplash.com/photo-1650134973809-d8c3a2da59ba?w=700&q=75&auto=format&fit=crop" alt="Pancakes aux myrtilles (photo d'illustration)" loading="lazy">
+        </a>
+        <a class="gallery__item img-hover" href="https://www.instagram.com/slurp_versailles/" target="_blank" rel="noopener" data-cursor="Instagram">
+          <img src="https://images.unsplash.com/photo-1474722883778-792e7990302f?w=700&q=75&auto=format&fit=crop" alt="Un verre de vin rouge et du raisin (photo d'illustration)" loading="lazy">
+        </a>
+        <a class="gallery__item img-hover" href="https://www.instagram.com/slurp_versailles/" target="_blank" rel="noopener" data-cursor="Instagram">
+          <img src="https://images.unsplash.com/photo-1534201569625-ed4662d8be97?w=700&q=75&auto=format&fit=crop" alt="Un café sur une table ronde (photo d'illustration)" loading="lazy">
+        </a>
+    </div>
+  </section>
+
+  <!-- ============ Infos pratiques ============ -->
+  <section class="infos section" id="infos" aria-labelledby="infos-title">
+    <div class="container">
+      <p class="eyebrow" data-reveal>Nous trouver</p>
+      <h2 class="title-xl" id="infos-title" data-split>Rue Royale, <em>Versailles</em></h2>
+
+      <div class="infos__grid">
+        <div class="info-card" data-reveal>
+          <h3 class="info-card__title">Adresse</h3>
+          <p class="info-card__big" data-contact="adresse">31 rue Royale</p>
+          <p data-contact="ville">78000 Versailles</p>
+          <p class="info-card__muted">Quartier Saint-Louis, à quelques minutes à pied du Château.</p>
+          <a class="link-arrow" data-contact-maps href="#" target="_blank" rel="noopener">Itinéraire <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+
+        <div class="info-card" data-reveal>
+          <h3 class="info-card__title">Horaires</h3>
+          <ul class="hours" data-hours></ul>
+        </div>
+
+        <div class="info-card" data-reveal>
+          <h3 class="info-card__title">Contact</h3>
+          <ul class="contact-list">
+            <li data-contact-tels></li>
+            <li><a class="link-underline" data-contact-mail href="#">&nbsp;</a></li>
+            <li><a class="link-underline" data-contact-insta href="#" target="_blank" rel="noopener">&nbsp;</a></li>
+          </ul>
+        </div>
+
+        <div class="infos__map img-hover" data-reveal-img>
+          <iframe data-map title="Plan d'accès à Slurp, 31 rue Royale à Versailles" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ Pied de page ============ -->
+<footer class="footer">
+  <div class="footer__band drops" data-drops="band" aria-hidden="true"></div>
+  <div class="container">
+    <div class="footer__cta">
+      <p class="footer__kicker">Coffee shop · Vin · Brunch</p>
+      <a class="footer__big magnetic" href="#reserver" data-cursor="Réserver">
+        <span class="roll"><span data-text="Réserver une table">Réserver une table</span></span>
+      </a>
+    </div>
+
+    <div class="footer__cols">
+      <div>
+        <p class="footer__label">Adresse</p>
+        <p data-contact="adresse-complete">31 rue Royale, 78000 Versailles</p>
+      </div>
+      <div>
+        <p class="footer__label">Contact</p>
+        <p><a class="link-underline" data-contact-mail href="#">&nbsp;</a></p>
+      </div>
+      <div>
+        <p class="footer__label">Suivre</p>
+        <p><a class="link-underline" data-contact-insta href="#" target="_blank" rel="noopener">&nbsp;</a></p>
+      </div>
+    </div>
+
+    <svg class="footer__word" aria-hidden="true" data-footer-word><use href="#sym-wordmark"/></svg>
+
+    <div class="footer__legal">
+      <p translate="no">© <span data-year>2026</span> Slurp Versailles</p>
+      <nav class="footer__links" aria-label="Informations légales">
+        <a class="link-underline" href="mentions-legales.html">Mentions légales</a>
+        <a class="link-underline" href="confidentialite.html">Confidentialité</a>
+        <a class="link-underline" href="cgu.html">CGU</a>
+        <button type="button" class="link-underline" data-consent-open>Gestion des cookies</button>
+      </nav>
+      <p class="footer__note">L'abus d'alcool est dangereux pour la santé, à consommer avec modération.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Fenêtre Zenchef -->
+<div class="zc-modal" data-zc-modal aria-hidden="true">
+  <div class="zc-modal__backdrop" data-zc-close></div>
+  <div class="zc-modal__panel" role="dialog" aria-modal="true" aria-label="Réservation Zenchef">
+    <button class="zc-modal__close" data-zc-close aria-label="Fermer">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <iframe data-zc-frame title="Réserver une table chez Slurp"></iframe>
+  </div>
+</div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/data/carte.js"></script>
+<script src="assets/js/gouttes.js"></script>
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/SplitText.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/consent.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+# ==========================================================================
+#  SLURP — Réglages du serveur (Hostinger, Apache / LiteSpeed)
+#  Ce fichier doit être déposé à la racine du site (dossier public_html).
+# ==========================================================================
+
+# ---------- Forcer le HTTPS (et rediriger http:// vers https://) ----------
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# ---------- Fichiers de travail : jamais servis ----------
+RewriteRule ^(index\.src\.html|LISEZMOI\.md)$ - [R=404,L]
+
+# ---------- Page d'erreur personnalisée ----------
+ErrorDocument 404 /404.html
+
+# ---------- En-têtes de sécurité ----------
+<IfModule mod_headers.c>
+  # Le navigateur ne passe plus jamais en http:// pendant 1 an
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+  Header always set Content-Security-Policy "upgrade-insecure-requests"
+</IfModule>
+
+# ---------- Compression (pages plus légères) ----------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/xml application/javascript text/javascript application/json image/svg+xml
+</IfModule>
+
+# ---------- Mise en cache dans le navigateur ----------
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 week"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+  ExpiresByType text/javascript "access plus 1 week"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+# ---------- Types de fichiers ----------
+AddType font/woff2 .woff2
+AddType image/webp .webp
+AddDefaultCharset UTF-8
