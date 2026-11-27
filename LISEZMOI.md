@@ -37,7 +37,6 @@ Si vous achetez les licences web d'Auster et de Decoy, il suffira d'ajouter leur
 
 ## Contenu provisoire à remplacer
 - Les photos : des photos d'illustration libres de droits (Unsplash), chargées depuis internet
-- Les mentions légales (`mentions-legales.html`) : le capital social reste à compléter (surligné dans la page)
 
 ## Mise en ligne
 Le site est statique : il suffit de déposer le dossier sur un hébergeur (Netlify, Vercel, OVH…) et d'y relier le nom de domaine.
