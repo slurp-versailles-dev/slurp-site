@@ -322,4 +322,7 @@ window.SLURP_I18N.de = {
   "Slurp, accueil": "Slurp, Startseite",
   "Réservations bientôt ouvertes": "Reservierungen bald möglich",
   "Les réservations en ligne ouvrent le {date}. D'ici là, une question ? Appelez-nous au {tel}.": "Online-Reservierungen sind ab dem {date} möglich. Fragen? Rufen Sie uns an: {tel}.",
+  "Ouverture le {date} dès {h}": "Eröffnung am {date} ab {h}",
+  "Fermé pour le moment": "Derzeit geschlossen",
+  "Nous ouvrons le {date} : première journée dès {h}. D'ici là, le lieu est fermé.": "Wir eröffnen am {date}: erster Tag ab {h}. Bis dahin ist geschlossen.",
 };

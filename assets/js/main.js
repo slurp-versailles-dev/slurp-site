@@ -81,6 +81,19 @@
     if (map) map.setAttribute("data-src", c.mapsEmbed); // chargée par consent.js si le visiteur accepte
   }
 
+  // Avant le premier jour d'ouverture : Slurp est fermé, on annonce la date
+  const beforeOpening = () => !!CFG.premiereOuverture && isoDate(parisNow()) < CFG.premiereOuverture;
+  function openingInfo(withWeekday) {
+    const [y, m, d] = CFG.premiereOuverture.split("-").map(Number);
+    const day = new Date(y, m - 1, d);
+    const fmt = withWeekday ? { weekday: "long", day: "numeric", month: "long" } : { day: "numeric", month: "long" };
+    const h = CFG.horaires[day.getDay()];
+    return {
+      date: new Intl.DateTimeFormat((I18N.info && I18N.info.locale) || "fr-FR", fmt).format(day),
+      h: h ? fmtH(h.ouverture) : "",
+    };
+  }
+
   function renderHours() {
     const lists = $$("[data-hours]");
     if (!lists.length) return;
@@ -102,7 +115,10 @@
       const cls = [g.days.includes(today) ? "is-today" : "", g.l === CLOSED ? "is-closed" : ""].join(" ").trim();
       return `<li class="${cls}"><span>${name.charAt(0).toUpperCase() + name.slice(1)}</span><span>${g.l}</span></li>`;
     }).join("");
-    lists.forEach((list) => (list.innerHTML = html));
+    const note = beforeOpening()
+      ? `<li class="hours__note">${T("Nous ouvrons le {date} : première journée dès {h}. D'ici là, le lieu est fermé.", openingInfo(true))}</li>`
+      : "";
+    lists.forEach((list) => (list.innerHTML = note + html));
   }
 
   function renderStatus() {
@@ -125,6 +141,11 @@
       text = next ? T("Fermé · ouvre {jour} à {h}", { jour: when, h: fmtH(next.ouverture) }) : T("Fermé");
     }
     hoursText = h ? T("Aujourd'hui : {de} – {a}", { de: fmtH(h.ouverture), a: fmtH(h.fermeture) }) : T("Fermé aujourd'hui");
+    if (beforeOpening()) {
+      open = false;
+      text = T("Ouverture le {date} dès {h}", openingInfo(false));
+      hoursText = T("Fermé pour le moment");
+    }
 
     $$("[data-status]").forEach((el) => {
       el.classList.toggle("is-open", open);
@@ -132,6 +153,13 @@
       $(".status__text", el).textContent = text;
     });
     $$("[data-today-hours]").forEach((el) => (el.textContent = hoursText));
+
+    // Bandeau en haut de l'accueil : annonce de l'ouverture
+    const pill = $(".hero__eyebrow");
+    if (pill && beforeOpening()) {
+      pill.classList.add("hero__eyebrow--opening");
+      pill.innerHTML = `<span class="pill__dot"></span>${T("Ouverture le {date} dès {h}", openingInfo(true))}`;
+    }
   }
 
   /* ------------------------------------------------------------------

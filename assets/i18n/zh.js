@@ -322,4 +322,7 @@ window.SLURP_I18N.zh = {
   "Slurp, accueil": "Slurp，首页",
   "Réservations bientôt ouvertes": "即将开放预订",
   "Les réservations en ligne ouvrent le {date}. D'ici là, une question ? Appelez-nous au {tel}.": "在线预订将于{date}开放。如有疑问，请致电 {tel}。",
+  "Ouverture le {date} dès {h}": "{date} {h} 起开业",
+  "Fermé pour le moment": "暂未营业",
+  "Nous ouvrons le {date} : première journée dès {h}. D'ici là, le lieu est fermé.": "我们将于{date}开业，首日 {h} 起营业。在此之前暂不营业。",
 };

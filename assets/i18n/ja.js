@@ -322,4 +322,7 @@ window.SLURP_I18N.ja = {
   "Slurp, accueil": "Slurp、トップページ",
   "Réservations bientôt ouvertes": "ご予約受付はまもなく開始",
   "Les réservations en ligne ouvrent le {date}. D'ici là, une question ? Appelez-nous au {tel}.": "オンライン予約は{date}より受付開始です。ご質問はお電話で：{tel}",
+  "Ouverture le {date} dès {h}": "{date}{h}よりオープン",
+  "Fermé pour le moment": "現在休業中",
+  "Nous ouvrons le {date} : première journée dès {h}. D'ici là, le lieu est fermé.": "{date}にオープンします。初日は{h}から営業。それまでは休業中です。",
 };

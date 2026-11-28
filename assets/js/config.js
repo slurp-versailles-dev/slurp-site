@@ -5,6 +5,11 @@
    ========================================================================== */
 
 window.SLURP_CONFIG = {
+  /* PREMIER JOUR D'OUVERTURE (AAAA-MM-JJ) : avant cette date, le site indique que
+     Slurp est fermé et annonce la date et l'heure d'ouverture (prise dans les horaires
+     ci-dessous). Le message disparaît tout seul ce jour-là. Mettez "" pour l'enlever. */
+  premiereOuverture: "2026-12-06",
+
   contact: {
     adresse: "31 rue Royale",
     ville: "78000 Versailles",

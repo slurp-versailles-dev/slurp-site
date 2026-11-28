@@ -338,4 +338,7 @@ window.SLURP_I18N.en = {
   "Slurp, accueil": "Slurp, home",
   "Réservations bientôt ouvertes": "Bookings opening soon",
   "Les réservations en ligne ouvrent le {date}. D'ici là, une question ? Appelez-nous au {tel}.": "Online bookings open on {date}. In the meantime, any questions? Call us on {tel}.",
+  "Ouverture le {date} dès {h}": "Opening on {date} from {h}",
+  "Fermé pour le moment": "Currently closed",
+  "Nous ouvrons le {date} : première journée dès {h}. D'ici là, le lieu est fermé.": "We open on {date}: first day from {h}. Until then, we're closed.",
 };
