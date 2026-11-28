@@ -336,4 +336,6 @@ window.SLURP_I18N.en = {
   "Retour à l'accueil": "Back to homepage",
   "Voir la carte": "See the menu",
   "Slurp, accueil": "Slurp, home",
+  "Réservations bientôt ouvertes": "Bookings opening soon",
+  "Les réservations en ligne ouvrent le {date}. D'ici là, une question ? Appelez-nous au {tel}.": "Online bookings open on {date}. In the meantime, any questions? Call us on {tel}.",
 };

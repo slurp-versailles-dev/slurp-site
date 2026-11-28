@@ -320,4 +320,6 @@ window.SLURP_I18N.ja = {
   "Retour à l'accueil": "トップページへ",
   "Voir la carte": "メニューを見る",
   "Slurp, accueil": "Slurp、トップページ",
+  "Réservations bientôt ouvertes": "ご予約受付はまもなく開始",
+  "Les réservations en ligne ouvrent le {date}. D'ici là, une question ? Appelez-nous au {tel}.": "オンライン予約は{date}より受付開始です。ご質問はお電話で：{tel}",
 };

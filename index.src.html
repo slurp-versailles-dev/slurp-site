@@ -302,7 +302,7 @@
 
         <!-- Confirmation -->
         <div class="booking__done" data-booking-done hidden>
-          <svg class="booking__done-emblem" viewBox="308 170 216 330"><use href="#sym-emblem"/></svg>
+          <svg class="booking__done-emblem"><use href="#sym-emblem"/></svg>
           <h3>Merci&nbsp;!</h3>
           <p data-done-text>Votre demande est prête à partir.</p>
           <button type="button" class="link-underline" data-booking-reset>Faire une autre demande</button>
@@ -536,7 +536,7 @@
         <p class="booking__error" data-events-error role="alert" hidden></p>
 
         <div class="booking__done" data-events-done hidden>
-          <svg class="booking__done-emblem" viewBox="308 170 216 330"><use href="#sym-emblem"/></svg>
+          <svg class="booking__done-emblem"><use href="#sym-emblem"/></svg>
           <h3>Merci&nbsp;!</h3>
           <p data-events-done-text>Votre demande est prête à partir.</p>
           <button type="button" class="link-underline" data-events-reset>Faire une autre demande</button>
@@ -653,17 +653,6 @@
     </div>
   </div>
 </footer>
-
-<!-- Fenêtre Zenchef -->
-<div class="zc-modal" data-zc-modal aria-hidden="true">
-  <div class="zc-modal__backdrop" data-zc-close></div>
-  <div class="zc-modal__panel" role="dialog" aria-modal="true" aria-label="Réservation Zenchef">
-    <button class="zc-modal__close" data-zc-close aria-label="Fermer">
-      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
-    </button>
-    <iframe data-zc-frame title="Réserver une table chez Slurp"></iframe>
-  </div>
-</div>
 
 <script src="assets/js/config.js"></script>
 <script src="assets/data/carte.js"></script>

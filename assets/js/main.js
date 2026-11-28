@@ -238,6 +238,20 @@
     const form = $("[data-booking]");
     if (!form) return { setService() {} };
     const R = CFG.reservation;
+
+    // Réservations pas encore ouvertes : on remplace le formulaire par un message.
+    if (R.ouvertureLe && isoDate(parisNow()) < R.ouvertureLe) {
+      const [y, m, d] = R.ouvertureLe.split("-").map(Number);
+      const date = new Intl.DateTimeFormat((I18N.info && I18N.info.locale) || "fr-FR", { day: "numeric", month: "long" }).format(new Date(y, m - 1, d));
+      const tel = CFG.contact.telephones[0];
+      const pause = document.createElement("div");
+      pause.className = "booking booking--pause";
+      pause.innerHTML = `<svg class="booking__done-emblem" aria-hidden="true"><use href="#sym-emblem"/></svg>`
+        + `<h3>${T("Réservations bientôt ouvertes")}</h3>`
+        + `<p>${T("Les réservations en ligne ouvrent le {date}. D'ici là, une question ? Appelez-nous au {tel}.", { date: `<strong>${date}</strong>`, tel: `<a class="link-underline" href="${telHref(tel)}">${tel}</a>` })}</p>`;
+      form.replaceWith(pause);
+      return { setService() {} };
+    }
     const useZenchef = !!(R.zenchefRid && String(R.zenchefRid).trim());
     const state = { service: "brunch", pax: 2, date: null, slot: null };
 
@@ -383,25 +397,32 @@
       if (animate) gsap.fromTo(error, { x: -8 }, { x: 0, duration: .5, ease: "elastic.out(1, .4)" });
     }
 
+    /* Module Zenchef officiel (SDK), chargé seulement au premier clic :
+       aucun service tiers n'est contacté tant que le visiteur ne veut pas réserver. */
+    const zcLang = (I18N.info && I18N.info.zenchef) || "fr";
+    const zcUrl = () => `https://bookings.zenchef.com/results?rid=${encodeURIComponent(R.zenchefRid)}&lang=${zcLang}`;
+    let zcState = null;
     function openZenchef() {
-      const url = `https://bookings.zenchef.com/results?rid=${encodeURIComponent(R.zenchefRid)}&pid=1001&lang=${(I18N.info && I18N.info.zenchef) || "fr"}`;
-      const modal = $("[data-zc-modal]");
-      const frame = $("[data-zc-frame]");
-      if (!modal || !frame) { window.open(url, "_blank", "noopener"); return; }
-      if (frame.src !== url) frame.src = url;
-      modal.classList.add("is-open");
-      modal.setAttribute("aria-hidden", "false");
-      lenis && lenis.stop();
-      $(".zc-modal__close", modal).focus();
+      if (window.ZenchefWidget) { window.ZenchefWidget.open(); return; }
+      if (zcState === "loading") return;
+      if (zcState === "failed") { window.open(zcUrl(), "_blank", "noopener"); return; }
+      zcState = "loading";
+      const cfg = document.createElement("div");
+      cfg.className = "zc-widget-config";
+      cfg.setAttribute("data-restaurant", R.zenchefRid);
+      cfg.setAttribute("data-lang", zcLang);
+      cfg.setAttribute("data-open", "true");
+      cfg.setAttribute("data-hide-default-button", "");
+      document.body.appendChild(cfg);
+      const js = document.createElement("script");
+      js.id = "zenchef-sdk"; js.async = true;
+      js.src = "https://sdk.zenchef.com/v1/sdk.min.js";
+      js.onload = () => { zcState = "ready"; };
+      js.onerror = () => { zcState = "failed"; cfg.remove(); window.open(zcUrl(), "_blank", "noopener"); };
+      document.head.appendChild(js);
     }
-    function closeZenchef() {
-      const modal = $("[data-zc-modal]");
-      modal.classList.remove("is-open");
-      modal.setAttribute("aria-hidden", "true");
-      lenis && lenis.start();
-    }
-    $$("[data-zc-close]").forEach((b) => b.addEventListener("click", closeZenchef));
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeZenchef(); });
+    window.addEventListener("zc-widget-opened", () => lenis && lenis.stop());
+    window.addEventListener("zc-widget-closed", () => lenis && lenis.start());
 
     form.addEventListener("submit", async (e) => {
       e.preventDefault();

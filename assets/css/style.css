@@ -676,27 +676,15 @@ body::after {
   padding: clamp(3rem, 12vh, 7rem) 2rem 2rem; border-radius: inherit; background: var(--creme);
 }
 .booking__done[hidden] { display: none; }
+.booking--pause { display: grid; align-content: center; justify-items: center; gap: .8rem; text-align: center; min-height: 22rem; }
+.booking--pause h3 { text-wrap: balance; word-break: keep-all; font-family: var(--f-title); font-weight: 300; font-size: clamp(2rem, 3.4vw, 2.6rem); letter-spacing: -.03em; line-height: 1.05; }
+.booking--pause p { max-width: 30rem; color: var(--ink-soft); line-height: 1.55; }
+.booking--pause p strong { color: var(--ink); font-weight: 600; }
 .booking__done-emblem { width: 70px; aspect-ratio: 216 / 330; fill: var(--terracotta); margin-bottom: .6rem; }
 .booking__done h3 { font-family: var(--f-title); font-weight: 300; font-size: 2.6rem; letter-spacing: -.03em; }
 .booking__done p { max-width: 26rem; color: var(--ink-soft); }
 .booking__done button { margin-top: 1rem; font-weight: 600; color: var(--terracotta-ink); }
 
-/* Fenêtre Zenchef */
-.zc-modal { position: fixed; inset: 0; z-index: 220; display: grid; place-items: center; pointer-events: none; visibility: hidden; }
-.zc-modal.is-open { pointer-events: auto; visibility: visible; }
-.zc-modal__backdrop { position: absolute; inset: 0; background: rgba(46, 44, 29, .5); backdrop-filter: blur(6px); opacity: 0; transition: opacity .5s; }
-.zc-modal.is-open .zc-modal__backdrop { opacity: 1; }
-.zc-modal__panel {
-  position: relative; width: min(520px, 94vw); height: min(780px, 90svh);
-  border-radius: 1.8rem; overflow: hidden; background: var(--creme);
-  transform: translateY(40px) scale(.96); opacity: 0;
-  transition: transform .6s var(--ease-out), opacity .4s;
-}
-.zc-modal.is-open .zc-modal__panel { transform: none; opacity: 1; }
-.zc-modal__panel iframe { width: 100%; height: 100%; border: 0; }
-.zc-modal__close { position: absolute; top: .8rem; right: .8rem; z-index: 2; display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: var(--sousbois); color: var(--creme); transition: transform .5s var(--ease-out); }
-.zc-modal__close:hover { transform: rotate(90deg); }
-.zc-modal__close svg { width: 1.1rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
 
 /* ==========================================================================
    Infos pratiques

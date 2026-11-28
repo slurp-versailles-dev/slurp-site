@@ -320,4 +320,6 @@ window.SLURP_I18N.es = {
   "Retour à l'accueil": "Volver al inicio",
   "Voir la carte": "Ver la carta",
   "Slurp, accueil": "Slurp, inicio",
+  "Réservations bientôt ouvertes": "Reservas disponibles muy pronto",
+  "Les réservations en ligne ouvrent le {date}. D'ici là, une question ? Appelez-nous au {tel}.": "Las reservas en línea se abren el {date}. Mientras tanto, ¿alguna pregunta? Llámenos al {tel}.",
 };

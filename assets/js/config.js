@@ -57,16 +57,22 @@ window.SLURP_CONFIG = {
   },
 
   reservation: {
+    /* OUVERTURE DES RÉSERVATIONS : avant cette date (AAAA-MM-JJ), le formulaire est
+       remplacé par un message « Réservations bientôt ouvertes » avec le téléphone.
+       Le formulaire réapparaît tout seul ce jour-là. Mettez "" pour l'afficher tout de suite. */
+    ouvertureLe: "2026-12-03",
+
     joursOuverts: 30,        // jusqu'à combien de jours à l'avance on peut réserver
     couvertsMax: 6,          // au-delà : on invite à appeler (groupes / privatisation)
     delaiMinutes: 60,        // on ne peut pas réserver un créneau qui commence dans moins de X minutes
 
-    /* ZENCHEF : collez ici votre identifiant restaurant (le nombre après « rid= »
-       dans votre lien de réservation Zenchef). Dès qu'il est renseigné, le bouton
-       de réservation ouvre le module Zenchef avec les disponibilités en temps réel. */
-    zenchefRid: "",
+    /* ZENCHEF : identifiant restaurant, c'est la valeur de data-restaurant dans le
+       code du widget Zenchef (rpid_…). Tant qu'il est renseigné, le bouton de
+       réservation ouvre le module Zenchef avec les disponibilités en temps réel.
+       Videz-le ("") pour revenir aux demandes de réservation par e-mail. */
+    zenchefRid: "",          // Slurp : "rpid_39W1JW80", à coller ici quand le module Zenchef sera activé
 
-    /* Tant que zenchefRid est vide, la demande est envoyée par e-mail :
+    /* Si zenchefRid est vide, la demande est envoyée par e-mail :
        - "mailto"    : ouvre la messagerie du client avec la demande pré-remplie
        - "formspree" : envoie la demande directement par e-mail via Formspree (renseigner formspreeId) */
     modeSecours: "mailto",

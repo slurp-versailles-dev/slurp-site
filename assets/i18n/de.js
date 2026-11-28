@@ -320,4 +320,6 @@ window.SLURP_I18N.de = {
   "Retour à l'accueil": "Zur Startseite",
   "Voir la carte": "Zur Speisekarte",
   "Slurp, accueil": "Slurp, Startseite",
+  "Réservations bientôt ouvertes": "Reservierungen bald möglich",
+  "Les réservations en ligne ouvrent le {date}. D'ici là, une question ? Appelez-nous au {tel}.": "Online-Reservierungen sind ab dem {date} möglich. Fragen? Rufen Sie uns an: {tel}.",
 };
