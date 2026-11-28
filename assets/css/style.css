@@ -659,7 +659,7 @@ body::after {
   transition: box-shadow .35s;
 }
 .field input:focus, .field textarea:focus { outline: none; box-shadow: inset 0 0 0 1.5px var(--terracotta), 0 0 0 4px rgba(186, 111, 70, .15); }
-.field span { position: absolute; left: 1.2rem; top: 1.05rem; color: var(--ink-soft); font-size: 1rem; pointer-events: none; transform-origin: left top; transition: transform .35s var(--ease-out), color .35s; }
+.field span { position: absolute; left: 1.2rem; top: 1.05rem; max-width: calc(100% - 2.4rem); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--ink-soft); font-size: 1rem; pointer-events: none; transform-origin: left top; transition: transform .35s var(--ease-out), color .35s; }
 .field input:focus + span, .field input:not(:placeholder-shown) + span,
 .field textarea:focus + span, .field textarea:not(:placeholder-shown) + span { transform: translateY(-.6rem) scale(.74); color: var(--terracotta-ink); }
 .field.is-invalid input { box-shadow: inset 0 0 0 1.5px #b3261e; }
@@ -948,7 +948,7 @@ html:not([data-lang="fr"]) .legal__lang { display: block; }
   .hero__card-addr { grid-column: 1; grid-row: auto; margin-top: .4rem; justify-self: start; }
   .services { grid-template-columns: 1fr 1fr; gap: .6rem; }
   .service__card { padding: 1rem; }
-  .fields { grid-template-columns: 1fr; }
+  .fields, .fields.fields--3 { grid-template-columns: 1fr; }
   .days__nav { display: none; }
   .booking__summary .btn { width: 100%; }
   .tabs { display: flex; flex-wrap: nowrap; overflow-x: auto; border-radius: 1.4rem; scrollbar-width: none; }
