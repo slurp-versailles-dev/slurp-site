@@ -56,8 +56,10 @@
     setTimeout(function () { html.classList.remove("i18n-pending"); }, 2500);
     /* Les demandes envoyées par e-mail au restaurant sont rédigées en anglais
        pour les visiteurs étrangers : on charge donc aussi le fichier anglais. */
-    if (lang !== "en") document.write('<script src="' + base + 'assets/i18n/en.js"><\/script>');
-    document.write('<script src="' + base + 'assets/i18n/' + lang + '.js"><\/script>');
+    // ?v=… : numéro de version ajouté à la publication, pour que les navigateurs prennent la dernière traduction
+    var ver = (me && me.match(/\?v=\w+/) || [""])[0];
+    if (lang !== "en") document.write('<script src="' + base + 'assets/i18n/en.js' + ver + '"><\/script>');
+    document.write('<script src="' + base + 'assets/i18n/' + lang + '.js' + ver + '"><\/script>');
   }
 
   /* ---------- Traduction d'une phrase ---------- */
