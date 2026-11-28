@@ -82,8 +82,8 @@
   }
 
   function renderHours() {
-    const list = $("[data-hours]");
-    if (!list) return;
+    const lists = $$("[data-hours]");
+    if (!lists.length) return;
     const today = parisNow().getDay();
     const order = [1, 2, 3, 4, 5, 6, 0];
     const CLOSED = T("Fermé");
@@ -96,12 +96,13 @@
       if (last && last.l === l) last.days.push(d);
       else groups.push({ l, days: [d] });
     });
-    list.innerHTML = groups.map((g) => {
+    const html = groups.map((g) => {
       const first = JOURS[g.days[0]], lastD = JOURS[g.days[g.days.length - 1]];
       const name = g.days.length > 1 ? `${first} → ${lastD}` : first;
       const cls = [g.days.includes(today) ? "is-today" : "", g.l === CLOSED ? "is-closed" : ""].join(" ").trim();
       return `<li class="${cls}"><span>${name.charAt(0).toUpperCase() + name.slice(1)}</span><span>${g.l}</span></li>`;
     }).join("");
+    lists.forEach((list) => (list.innerHTML = html));
   }
 
   function renderStatus() {
