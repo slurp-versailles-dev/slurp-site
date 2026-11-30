@@ -1,14 +1,14 @@
 /* ==========================================================================
    SLURP — Consentement aux cookies
    Deux services déposent des cookies, et seulement avec l'accord du visiteur :
-   - Google Tag Manager (mesure de fréquentation), identifiant GTM_ID ci-dessous ;
+   - Google Tag Manager (mesure de fréquentation), identifiants GTM_IDS ci-dessous ;
    - la carte Google Maps (section « Nous trouver »).
    « Accepter » autorise les deux ; « Afficher la carte » n'autorise que la carte.
    Le choix est gardé 6 mois. Lien « Gestion des cookies » : tout élément [data-consent-open].
    ========================================================================== */
 (function () {
   "use strict";
-  var GTM_ID = "GTM-57KJL8MS"; // Google Tag Manager ("" pour le désactiver)
+  var GTM_IDS = ["GTM-57KJL8MS", "GTM-WJB7L4QG"]; // conteneurs Google Tag Manager ([] pour désactiver)
   var VERSION = 2;             // à augmenter si les services changent : le bandeau est alors reposé
   var KEY = "slurp-consent";
   var MAX_AGE = 182 * 24 * 3600 * 1000; // 6 mois (recommandation CNIL)
@@ -100,17 +100,19 @@
   var gtmLoaded = false;
   function gtag() { window.dataLayer.push(arguments); }
   function syncStats(c) {
-    if (!GTM_ID) return;
+    if (!GTM_IDS.length) return;
     var ok = !!(c && c.stats);
     window.dataLayer = window.dataLayer || [];
     if (ok && !gtmLoaded) {
       gtmLoaded = true;
       gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
       window.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
-      var s = document.createElement("script");
-      s.async = true;
-      s.src = "https://www.googletagmanager.com/gtm.js?id=" + GTM_ID;
-      document.head.appendChild(s);
+      GTM_IDS.forEach(function (id) {
+        var s = document.createElement("script");
+        s.async = true;
+        s.src = "https://www.googletagmanager.com/gtm.js?id=" + id;
+        document.head.appendChild(s);
+      });
     } else if (!ok && gtmLoaded) {
       // retrait de l'accord : on coupe la mesure et on efface les cookies Google Analytics
       gtag("consent", "update", { analytics_storage: "denied" });
