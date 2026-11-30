@@ -1,14 +1,15 @@
 /* ==========================================================================
    SLURP — Consentement aux cookies
    Deux services déposent des cookies, et seulement avec l'accord du visiteur :
-   - Google Tag Manager (mesure de fréquentation), identifiants GTM_IDS ci-dessous ;
+   - Google Tag Manager (mesure de fréquentation) : chargé en haut de chaque page
+     (voir GTM_IDS dans /tmp/build/build.py), en mode « refusé par défaut » (Consent Mode v2).
+     Ce fichier lui transmet ensuite le choix du visiteur ;
    - la carte Google Maps (section « Nous trouver »).
    « Accepter » autorise les deux ; « Afficher la carte » n'autorise que la carte.
    Le choix est gardé 6 mois. Lien « Gestion des cookies » : tout élément [data-consent-open].
    ========================================================================== */
 (function () {
   "use strict";
-  var GTM_IDS = ["GTM-57KJL8MS", "GTM-WJB7L4QG"]; // conteneurs Google Tag Manager ([] pour désactiver)
   var VERSION = 2;             // à augmenter si les services changent : le bandeau est alors reposé
   var KEY = "slurp-consent";
   var MAX_AGE = 182 * 24 * 3600 * 1000; // 6 mois (recommandation CNIL)
@@ -96,36 +97,28 @@
     sync(read());
   }
 
-  /* ---------- Google Tag Manager (mesure de fréquentation) ---------- */
-  var gtmLoaded = false;
+  /* ---------- Google Tag Manager : transmission du choix (Consent Mode v2) ---------- */
+  var lastStats = null;
   function gtag() { window.dataLayer.push(arguments); }
   function syncStats(c) {
-    if (!GTM_IDS.length) return;
-    var ok = !!(c && c.stats);
     window.dataLayer = window.dataLayer || [];
-    if (ok && !gtmLoaded) {
-      gtmLoaded = true;
-      gtag("consent", "default", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
-      window.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
-      GTM_IDS.forEach(function (id) {
-        var s = document.createElement("script");
-        s.async = true;
-        s.src = "https://www.googletagmanager.com/gtm.js?id=" + id;
-        document.head.appendChild(s);
-      });
-    } else if (!ok && gtmLoaded) {
-      // retrait de l'accord : on coupe la mesure et on efface les cookies Google Analytics
-      gtag("consent", "update", { analytics_storage: "denied" });
-      document.cookie.split(";").forEach(function (k) {
-        var name = k.split("=")[0].trim();
-        if (/^_ga|^_gid|^_gat/.test(name)) {
-          var host = location.hostname.replace(/^www\./, "");
-          ["", "; domain=" + host, "; domain=." + host].forEach(function (d) {
-            document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" + d;
-          });
-        }
-      });
-    }
+    var ok = !!(c && c.stats);
+    if (ok === lastStats) return;
+    var first = lastStats === null;
+    lastStats = ok;
+    if (first) return; // l'état initial est déjà posé dans le <head>
+    gtag("consent", "update", { analytics_storage: ok ? "granted" : "denied" });
+    if (ok) return;
+    // retrait de l'accord : on efface les cookies Google Analytics
+    document.cookie.split(";").forEach(function (k) {
+      var name = k.split("=")[0].trim();
+      if (/^_ga|^_gid|^_gat/.test(name)) {
+        var host = location.hostname.replace(/^www\./, "");
+        ["", "; domain=" + host, "; domain=." + host].forEach(function (d) {
+          document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" + d;
+        });
+      }
+    });
   }
 
   function init() {
