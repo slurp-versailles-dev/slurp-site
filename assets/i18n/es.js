@@ -302,7 +302,7 @@ window.SLURP_I18N.es = {
   "Gestion des cookies": "Gestión de cookies",
   "Cookies": "Cookies",
   "Un cookie ?": "¿Una cookie?",
-  "Pas de publicité ni de mesure d'audience ici. Seule la carte Google Maps dépose des cookies, et uniquement si vous l'acceptez.": "Aquí no hay publicidad ni medición de audiencia. Solo el mapa de Google Maps instala cookies, y únicamente si lo aceptas.",
+  "Avec votre accord, nous mesurons la fréquentation du site (Google Tag Manager) et affichons la carte Google Maps. Ces deux services déposent des cookies. Aucune publicité ici.": "Con su consentimiento, medimos las visitas al sitio (Google Tag Manager) y mostramos el mapa de Google Maps. Ambos servicios instalan cookies. Aquí no hay publicidad.",
   "En savoir plus": "Más información",
   "Refuser": "Rechazar",
   "Accepter": "Aceptar",

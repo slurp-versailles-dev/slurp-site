@@ -302,7 +302,7 @@ window.SLURP_I18N.zh = {
   "Gestion des cookies": "Cookie 设置",
   "Cookies": "Cookie",
   "Un cookie ?": "来块饼干（Cookie）？",
-  "Pas de publicité ni de mesure d'audience ici. Seule la carte Google Maps dépose des cookies, et uniquement si vous l'acceptez.": "本网站没有广告，也不做流量统计。只有 Google 地图会放置 Cookie，而且仅在您同意后才会加载。",
+  "Avec votre accord, nous mesurons la fréquentation du site (Google Tag Manager) et affichons la carte Google Maps. Ces deux services déposent des cookies. Aucune publicité ici.": "经您同意后，我们会统计网站访问量（Google Tag Manager）并显示 Google 地图。这两项服务都会设置 Cookie。本站没有广告。",
   "En savoir plus": "了解更多",
   "Refuser": "拒绝",
   "Accepter": "接受",

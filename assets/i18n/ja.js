@@ -302,7 +302,7 @@ window.SLURP_I18N.ja = {
   "Gestion des cookies": "Cookie の設定",
   "Cookies": "Cookie",
   "Un cookie ?": "Cookie について",
-  "Pas de publicité ni de mesure d'audience ici. Seule la carte Google Maps dépose des cookies, et uniquement si vous l'acceptez.": "広告やアクセス解析は使用していません。Cookie を設定するのは Google マップのみで、同意いただいた場合に限ります。",
+  "Avec votre accord, nous mesurons la fréquentation du site (Google Tag Manager) et affichons la carte Google Maps. Ces deux services déposent des cookies. Aucune publicité ici.": "ご同意いただいた場合、サイトの訪問数を計測し（Google Tag Manager）、Google マップを表示します。どちらのサービスも Cookie を使用します。広告はありません。",
   "En savoir plus": "詳しく見る",
   "Refuser": "拒否する",
   "Accepter": "同意する",

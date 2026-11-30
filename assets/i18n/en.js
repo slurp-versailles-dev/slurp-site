@@ -318,7 +318,7 @@ window.SLURP_I18N.en = {
   "Gestion des cookies": "Cookie settings",
   "Cookies": "Cookies",
   "Un cookie ?": "A cookie?",
-  "Pas de publicité ni de mesure d'audience ici. Seule la carte Google Maps dépose des cookies, et uniquement si vous l'acceptez.": "No advertising or audience tracking here. Only the Google Maps map sets cookies, and only if you accept.",
+  "Avec votre accord, nous mesurons la fréquentation du site (Google Tag Manager) et affichons la carte Google Maps. Ces deux services déposent des cookies. Aucune publicité ici.": "With your consent, we measure site traffic (Google Tag Manager) and show the Google Maps map. Both services set cookies. No advertising here.",
   "En savoir plus": "Learn more",
   "Refuser": "Decline",
   "Accepter": "Accept",
