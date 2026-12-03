@@ -281,6 +281,17 @@
       form.replaceWith(pause);
       return { setService() {} };
     }
+
+    // Zenchef : le module de réservation est intégré directement dans la page, à la place du formulaire
+    if (R.zenchefRid && String(R.zenchefRid).trim()) {
+      const zl = (I18N.info && I18N.info.zenchef) || "fr";
+      const color = String(R.zenchefCouleur || "925737").replace("#", "");
+      const box = document.createElement("div");
+      box.className = "booking booking--zenchef";
+      box.innerHTML = `<iframe src="https://bookings.zenchef.com/results?rid=${encodeURIComponent(R.zenchefRid)}&lang=${zl}&sdk=1&primaryColor=${color}" title="${T("Réserver une table chez Slurp")}" loading="lazy"></iframe>`;
+      form.replaceWith(box);
+      return { setService() {} };
+    }
     const useZenchef = !!(R.zenchefRid && String(R.zenchefRid).trim());
     const state = { service: "brunch", pax: 2, date: null, slot: null };
 

@@ -76,6 +76,7 @@ window.SLURP_CONFIG = {
        réservation ouvre le module Zenchef avec les disponibilités en temps réel.
        Videz-le ("") pour revenir aux demandes de réservation par e-mail. */
     zenchefRid: "rpid_39W1JW80",
+    zenchefCouleur: "925737",  // couleur du module Zenchef intégré (code couleur sans #)
 
     /* Si zenchefRid est vide, la demande est envoyée par e-mail :
        - "mailto"    : ouvre la messagerie du client avec la demande pré-remplie
