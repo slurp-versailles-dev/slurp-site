@@ -75,7 +75,7 @@ window.SLURP_CONFIG = {
        code du widget Zenchef (rpid_…). Tant qu'il est renseigné, le bouton de
        réservation ouvre le module Zenchef avec les disponibilités en temps réel.
        Videz-le ("") pour revenir aux demandes de réservation par e-mail. */
-    zenchefRid: "",          // Slurp : "rpid_39W1JW80", à coller ici quand le module Zenchef sera activé
+    zenchefRid: "rpid_39W1JW80",
 
     /* Si zenchefRid est vide, la demande est envoyée par e-mail :
        - "mailto"    : ouvre la messagerie du client avec la demande pré-remplie
