@@ -144,7 +144,7 @@ window.SLURP_I18N.es = {
   "Siège social : 31 rue Royale, 78000 Versailles": "Domicilio social: 31 rue Royale, 78000 Versalles, Francia",
   "SIRET : 102 220 910 00016 · RCS Versailles 102 220 910": "SIRET: 102 220 910 00016 · RCS Versailles 102 220 910",
   "N° de TVA intracommunautaire : FR55 102 220 910": "N.º de IVA intracomunitario: FR55 102 220 910",
-  "Contact : slurp.versailles@gmail.com · 06 27 91 26 61": "Contacto: slurp.versailles@gmail.com · 06 27 91 26 61",
+  "Contact : slurp.versailles@gmail.com · 01 80 90 28 66": "Contacto: slurp.versailles@gmail.com · 01 80 90 28 66",
   "Directrice de la publication : Noellie Audoynaud, gérante": "Directora de la publicación: Noellie Audoynaud, gerente",
   "Hébergement": "Alojamiento",
   "Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis ·": "Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, Estados Unidos ·",

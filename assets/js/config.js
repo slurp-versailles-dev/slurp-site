@@ -14,7 +14,7 @@ window.SLURP_CONFIG = {
     adresse: "31 rue Royale",
     ville: "78000 Versailles",
     quartier: "Quartier Saint-Louis",
-    telephones: ["06 27 91 26 61", "06 08 07 44 33"],
+    telephones: ["01 80 90 28 66"],
     email: "slurp.versailles@gmail.com",
     instagram: "slurp_versailles",
     // Lien Google Maps (itinéraire) et carte intégrée
