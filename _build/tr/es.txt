@@ -23,7 +23,7 @@
 26|Reservar un brunch
 27|La noche
 28|Reservar para la noche
-29|El interior de Slurp: barra de cerámica terracota, banqueta verde y botellero de madera
+29|El salón de Slurp: sofá verde, mesa baja de madera y la barra
 30|Café de especialidad · Brunch · Vinos naturales ·
 31|Descubrir el lugar
 32|Café de especialidad
@@ -55,7 +55,7 @@
 58|Tu solicitud está lista para enviar.
 59|Hacer otra solicitud
 60|Slurp es una cafetería y bar de vinos naturales concebido como un verdadero <em>oasis urbano</em> en el corazón de Versalles.
-61|Materiales de Slurp: cerámica terracota, madera, mimbre y plantas
+61|La sala de Slurp vista desde una mesa, con la carta y una lámpara dorada
 62|Pensado para compartir y disfrutar juntos, Slurp pone en valor los productos de temporada, los productores locales y una propuesta mayoritariamente vegetal. Un lugar al que se viene a tomar el café por la mañana, hacer brunch a mediodía, tomar una copa por la noche y, sobre todo: <strong>tomarse su tiempo</strong>.
 63|Una carta que sigue al mercado y cambia al ritmo de las cosechas.
 64|Hortelanos, queseros y tostadores elegidos con cuidado.
@@ -65,16 +65,16 @@
 68|Mañana
 69|Mediodía
 70|Noche
-71|Latte art servido en la barra (foto ilustrativa)
+71|Un latte y un dulce casero en una mesa de Slurp
 72|Desde las 8:30 entre semana, las 9:30 el fin de semana
 73|Por la mañana, <em>un café</em>
 74|Espresso, filtro V60, flat white o matcha latte: café de especialidad de tostadores independientes y dulces caseros para empezar bien el día.
 75|Ver los cafés
-76|Una torre de pancakes de arándanos para el brunch (foto ilustrativa)
+76|Las tortitas Cocoricain con beicon y huevo, en el brunch
 77|De 10:00 a 14:00, de martes a domingo
 78|A mediodía, <em>brunch</em>
 79|Salado o dulce, platos generosos y caseros: tostada Burratissima, gofres esponjosos, pancakes, dahl cremoso… con productos de temporada y productores locales.
-80|Vino tinto servido en una copa en la mesa (foto ilustrativa)
+80|La bodega de vinos naturales de Slurp
 81|De martes a sábado, de 18:30 a 22:00
 82|Por la noche, <em>una copa</em>
 83|Vinos naturales por copa o por botella, más de 50 referencias en bodega y tapas para compartir: tabla Slurp, camembert asado, trío de dips…
@@ -108,13 +108,13 @@
 111|Enviar mi solicitud
 112|Un vistazo <em>a Slurp</em>
 113|Seguir a @slurp_versailles
-115|Latte art (foto ilustrativa)
-116|Pancakes con frutos rojos (foto ilustrativa)
-117|Una copa de vino rosado (foto ilustrativa)
-118|Mesa de madera y ramo de flores (foto ilustrativa)
-119|Pancakes de arándanos (foto ilustrativa)
-120|Una copa de vino tinto y uvas (foto ilustrativa)
-121|Un café sobre una mesa redonda (foto ilustrativa)
+115|Capuchino, cookie y bizcocho marmolado casero
+116|Pomme perdue (torrija de manzana) con una bola de helado
+117|La fachada verde de Slurp, rue Royale en Versalles
+118|Un matcha latte
+119|La barra y su sillón
+120|La sala y sus mesas redondas
+121|La barra y la vinoteca
 122|Rue Royale, <em>Versalles</em>
 123|Dirección
 124|Barrio Saint-Louis, a pocos minutos a pie del Palacio.

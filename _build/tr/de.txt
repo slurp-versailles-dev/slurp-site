@@ -23,7 +23,7 @@
 26|Brunch reservieren
 27|Abends
 28|Für den Abend reservieren
-29|Das Innere von Slurp: Theke aus Terrakotta-Keramik, grüne Sitzbank und Weinregal aus Holz
+29|Die Lounge von Slurp: grünes Sofa, Couchtisch aus Holz und die Bartheke
 30|Specialty Coffee · Brunch · Naturweine ·
 31|Den Ort entdecken
 32|Specialty Coffee
@@ -55,7 +55,7 @@
 58|Ihre Anfrage ist bereit zum Absenden.
 59|Neue Anfrage stellen
 60|Slurp ist ein Coffeeshop &amp; eine Naturweinbar, gedacht als echte <em>urbane Oase</em> im Herzen von Versailles.
-61|Materialien von Slurp: Terrakotta-Keramik, Holz, Korbgeflecht und Pflanzen
+61|Der Gastraum von Slurp vom Tisch aus, mit Speisekarte und goldener Lampe
 62|Rund um Teilen und Geselligkeit gedacht, stellt Slurp saisonale Produkte, lokale Erzeuger und eine überwiegend pflanzliche Küche in den Mittelpunkt. Ein Ort für den Kaffee am Morgen, den Brunch am Mittag, ein Glas am Abend und vor allem: <strong>um sich Zeit zu nehmen</strong>.
 63|Eine Karte, die dem Markt folgt und sich mit den Ernten ändert.
 64|Gemüsebauern, Käser und Röster, sorgfältig ausgewählt.
@@ -65,16 +65,16 @@
 68|Morgens
 69|Mittags
 70|Abends
-71|Latte Art an der Theke (Beispielfoto)
+71|Ein Latte und eine hausgemachte Leckerei auf einem Tisch bei Slurp
 72|Ab 8:30 Uhr unter der Woche, 9:30 Uhr am Wochenende
 73|Am Morgen <em>ein Kaffee</em>
 74|Espresso, V60-Filter, Flat White oder Matcha Latte: Specialty Coffee von unabhängigen Röstereien und hausgemachte Leckereien für einen guten Start.
 75|Zu den Kaffees
-76|Ein Stapel Blaubeer-Pancakes zum Brunch (Beispielfoto)
+76|Cocoricain-Pancakes mit Bacon und Ei zum Brunch
 77|10 bis 14 Uhr, Dienstag bis Sonntag
 78|Am Mittag <em>wird gebruncht</em>
 79|Herzhaft oder süß, großzügige hausgemachte Teller: Burratissima-Toast, fluffige Waffeln, Pancakes, cremiges Dal… mit saisonalen Produkten von lokalen Erzeugern.
-80|Rotwein wird am Tisch eingeschenkt (Beispielfoto)
+80|Der Naturweinkeller von Slurp
 81|Dienstag bis Samstag, 18:30 bis 22 Uhr
 82|Am Abend <em>ein Glas</em>
 83|Naturweine im Glas oder in der Flasche, über 50 Referenzen im Keller und Tapas zum Teilen: Slurp-Platte, gebackener Camembert, Dip-Trio…
@@ -108,13 +108,13 @@
 111|Anfrage senden
 112|Ein Blick <em>auf Slurp</em>
 113|@slurp_versailles folgen
-115|Latte Art (Beispielfoto)
-116|Pancakes mit roten Beeren (Beispielfoto)
-117|Ein Glas Roséwein (Beispielfoto)
-118|Holztisch und Blumenstrauß (Beispielfoto)
-119|Blaubeer-Pancakes (Beispielfoto)
-120|Ein Glas Rotwein und Trauben (Beispielfoto)
-121|Ein Kaffee auf einem runden Tisch (Beispielfoto)
+115|Cappuccino, Cookie und hausgemachter Marmorkuchen
+116|Pomme perdue (Apfel-Arme-Ritter) mit einer Kugel Eis
+117|Die grüne Fassade von Slurp in der Rue Royale, Versailles
+118|Ein Matcha Latte
+119|Die Bar und ihr Sessel
+120|Der Gastraum mit seinen runden Tischen
+121|Die Theke und der Weinschrank
 122|Rue Royale, <em>Versailles</em>
 123|Adresse
 124|Viertel Saint-Louis, wenige Gehminuten vom Schloss entfernt.

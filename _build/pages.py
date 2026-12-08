@@ -146,7 +146,6 @@ legal_page("confidentialite.html", "Politique de confidentialité",
       <li><strong>Zenchef</strong> (module de réservation intégré à la section « Réservation ») : il se charge lorsque vous arrivez sur cette partie de la page, et Zenchef peut alors déposer les cookies nécessaires à son fonctionnement et à votre réservation.</li>
     </ul>
     <p>Vous pouvez modifier votre choix à tout moment avec le lien « Gestion des cookies » en bas de chaque page.</p>
-    <p>Les photos d'illustration actuellement affichées sont chargées depuis les serveurs d'Unsplash, qui reçoivent à cette occasion votre adresse IP, comme pour toute image hébergée en ligne. Elles seront remplacées par nos propres photos, hébergées sur notre site.</p>
 
     <h2>Vos droits</h2>
     <p>Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de vos données, ainsi que du droit de définir des directives relatives à leur sort après votre décès. Pour les exercer, écrivez-nous à <a href="mailto:slurp.versailles@gmail.com">slurp.versailles@gmail.com</a> ou par courrier au 31 rue Royale, 78000 Versailles. Nous vous répondons dans un délai d'un mois.</p>
