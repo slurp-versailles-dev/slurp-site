@@ -1,0 +1,310 @@
+0|Slurp · Cafetería, brunch y bar de vinos naturales en Versalles
+2|Slurp, cafetería y bar de vinos naturales en el corazón de Versalles. Café de especialidad, brunch generoso y vegetal, vinos naturales. Reserva tu mesa para el brunch o para la noche.
+5|Slurp · Cafetería, brunch y vinos naturales en Versalles
+6|Del primer café a la última copa: brunch vegetal, café de especialidad y vinos naturales en la rue Royale de Versalles.
+8|Ir directamente a la reserva
+9|Slurp, volver arriba
+10|Navegación principal
+11|El lugar
+12|Mañana, mediodía y noche
+13|La carta
+14|Eventos privados
+15|Cómo llegar
+16|Horario
+17|Cambiar de idioma
+18|Reservar
+19|Abrir el menú
+20|Menú móvil
+21|Idioma
+22|Versalles · Barrio Saint-Louis
+23|Café, brunch <br>y vinos <em>naturales</em>
+24|Un oasis urbano en el corazón de Versalles. Del primer café de la mañana a la última copa de la noche: una cocina generosa y vegetal, café de especialidad y vinos naturales.
+25|Brunch
+26|Reservar un brunch
+27|La noche
+28|Reservar para la noche
+29|El interior de Slurp: barra de cerámica terracota, banqueta verde y botellero de madera
+30|Café de especialidad · Brunch · Vinos naturales ·
+31|Descubrir el lugar
+32|Café de especialidad
+33|Brunch generoso y vegetal
+34|Vinos naturales
+35|Productos de temporada
+36|Productores locales
+37|Reserva
+38|¿Te guardamos <em>una <span class="nowrap">mesa?</span></em>
+39|Para un brunch o una copa por la noche, reserva en unos segundos. Para el café, ¡pásate cuando quieras!
+40|¿Más de <span data-max-pax="">8</span> personas, un cumpleaños o un evento?
+41|Solicitar un evento privado
+42|¿Qué momento?
+43|Martes → domingo
+44|Martes → sábado, desde las 18:30
+45|¿Cuántas personas?
+46|¿Qué día?
+47|Días anteriores
+48|Días siguientes
+49|¿A qué hora?
+50|No hay horarios disponibles ese día para este servicio. ¡Prueba otro día!
+51|Tus datos
+52|Nombre y apellidos
+53|Teléfono
+54|Correo electrónico
+55|¿Algo que debamos saber? (alergias, carrito de bebé, cumpleaños…)
+56|¡Vamos!
+57|¡Gracias!
+58|Tu solicitud está lista para enviar.
+59|Hacer otra solicitud
+60|Slurp es una cafetería y bar de vinos naturales concebido como un verdadero <em>oasis urbano</em> en el corazón de Versalles.
+61|Materiales de Slurp: cerámica terracota, madera, mimbre y plantas
+62|Pensado para compartir y disfrutar juntos, Slurp pone en valor los productos de temporada, los productores locales y una propuesta mayoritariamente vegetal. Un lugar al que se viene a tomar el café por la mañana, hacer brunch a mediodía, tomar una copa por la noche y, sobre todo: <strong>tomarse su tiempo</strong>.
+63|Una carta que sigue al mercado y cambia al ritmo de las cosechas.
+64|Hortelanos, queseros y tostadores elegidos con cuidado.
+65|Mayoritariamente vegetal
+66|Una cocina generosa, colorida y reconfortante.
+67|Mañana, mediodía y noche en Slurp
+68|Mañana
+69|Mediodía
+70|Noche
+71|Latte art servido en la barra (foto ilustrativa)
+72|Desde las 8:30 entre semana, las 9:30 el fin de semana
+73|Por la mañana, <em>un café</em>
+74|Espresso, filtro V60, flat white o matcha latte: café de especialidad de tostadores independientes y dulces caseros para empezar bien el día.
+75|Ver los cafés
+76|Una torre de pancakes de arándanos para el brunch (foto ilustrativa)
+77|De 10:00 a 14:00, de martes a domingo
+78|A mediodía, <em>brunch</em>
+79|Salado o dulce, platos generosos y caseros: tostada Burratissima, gofres esponjosos, pancakes, dahl cremoso… con productos de temporada y productores locales.
+80|Vino tinto servido en una copa en la mesa (foto ilustrativa)
+81|De martes a sábado, de 18:30 a 22:00
+82|Por la noche, <em>una copa</em>
+83|Vinos naturales por copa o por botella, más de 50 referencias en bodega y tapas para compartir: tabla Slurp, camembert asado, trío de dips…
+84|Al ritmo <em>de las estaciones</em>
+85|Recetas que cambian con las cosechas, cafés de terruño y una bodega de vinos naturales que se renueva con cada llegada.
+86|Categorías de la carta
+87|Carta de temporada, sujeta a cambios. Precios finales en euros. Información sobre alérgenos disponible bajo petición.
+88|Reservar una mesa
+89|Eventos y privatizaciones
+90|Tu fiesta <em>en Slurp</em>
+91|Cumpleaños, fiesta con amigos o evento de empresa: privatiza Slurp y disfruta de un lugar acogedor, vinos naturales y cocina casera pensada para ti.
+92|personas<br>máximo
+93|Cumpleaños
+94|Fiestas y aperitivos
+95|Eventos de empresa
+96|¿Qué tipo de evento?
+97|Cumpleaños
+98|Fiesta
+99|Evento de empresa
+100|Otro
+101|¿Cuándo y cuántos?
+102|Fecha deseada
+103|N.º de personas
+104|Noche
+105|Día
+106|Momento
+107|Empresa (opcional)
+108|Cuéntanos tu proyecto (presupuesto, ambiente, deseos…)
+109|Te respondemos en 48 h con una propuesta a medida.
+110|Enviar
+111|Enviar mi solicitud
+112|Un vistazo <em>a Slurp</em>
+113|Seguir a @slurp_versailles
+115|Latte art (foto ilustrativa)
+116|Pancakes con frutos rojos (foto ilustrativa)
+117|Una copa de vino rosado (foto ilustrativa)
+118|Mesa de madera y ramo de flores (foto ilustrativa)
+119|Pancakes de arándanos (foto ilustrativa)
+120|Una copa de vino tinto y uvas (foto ilustrativa)
+121|Un café sobre una mesa redonda (foto ilustrativa)
+122|Rue Royale, <em>Versalles</em>
+123|Dirección
+124|Barrio Saint-Louis, a pocos minutos a pie del Palacio.
+125|Cómo llegar
+126|Contacto
+127|Cafetería · Vino · Brunch
+128|Síguenos
+129|Aviso legal
+130|El abuso del alcohol es peligroso para la salud. Consúmelo con moderación.
+131|Reserva con Zenchef
+132|Cerrar
+133|Aviso legal · Slurp Versailles
+135|← Volver al sitio
+136|Editor del sitio
+137|Slurp SARL, sociedad de responsabilidad limitada con un capital de 5 000 €
+138|Domicilio social: 31 rue Royale, 78000 Versalles, Francia
+139|SIRET: 102 220 910 00016 · RCS Versailles 102 220 910
+140|N.º de IVA intracomunitario: FR55 102 220 910
+142|Directora de la publicación: Noellie Audoynaud, gerente
+143|Alojamiento
+144|Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, Estados Unidos ·
+146|Propiedad intelectual
+147|Todos los contenidos de este sitio (textos, logotipo, imágenes, identidad gráfica) son propiedad de Slurp. Queda prohibida cualquier reproducción sin autorización.
+148|Datos personales
+149|Los datos facilitados al solicitar una reserva (nombre, teléfono, correo electrónico) se utilizan únicamente para gestionar tu reserva. No se ceden ni se venden. Conforme al RGPD, puedes solicitar el acceso, la rectificación o la supresión de tus datos escribiendo a slurp.versailles@gmail.com.
+150|Las reservas en línea pueden gestionarse a través de Zenchef, que trata tus datos según su propia política de privacidad.
+151|Alcohol
+152|El abuso del alcohol es peligroso para la salud. Consúmelo con moderación. Está prohibida la venta de alcohol a menores.
+153|Por motivos de licencia, toda bebida alcohólica debe ir acompañada de un plato de nuestra carta de brunch o tapas.
+154|De 10:00 a 14:00, todos los días de apertura.
+155|Lo salado
+156|Tostada Burratissima
+157|Pan de masa madre al ajo, pesto de guisantes, burratina, cebolla caramelizada, menta, brotes de guisante, semillas de calabaza tostadas, aceite de hierbas, flores comestibles.
+158|vegetariano
+159|Gofre Mer'veilles
+160|Gofre esponjoso, salmón ahumado o huevo frito, queso crema al limón, eneldo y pepino, caviar vegetal, ralladura de limón, alga nori.
+161|Pancakes Cocoricain
+162|3 pancakes esponjosos, 3 lonchas de bacon marinadas en salsa barbacoa casera, huevo frito, sirope de arce, hierbas aromáticas, flores comestibles.
+163|Dahl cremoso
+164|Lentejas rojas, leche de coco, mantequilla de cacahuete, tomate, zanahoria, especias, limón, cacahuete, perejil.
+165|vegano
+166|sin gluten
+167|Lo dulce
+168|Pancakes Choco Latinho
+169|3 pancakes esponjosos, plátano, salsa de chocolate casera, praliné de avellana casero, avellanas tostadas.
+170|Gofre Spécu'love
+171|Gofre esponjoso, compota de frutos rojos, salsa de speculoos, crumble de speculoos, nata montada, frambuesas.
+172|Muesli casero
+173|Yogur griego, granola casera (copos de avena sin gluten, compota de manzana, sirope de arce, canela), chocolate con leche, fruta fresca, sirope de arce.
+174|La Pomme perdue (torrija de manzana)
+175|Torrija de brioche tostada, manzanas asadas caramelizadas, caramelo de mantequilla salada, nata montada, trigo sarraceno tostado.
+176|Pudding Chia'o Bella
+177|Semillas de chía, leche de coco, sirope de arce y vainilla. Topping: compota de frutos rojos casera, yogur de coco, frambuesas.
+178|Extras
+179|+ Huevo frito
+180|+ Bacon
+181|+ Salmón ahumado
+182|Cafetería
+183|Hasta las 17:00 de martes a sábado, las 15:00 el domingo. Leche de vaca o de avena incluida; todos nuestros lattes existen también con hielo.
+184|Los cafés
+185|Espresso / largo
+186|Espresso doble
+187|Americano
+188|Cortado
+189|Café de filtro
+190|Capuchino
+191|Flat white
+192|Latte
+193|Moca
+194|negro, con leche o blanco
+195|V60
+196|extracción suave
+197|Sin café
+198|Extras: leche de coco, sirope (avellana, caramelo, vainilla) o shot de espresso 0,50 €, nata montada 1 €.
+199|Tés e infusiones
+200|La Route du Thé
+201|Chai latte
+202|Matcha latte
+203|Latte de cacahuete
+204|Latte de sésamo
+205|Chocolate caliente
+206|Babyccino
+207|Bebidas frías
+208|Limonada casera
+209|Té helado casero
+210|Zumo casero
+211|manzana, zanahoria, jengibre
+212|Shot de jengibre
+213|Limonada o cola ecológica
+214|Ginger beer ecológica
+215|Kombucha de frambuesa ecológica
+216|Agua sin gas o con gas 1 L
+217|Dulces
+218|Cookie casera
+219|chocolate blanco y matcha o doble chocolate
+220|Rollo de canela
+221|Tarta de zanahoria
+222|Bizcocho de limón y amapola
+223|Bizcocho marmolado de chocolate y vainilla
+224|Brownie vegano
+225|Bar y tapas
+226|De 18:30 a 22:00, de martes a sábado.
+227|Tapas para compartir
+228|Tabla Slurp
+229|Rosette, jamón curado, lomo, comté afrutado de 9/14 meses, ossau-iraty, brie de Nangis, hummus de remolacha casero, tapenade negra casera, láminas finas de manzana. Se sirve con pan.
+230|Foccacina
+231|Focaccia casera, tapenade negra, cebolla caramelizada, ossau-iraty, jamón curado o huevo frito, perejil, cebollino.
+232|Brioche'n Roll
+233|Brioche tostado con mantequilla, setas de ostra marinadas deshilachadas, zanahoria rallada, comté y salsa barbacoa casera, perejil, cebollino.
+234|Camembert asado
+235|Camembert de Normandía de 150 g, sirope de arce, tomillo, romero, láminas finas de manzana. Se sirve con pan y focaccia.
+236|Trío de dips
+237|Pesto de guisantes casero, hummus de remolacha casero, queso crema al limón, eneldo y pepino. Se sirve con pan y focaccia.
+238|El toque dulce
+239|Trío de minipostres
+240|Mini panna cotta de frambuesa vegana, mini cookie de doble chocolate, mini brownie vegano.
+241|Crumble
+242|Manzanas caramelizadas, crumble de speculoos casero, nata montada casera.
+243|Tiramisú
+244|Pancakes, sirope de café, nata montada casera, cacao en polvo.
+245|Cervezas
+246|Cervecería Volcelest, Le Perray-en-Yvelines. Ecológica, 33 cl.
+248|Rubia.
+250|IPA.
+252|Tripel.
+254|Stout de coco.
+255|Precio por copa / por botella. La bodega: pide consejo entre más de 50 referencias, solo disponibles por botella.
+256|Vinos blancos
+257|Vinos tintos
+258|Espumoso
+259|Rosado
+260|Maceración (vino naranja)
+261|Cerrado
+262|Abierto · hasta las {h}
+263|Abre hoy a las {h}
+264|mañana
+265|Cerrado · abre el {jour} a las {h}
+266|Hoy: {de} – {a}
+267|Cerrado hoy
+268|, desde las {h}
+269|Todos los días
+270|Ver disponibilidad
+271|{n} personas
+272|{n} persona
+273|{n}+: llámanos
+274|no disponible
+275|Hoy
+276|Mañ.
+277|elige el día, la hora y el número de personas en el siguiente paso.
+278|{n} pers.
+279|hora por elegir
+280|Elige un día.
+281|Elige una hora.
+282|Indica tu nombre, tu teléfono y un correo electrónico válido.
+292|Tu solicitud para {n} pers. el {date} a las {h} se ha enviado. Te confirmaremos la mesa muy pronto por teléfono o por correo.
+293|No se ha podido enviar. Llámanos al {tel}.
+294|Tu correo se ha abierto con la solicitud ya rellenada ({n} pers., {date} a las {h}). Solo queda enviarla: te confirmaremos la mesa muy pronto.
+295|Slurp puede acoger como máximo a 25 personas.
+296|Indica la fecha, el número de personas, tu nombre, tu teléfono y un correo electrónico válido.
+304|Tu solicitud para {n} personas el {date} se ha enviado. Te responderemos en 48 h con una propuesta.
+305|Tu correo se ha abierto con la solicitud ya rellenada ({type}, {n} pers., {date}). Solo queda enviarla: te responderemos en 48 h.
+306|Cerrar el menú
+307|Evento de empresa
+141|Contacto: slurp.versailles@gmail.com · 01 80 90 28 66
+308|Información legal
+309|Privacidad
+310|Condiciones de uso
+311|Gestión de cookies
+312|Cookies
+313|¿Una cookie?
+314|Con su consentimiento, medimos las visitas al sitio (Google Tag Manager) y mostramos el mapa de Google Maps. Ambos servicios instalan cookies. Aquí no hay publicidad.
+315|Más información
+316|Rechazar
+317|Aceptar
+318|El mapa de Google Maps permanece oculto hasta que aceptes sus cookies.
+319|Mostrar el mapa
+320|Esta página solo está disponible en francés.
+321|Política de privacidad
+322|Condiciones generales de uso
+323|Política de privacidad · Slurp Versailles
+324|Condiciones generales de uso · Slurp Versailles
+325|Página no encontrada · Slurp Versailles
+326|Error 404
+327|Vaya, esta página <em>se ha evaporado</em>
+328|Como un buen café, se la bebieron hasta la última gota. Vuelve a la página de inicio para descubrir la carta o reservar una mesa.
+329|Volver al inicio
+330|Ver la carta
+331|Slurp, inicio
+332|Reservas disponibles muy pronto
+333|Las reservas en línea se abren el {date}. Mientras tanto, ¿alguna pregunta? Llámenos al {tel}.
+334|Apertura el {date} desde las {h}
+335|Cerrado por ahora
+336|Abrimos el {date}: primer día desde las {h}. Hasta entonces, estamos cerrados.

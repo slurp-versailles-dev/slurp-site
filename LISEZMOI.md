@@ -64,3 +64,6 @@ Le site est statique : il suffit de déposer le dossier sur un hébergeur (Netli
 ## Images
 - Les photos sont compressées en plusieurs tailles (`lieu-interieur-640/960/1400/2050.webp`, `moodboard-420/708.webp`) : le navigateur charge celle qui convient à l'écran.
 - Image d'aperçu pour les réseaux sociaux : `assets/img/og-slurp.jpg` (1200 × 630).
+
+## Modifier le site
+Les pages HTML, le sitemap et robots.txt sont générés : voir `_build/LISEZMOI.md`. Modifiez `index.src.html` ou les scripts de `_build/`, puis lancez `python3 _build/build.py`.

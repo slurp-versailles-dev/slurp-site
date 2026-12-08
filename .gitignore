@@ -1,1 +1,3 @@
 .DS_Store
+_build/icon-square.svg
+_build/__pycache__/
