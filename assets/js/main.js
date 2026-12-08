@@ -169,6 +169,8 @@
     const tabs = $("[data-tabs]");
     const panels = $("[data-carte-panels]");
     if (!tabs || !panels) return;
+    // La carte est déjà écrite dans le HTML (pour les moteurs de recherche) : on la reconstruit traduite
+    if (CARTE.length) { $$(".tab", tabs).forEach((t) => t.remove()); panels.innerHTML = ""; }
 
     CARTE.forEach((cat, i) => {
       const tab = document.createElement("button");

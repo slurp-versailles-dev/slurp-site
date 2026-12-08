@@ -12,6 +12,19 @@ sprite=('<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="pos
   + sym('sym-wordmark',range(5),"234 480 364 130") + sym('sym-emblem',range(5,10),"308 170 216 330") + drop + '</svg>')
 SITE='https://www.slurp-versailles.com'
 s=open(S+'index.src.html').read().replace('{{SPRITE}}',sprite).replace('{{SITE}}',SITE)
+# Contenu lisible sans JavaScript (moteurs de recherche, IA) : horaires, contacts, carte, FAQ, données structurées
+sys.path.insert(0, HERE)
+import data, faq
+_tabs, _panels = data.carte_static()
+for k, v in {'{{HOURS}}': data.hours_li(), '{{CARTE_TABS}}': _tabs, '{{CARTE_PANELS}}': _panels,
+             '{{FAQ}}': faq.html(faq.ACCUEIL), '{{MAPS}}': data.MAPS.replace('&', '&amp;'), '{{TEL}}': data.TEL,
+             '{{TEL_HREF}}': data.TEL_HREF, '{{EMAIL}}': data.EMAIL, '{{INSTA}}': data.INSTA,
+             '{{INSTA_ID}}': data.C['instagram'], '{{MAXPAX}}': str(data.CFG['reservation']['couvertsMax']),
+             '{{JSONLD}}': data.jsonld(data.restaurant(['assets/img/slurp-salon-bar-960.jpg', 'assets/img/slurp-pancakes-cocoricain-960.jpg',
+                                                         'assets/img/slurp-latte-douceur-960.jpg', 'assets/img/slurp-facade-rue-royale-700.jpg']),
+                                       data.website(), data.faq(faq.items(faq.ACCUEIL)))}.items():
+    s = s.replace(k, v)
+assert '{{' not in s, re.findall(r'\{\{\w+\}\}', s)
 # strip viewBox on outer svgs whose only child is a <use> of a symbol
 s=re.sub(r'<svg([^>]*?) viewBox="[^"]*"([^>]*)>(<use href="#sym-)',r'<svg\1\2>\3',s)
 open(S+'index.html','w').write(s)
@@ -30,9 +43,12 @@ print('ok', len(s))
 
 import subprocess
 subprocess.run(['python3',HERE+'pages.py',SITE],check=True)
+subprocess.run(['python3',HERE+'seo_pages.py'],check=True)
 
 # Google Tag Manager : en haut du <head> de chaque page, « refusé par défaut » tant que
 # le visiteur n'a pas cliqué sur « Accepter » (choix lu dans localStorage, comme consent.js).
+PAGES = ['index.html','mentions-legales.html','confidentialite.html','cgu.html','404.html',
+         'brunch-versailles/index.html','carte/index.html']
 GTM_IDS = ["GTM-57KJL8MS", "GTM-WJB7L4QG"]
 GTM_HEAD = (
   '\n<!-- Google Tag Manager (Consent Mode v2 : mesure refusée par défaut) -->\n'
@@ -44,7 +60,7 @@ GTM_HEAD = (
   + ''.join(f'<script async src="https://www.googletagmanager.com/gtm.js?id={i}"></script>\n' for i in GTM_IDS)
   + '<!-- Fin Google Tag Manager -->'
 )
-for page in ['index.html','mentions-legales.html','confidentialite.html','cgu.html','404.html']:
+for page in PAGES:
     t=open(S+page).read()
     assert t.count('<head>')==1 and 'googletagmanager' not in t, page
     m='<meta charset="utf-8">'
@@ -60,7 +76,7 @@ def ver(rel):
     for f in files: h.update(open(f,'rb').read())
     return h.hexdigest()[:8]
 pat=re.compile(r'((?:src|href)="[^"]*?)(assets/(?:js|css|data)/[\w.-]+\.(?:js|css))"')
-for page in ['index.html','mentions-legales.html','confidentialite.html','cgu.html','404.html']:
+for page in PAGES:
     t=open(S+page).read()
     t=pat.sub(lambda m: f'{m.group(1)}{m.group(2)}?v={ver(m.group(2))}"', t)
     open(S+page,'w').write(t)

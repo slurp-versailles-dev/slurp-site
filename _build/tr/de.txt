@@ -1,6 +1,6 @@
-0|Slurp · Coffeeshop, Brunch & Naturweinbar in Versailles
-2|Slurp, Coffeeshop und Naturweinbar im Herzen von Versailles. Specialty Coffee, großzügiger, überwiegend pflanzlicher Brunch und Naturweine. Reservieren Sie Ihren Tisch zum Brunch oder für den Abend.
-5|Slurp · Coffeeshop, Brunch & Naturweine in Versailles
+0|Slurp Versailles · Brunch, Specialty Coffee & Naturweine
+2|Slurp, Coffeeshop und Naturweinbar in der Rue Royale in Versailles. Hausgemachter Brunch von 10 bis 14 Uhr, Specialty Coffee von Lomi, Naturweine. Online reservieren.
+5|Slurp Versailles · Brunch, Specialty Coffee & Naturweine
 6|Vom ersten Kaffee bis zum letzten Glas: pflanzlicher Brunch, Specialty Coffee und Naturweine in der Rue Royale in Versailles.
 8|Direkt zur Reservierung
 9|Slurp, zurück nach oben
@@ -17,7 +17,7 @@
 20|Mobiles Menü
 21|Sprache
 22|Versailles · Viertel Saint-Louis
-23|Kaffee, Brunch <br>&amp; <em>Naturweine</em>
+23|Kaffee, Brunch <br>&amp; <em>Naturweine</em><small class="hero__where"> in Versailles</small>
 24|Eine urbane Oase im Herzen von Versailles. Vom ersten Kaffee am Morgen bis zum letzten Glas am Abend: großzügige, überwiegend pflanzliche Küche, Specialty Coffee und Naturweine.
 25|Brunch
 26|Brunch reservieren
@@ -34,7 +34,7 @@
 37|Reservierung
 38|Sollen wir Ihnen <em>einen Tisch <span class="nowrap">freihalten?</span></em>
 39|Für einen Brunch oder ein Glas am Abend reservieren Sie in wenigen Sekunden. Auf einen Kaffee kommen Sie einfach vorbei, wann Sie möchten!
-40|Mehr als <span data-max-pax="">8</span> Personen, ein Geburtstag oder eine Veranstaltung?
+40|Mehr als <span data-max-pax="">6</span> Personen, ein Geburtstag oder eine Veranstaltung?
 41|Private Feier anfragen
 42|Welche Tageszeit?
 43|Dienstag → Sonntag
@@ -68,7 +68,7 @@
 71|Ein Latte und eine hausgemachte Leckerei auf einem Tisch bei Slurp
 72|Ab 8:30 Uhr unter der Woche, 9:30 Uhr am Wochenende
 73|Am Morgen <em>ein Kaffee</em>
-74|Espresso, V60-Filter, Flat White oder Matcha Latte: Specialty Coffee von unabhängigen Röstereien und hausgemachte Leckereien für einen guten Start.
+74|Espresso, V60-Filter, Flat White oder Matcha Latte: Specialty Coffee, geröstet von Lomi, und hausgemachte Leckereien für einen guten Start.
 75|Zu den Kaffees
 76|Cocoricain-Pancakes mit Bacon und Ei zum Brunch
 77|10 bis 14 Uhr, Dienstag bis Sonntag
@@ -308,3 +308,68 @@
 334|Eröffnung am {date} ab {h}
 335|Derzeit geschlossen
 336|Wir eröffnen am {date}: erster Tag ab {h}. Bis dahin ist geschlossen.
+337|Unseren Brunch entdecken
+338|Die ganze Karte auf einer Seite
+339|Häufige Fragen
+340|Gut zu <em>wissen</em>
+341|Brunch, Kaffee, Reservierung, exklusive Anmietung: das Wichtigste für Ihren Besuch bei Slurp.
+342|Wo kann man in Versailles brunchen?
+343|Bei Slurp, 31 rue Royale, im Viertel Saint-Louis: hausgemachter Brunch, herzhaft und süß, von Dienstag bis Sonntag von 10 bis 14 Uhr, mit Specialty Coffee und saisonalen Produkten.
+344|Wo befindet sich Slurp?
+345|In der 31 rue Royale, 78000 Versailles, im Viertel Saint-Louis, wenige Gehminuten vom Schloss Versailles entfernt.
+346|Wann gibt es Brunch?
+347|Brunch gibt es von Dienstag bis Sonntag von 10 bis 14 Uhr. Slurp ist dienstags bis freitags von 8:30 bis 23 Uhr, samstags von 9:30 bis 23 Uhr und sonntags von 9:30 bis 15 Uhr geöffnet; montags geschlossen.
+348|Was kann man bei Slurp essen?
+349|Zum Brunch hausgemachte Teller, herzhaft oder süß: Burratissima-Toast, Waffeln, Pancakes, cremiges Dal, Arme Ritter, hausgemachtes Granola. Den ganzen Tag hausgemachte Leckereien zum Kaffee. Abends, dienstags bis samstags von 18:30 bis 22 Uhr, Tapas zum Teilen: Slurp-Platte, gebackener Camembert, Dip-Trio.
+350|Gibt es bei Slurp Specialty Coffee?
+351|Ja. Unser Kaffee wird von Lomi geröstet: Espresso, Filterkaffee, Flat White, Latte, Matcha Latte… Kuh- oder Hafermilch inklusive, und alle Lattes gibt es auch auf Eis. Das Coffeeshop-Angebot gibt es dienstags bis samstags bis 17 Uhr, sonntags bis 15 Uhr.
+352|Kann man einen Tisch reservieren?
+353|Ja, für den Brunch und für den Abend: online auf dieser Website oder telefonisch unter +33 1 80 90 28 66. Auf einen Kaffee kommen Sie einfach vorbei, ohne Reservierung.
+354|Kann man Slurp für eine Veranstaltung mieten?
+355|Ja, für bis zu 25 Personen: Geburtstag, Feier mit Freunden oder Firmenveranstaltung. Senden Sie Ihre Anfrage über den Bereich Exklusiv mieten: Wir antworten innerhalb von 48 Stunden mit einem individuellen Angebot.
+356|Gibt es bei Slurp vegetarische Gerichte?
+357|Ja, die Küche ist überwiegend pflanzlich. Zum Brunch ist der Burratissima-Toast vegetarisch; das cremige Dal und der Chia'o-Bella-Pudding sind vegan und glutenfrei. Hafermilch ist bei allen Kaffees inklusive.
+358|Seiten der Website
+359|Brunch in Versailles
+360|Brunch in Versailles · Slurp, Rue Royale
+361|Hausgemachter Brunch in Versailles, dienstags bis sonntags von 10 bis 14 Uhr: Pancakes, Waffeln, Toasts und Specialty Coffee, Rue Royale. Reservieren Sie Ihren Tisch.
+362|Zum Inhalt springen
+363|Brotkrümelnavigation
+364|Startseite
+365|Brunch in Versailles, <em>Rue Royale</em>
+366|Bei Slurp, 31 rue Royale, ist der Brunch hausgemacht und wird dienstags bis sonntags von 10 bis 14 Uhr serviert. Herzhaft oder süß, mit saisonalen Produkten und Specialty Coffee, wenige Gehminuten vom Schloss entfernt.
+367|Cocoricain-Pancakes mit Bacon und Spiegelei, zum Brunch bei Slurp in Versailles
+368|Das Konzept
+369|Hausgemachter Brunch im Herzen von <em>Versailles</em>
+370|Slurp ist ein Coffeeshop und eine Naturweinbar, gedacht als echte urbane Oase im Herzen von Versailles. Ganz im Zeichen von Teilen und Geselligkeit: ein Ort für den Kaffee am Morgen, den Brunch am Mittag, ein Glas am Abend und vor allem, um <strong>sich Zeit zu nehmen</strong>.
+371|Der Brunch wird im Gastraum, an der Theke oder in der Lounge serviert, zwischen Terrakotta-Keramik, Holz und grünen Sitzbänken.
+372|Hausgemacht
+373|Saisonale Küche, <em>überwiegend pflanzlich</em>
+374|Die Karte folgt dem Markt und wechselt mit den Ernten. Die Teller sind großzügig, farbenfroh und wohltuend, mit sorgfältig ausgewählten Gemüsebauern, Käsereien und Röstereien.
+375|Fast alles wird vor Ort zubereitet: Schokoladensauce, Haselnuss-Praliné, Granola, Kompott aus roten Früchten, Barbecue-Sauce.
+376|Unsere Spezialitäten
+377|Pancakes, Waffeln, Toasts <em>und Herzhaftes</em>
+378|Herzhaft: der Burratissima-Toast, die Mer'veilles-Waffel, die Cocoricain-Pancakes oder das cremige Dal. Süß: die Choco-Latinho-Pancakes, die Spécu'love-Waffel, La Pomme perdue oder der Chia'o-Bella-Pudding.
+379|Ein Latte mit cremigem Milchschaum und eine hausgemachte Leckerei auf einem Tisch bei Slurp
+380|Specialty Coffee, <em>geröstet von Lomi</em>
+381|An der Theke Specialty Coffee, geröstet von Lomi: Espresso, Filterkaffee, Cappuccino, Flat White, Latte und auch Matcha Latte. Kuh- oder Hafermilch inklusive, und alle Lattes gibt es auch auf Eis.
+382|Das Coffeeshop-Angebot gibt es dienstags bis samstags bis 17 Uhr, sonntags bis 15 Uhr.
+383|Alle Kaffees ansehen
+384|In Bildern
+385|Brunch <em>bei Slurp</em>
+386|La Pomme perdue, Brioche-Arme-Ritter mit karamellisierten Äpfeln, dazu ein Kaffee
+387|Ein Cappuccino, ein Cookie und ein Stück hausgemachter Marmorkuchen
+388|Ein Matcha Latte mit Latte Art
+389|Der Gastraum von Slurp mit runden Tischen und grünen Sitzbänken
+390|Praktische Infos
+391|Öffnungszeiten und <em>Anfahrt</em>
+392|Brunch: dienstags bis sonntags, 10 bis 14 Uhr.
+393|Brunch, <em>gut zu wissen</em>
+394|Kommen Sie zum Brunch <em>zu Slurp</em>
+395|Herzhaft oder süß, wir halten Ihnen von Dienstag bis Sonntag einen Tisch frei. Reservieren Sie online oder rufen Sie uns an:
+396|Eine Gruppe oder eine Veranstaltung? Exklusive Anmietung anfragen
+397|Die Karte von Slurp · Brunch, Kaffee & Naturweine in Versailles
+398|Die Karte von Slurp in Versailles: hausgemachter Brunch, Specialty Coffee von Lomi, Tapas und Naturweine, mit Preisen und vegetarischen, veganen und glutenfreien Optionen.
+399|Die Karte <em>von Slurp</em>
+400|Hausgemachter Brunch dienstags bis sonntags von 10 bis 14 Uhr, Specialty Coffee von Lomi, Tapas und Naturweine dienstags bis samstags von 18:30 bis 22 Uhr. Rezepte, die sich mit den Ernten ändern.
+401|Bereiche der Karte

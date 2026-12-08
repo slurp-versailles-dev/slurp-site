@@ -21,6 +21,9 @@
   var STORE = "slurp-lang";
 
   function pick() {
+    // Page écrite dans une langue (ex. /en) : cette langue, toujours
+    var fixed = document.documentElement.getAttribute("data-lang-page");
+    if (fixed && LANGS[fixed]) return fixed;
     var m = /[?&]lang=([a-z]{2})/i.exec(location.search);
     if (m && LANGS[m[1].toLowerCase()]) return m[1].toLowerCase();
     // Moteurs de recherche : la page sans « ?lang= » reste en français (référencement)
@@ -138,16 +141,10 @@
   }
   I.visit = visit;
 
-  /* Adresse canonique propre à chaque langue (référencement) */
-  function canonical() {
-    var link = document.querySelector('link[rel="canonical"]');
-    if (link && lang !== "fr") link.href = link.href.split("?")[0] + "?lang=" + lang;
-    var og = document.querySelector('meta[property="og:url"]');
-    if (og && lang !== "fr") og.content = og.content.split("?")[0] + "?lang=" + lang;
-  }
+  /* Référencement : l'adresse canonique reste celle écrite dans la page (version française,
+     ou /en pour l'anglais). Les autres langues sont une traduction affichée au visiteur. */
 
   I.apply = function (root) {
-    if (!root) canonical();
     var d = I[lang];
     if (lang === "fr" || !d) { html.classList.remove("i18n-pending"); return; }
     var has = function (k) { return Object.prototype.hasOwnProperty.call(d, k); };
@@ -174,6 +171,10 @@
 
   /* ---------- Sélecteur de langue ---------- */
   I.href = function (code) {
+    // Accueil : le français est à « / », l'anglais a sa propre page « /en »
+    if (/^\/(index\.html|en\/?(index\.html)?)?$/.test(location.pathname)) {
+      return (code === "en" ? "/en" : code === "fr" ? "/" : "/?lang=" + code) + location.hash;
+    }
     var u = location.pathname + location.search.replace(/([?&])lang=[a-z]{2}&?/i, "$1").replace(/[?&]$/, "");
     return u + (u.indexOf("?") > -1 ? "&" : "?") + "lang=" + code + location.hash;
   };
