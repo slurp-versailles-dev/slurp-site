@@ -1059,3 +1059,13 @@ html:not([data-lang="fr"]) .legal__lang { display: block; }
 .footer__service:first-of-type { margin-top: .5rem; padding-top: .6rem; border-top: 1px solid var(--line); }
 .footer__service > span:last-child { color: var(--ink-soft); }
 .footer__service-name { font-weight: 600; }
+
+/* Pages Brunch et Carte : contrastes suffisants sur les fonds sable et sous-bois */
+.sub-section--sand .eyebrow { color: #7f4a2d; }
+.sub-section--sand .title-lg em { color: var(--terracotta-ink); }
+.sub-section--dark .title-lg em { color: var(--terracotta-on-dark); }
+.sub-section--dark .link-arrow, .page-sub .sub-key { color: #e3b291; }
+.infos .title-lg em { color: var(--terracotta-on-dark); }
+/* Petits textes terracotta sur fond sous-bois : teinte plus claire pour rester lisible (contraste WCAG AA) */
+.info-card .link-arrow, .info-card .hours li.is-today { color: #e3b291; }
+.info-card__muted { color: rgba(241, 231, 216, .78); }

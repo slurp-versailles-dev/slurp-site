@@ -373,3 +373,4 @@
 399|Die Karte <em>von Slurp</em>
 400|Hausgemachter Brunch dienstags bis sonntags von 10 bis 14 Uhr, Specialty Coffee von Lomi, Tapas und Naturweine dienstags bis samstags von 18:30 bis 22 Uhr. Rezepte, die sich mit den Ernten ändern.
 401|Bereiche der Karte
+402|Mehr über Cookies erfahren

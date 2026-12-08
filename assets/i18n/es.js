@@ -392,4 +392,5 @@ window.SLURP_I18N.es = {
   "La carte <em>de Slurp</em>": "La carta <em>de Slurp</em>",
   "Brunch maison du mardi au dimanche de 10h à 14h, cafés de spécialité torréfiés par Lomi, tapas et vins naturels du mardi au samedi de 18h30 à 22h. Des recettes qui changent avec les récoltes.": "Brunch casero de martes a domingo de 10 h a 14 h, café de especialidad tostado por Lomi, tapas y vinos naturales de martes a sábado de 18:30 a 22 h. Recetas que cambian con las cosechas.",
   "Rubriques de la carte": "Secciones de la carta",
+  "En savoir plus sur les cookies": "Más información sobre las cookies",
 };

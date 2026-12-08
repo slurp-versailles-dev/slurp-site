@@ -373,3 +373,4 @@
 399|La carta <em>de Slurp</em>
 400|Brunch casero de martes a domingo de 10 h a 14 h, café de especialidad tostado por Lomi, tapas y vinos naturales de martes a sábado de 18:30 a 22 h. Recetas que cambian con las cosechas.
 401|Secciones de la carta
+402|Más información sobre las cookies

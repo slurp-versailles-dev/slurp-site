@@ -12,6 +12,17 @@ Double-cliquez sur **index.html** : il s'ouvre dans votre navigateur (une connex
 
 Ouvrez ces fichiers avec TextEdit (ou VS Code), changez le texte entre guillemets, enregistrez, puis rechargez la page.
 
+**Important (référencement)** : les horaires, la carte, les contacts et les données pour Google (Schema.org) sont aussi écrits directement dans les pages, pour que Google, Bing et les moteurs IA les lisent sans JavaScript. Après une modification de `carte.js` ou `config.js`, relancez `python3 _build/build.py` (voir `_build/LISEZMOI.md`) pour mettre à jour l'accueil, `/en`, `/brunch-versailles` et `/carte`.
+
+## Pages du site
+| Adresse | Contenu | Source |
+|---|---|---|
+| `/` | Accueil (français) | `index.src.html` |
+| `/en` | Accueil en anglais, traduit à la génération | `_build/mk_en.mjs` + `assets/i18n/en.js` |
+| `/brunch-versailles` | Page dédiée au brunch | `_build/seo_pages.py` |
+| `/carte` | Toute la carte sur une page | `_build/seo_pages.py` + `carte.js` |
+| FAQ (accueil et brunch) | Questions et réponses | `_build/faq.py` |
+
 ## Brancher Zenchef
 Dans `assets/js/config.js`, renseignez `zenchefRid: "12345"` (le nombre après `rid=` dans votre lien de réservation Zenchef).
 Le formulaire se simplifie alors (choix brunch ou soir) et le bouton ouvre le module Zenchef avec les disponibilités en temps réel.
@@ -22,7 +33,7 @@ Le site est écrit en français ; les traductions sont dans `assets/i18n/` (un f
 - Chaque ligne associe la phrase française (à gauche) à sa traduction (à droite). Ne modifiez que le texte de droite, en gardant les balises (`<em>`, `<br>`…) et les repères entre accolades (`{h}`, `{n}`, `{date}`…).
 - Si vous changez une phrase en français dans le site ou dans la carte, recopiez la nouvelle phrase à gauche dans chaque fichier de langue. Une phrase sans traduction s'affiche simplement en français.
 - Pour ajouter un plat : ajoutez-le dans `assets/data/carte.js`, puis ajoutez son nom et sa description (en français à gauche) dans chaque fichier de langue.
-- La langue est choisie automatiquement selon le navigateur du visiteur, puis mémorisée quand il en choisit une avec le bouton « globe ». Lien direct vers une langue : `index.html?lang=en` (ou de, es, zh, ja).
+- La langue est choisie automatiquement selon le navigateur du visiteur, puis mémorisée quand il en choisit une avec le bouton « globe ». Lien direct vers une langue : `/en` pour l'anglais (vraie page, indexée par Google), `/?lang=de` (ou es, zh, ja) pour les autres langues.
 - Les demandes de réservation envoyées par e-mail par un visiteur étranger arrivent en anglais, avec la langue du client indiquée en bas.
 - Les noms des vins et des bières restent en version originale.
 - Chinois et japonais : les idéogrammes utilisent les polices de l'appareil du visiteur (PingFang, Hiragino, Noto…).
