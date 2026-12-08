@@ -81,3 +81,9 @@ for page in PAGES:
     t=pat.sub(lambda m: f'{m.group(1)}{m.group(2)}?v={ver(m.group(2))}"', t)
     open(S+page,'w').write(t)
 print('versions ok')
+
+# Page anglaise /en : l'accueil traduit, écrit dans le HTML (voir mk_en.mjs)
+import subprocess
+r = subprocess.run(['node', HERE + 'mk_en.mjs', data.SITE, data.hours_li('en')], capture_output=True, text=True)
+if r.returncode == 0: print(r.stdout.strip())
+else: print('ATTENTION : page anglaise en/index.html non régénérée (Node + Playwright requis).', r.stderr.strip()[-300:])
