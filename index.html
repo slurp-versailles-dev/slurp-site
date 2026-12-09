@@ -36,7 +36,7 @@
 
   <script>document.documentElement.classList.add('js');</script>
   <!-- Langues : FR (texte d'origine), EN, DE, ES, 中文, 日本語. Traductions dans assets/i18n/ -->
-  <script src="assets/js/i18n.js?v=296970a2"></script>
+  <script src="assets/js/i18n.js?v=d9823475"></script>
 
   <!-- Polices hébergées sur le site (assets/fonts) : National Park (texte, charte) · Fira Sans Light (titres, la plus proche d'Auster) · Caprasimo (accents, la plus proche de Decoy) -->
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/fira-sans-latin-3edac7.woff2" crossorigin>
@@ -45,8 +45,7 @@
   <link rel="preload" as="image" type="image/webp" fetchpriority="high"
         imagesrcset="assets/img/slurp-salon-bar-640.webp 640w, assets/img/slurp-salon-bar-960.webp 960w, assets/img/slurp-salon-bar-1400.webp 1400w"
         imagesizes="(max-width: 600px) 116vw, (max-width: 900px) 92vw, 48vw">
-  <link rel="stylesheet" href="assets/vendor/lenis.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=8e12b44b">
+  <link rel="stylesheet" href="assets/css/style.css?v=47f72dd6">
 
   <script type="application/ld+json">
 {
@@ -59,12 +58,55 @@
    "alternateName": "Slurp Versailles",
    "description": "Coffee shop, brunch et bar à vins naturels au 31 rue Royale, dans le quartier Saint-Louis à Versailles : brunch maison du mardi au dimanche de 10h à 14h, café de spécialité torréfié par Lomi, cuisine de saison majoritairement végétale, vins naturels et tapas le soir.",
    "url": "https://www.slurp-versailles.com/",
-   "logo": "https://www.slurp-versailles.com/assets/img/icon-512.png",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.slurp-versailles.com/assets/img/icon-512.png",
+    "contentUrl": "https://www.slurp-versailles.com/assets/img/icon-512.png",
+    "caption": "Logo de Slurp",
+    "width": 512,
+    "height": 512
+   },
    "image": [
-    "https://www.slurp-versailles.com/assets/img/slurp-salon-bar-960.jpg",
-    "https://www.slurp-versailles.com/assets/img/slurp-pancakes-cocoricain-960.jpg",
-    "https://www.slurp-versailles.com/assets/img/slurp-latte-douceur-960.jpg",
-    "https://www.slurp-versailles.com/assets/img/slurp-facade-rue-royale-700.jpg"
+    {
+     "@type": "ImageObject",
+     "url": "https://www.slurp-versailles.com/assets/img/slurp-salon-bar-960.jpg",
+     "contentUrl": "https://www.slurp-versailles.com/assets/img/slurp-salon-bar-960.jpg",
+     "caption": "Le salon de Slurp : canapé vert, table basse en bois et comptoir du bar",
+     "width": 960,
+     "height": 1280
+    },
+    {
+     "@type": "ImageObject",
+     "url": "https://www.slurp-versailles.com/assets/img/slurp-facade-rue-royale-700.jpg",
+     "contentUrl": "https://www.slurp-versailles.com/assets/img/slurp-facade-rue-royale-700.jpg",
+     "caption": "La façade verte de Slurp, 31 rue Royale à Versailles",
+     "width": 700,
+     "height": 933
+    },
+    {
+     "@type": "ImageObject",
+     "url": "https://www.slurp-versailles.com/assets/img/slurp-pancakes-cocoricain-960.jpg",
+     "contentUrl": "https://www.slurp-versailles.com/assets/img/slurp-pancakes-cocoricain-960.jpg",
+     "caption": "Les pancakes Cocoricain servis au brunch",
+     "width": 960,
+     "height": 1280
+    },
+    {
+     "@type": "ImageObject",
+     "url": "https://www.slurp-versailles.com/assets/img/slurp-latte-douceur-960.jpg",
+     "contentUrl": "https://www.slurp-versailles.com/assets/img/slurp-latte-douceur-960.jpg",
+     "caption": "Un latte et une douceur maison",
+     "width": 960,
+     "height": 1280
+    },
+    {
+     "@type": "ImageObject",
+     "url": "https://www.slurp-versailles.com/assets/img/slurp-cave-vins-naturels-960.jpg",
+     "contentUrl": "https://www.slurp-versailles.com/assets/img/slurp-cave-vins-naturels-960.jpg",
+     "caption": "La cave de vins naturels de Slurp",
+     "width": 960,
+     "height": 1280
+    }
    ],
    "telephone": "+33180902866",
    "email": "slurp.versailles@gmail.com",
@@ -154,73 +196,26 @@
    }
   },
   {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "Où prendre un brunch à Versailles ?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Chez Slurp, au 31 rue Royale, dans le quartier Saint-Louis : un brunch fait maison, salé et sucré, servi du mardi au dimanche de 10h à 14h, avec des cafés de spécialité et des produits de saison."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Où se trouve Slurp ?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Au 31 rue Royale, 78000 Versailles, dans le quartier Saint-Louis, à quelques minutes à pied du château de Versailles."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Quels sont les horaires du brunch ?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Le brunch est servi de 10h à 14h, du mardi au dimanche. Slurp est ouvert du mardi au vendredi de 8h30 à 23h, le samedi de 9h30 à 23h et le dimanche de 9h30 à 15h ; fermé le lundi."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Que peut-on manger chez Slurp ?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Au brunch, des assiettes faites maison, salées ou sucrées : toast Burratissima, gaufres, pancakes, dahl en velouté, brioche perdue, granola maison. Toute la journée, des douceurs maison avec votre café. Le soir, du mardi au samedi de 18h30 à 22h, des tapas à partager : planche Slurp, camembert rôti, trio de dips."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Slurp propose-t-il du café de spécialité ?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Oui. Nos cafés sont torréfiés par Lomi : espresso, filtre, flat white, latte, matcha latte… Lait de vache ou d'avoine inclus, et tous nos lattes existent en glacé. Le coffee shop sert jusqu'à 17h du mardi au samedi, 15h le dimanche."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Peut-on réserver une table ?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Oui, pour le brunch et pour le soir : en ligne sur ce site ou par téléphone au 01 80 90 28 66. Pour un café, passez quand vous voulez, sans réservation."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Peut-on privatiser Slurp pour un événement ?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Oui, jusqu'à 25 personnes : anniversaire, fête entre amis ou événement professionnel. Envoyez votre demande depuis la rubrique Privatisation : nous répondons sous 48 h avec une proposition sur mesure."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Slurp propose-t-il des options végétariennes ?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Oui, la cuisine est majoritairement végétale. Au brunch, le toast Burratissima est végétarien ; le dahl en velouté et le pudding Chia'o Bella sont vegan et sans gluten. Le lait d'avoine est inclus pour tous les cafés."
-     }
-    }
-   ]
+   "@type": "WebPage",
+   "@id": "https://www.slurp-versailles.com/#webpage",
+   "url": "https://www.slurp-versailles.com/",
+   "name": "Slurp Versailles · Brunch, café de spécialité & vins naturels",
+   "description": "Slurp, coffee shop et bar à vins naturels rue Royale à Versailles. Brunch maison de 10h à 14h, café de spécialité Lomi, vins naturels. Réservez en ligne.",
+   "inLanguage": "fr",
+   "isPartOf": {
+    "@id": "https://www.slurp-versailles.com/#website"
+   },
+   "about": {
+    "@id": "https://www.slurp-versailles.com/#restaurant"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://www.slurp-versailles.com/assets/img/slurp-salon-bar-960.jpg",
+    "contentUrl": "https://www.slurp-versailles.com/assets/img/slurp-salon-bar-960.jpg",
+    "caption": "Le salon de Slurp : canapé vert, table basse en bois et comptoir du bar",
+    "width": 960,
+    "height": 1280
+   }
   }
  ]
 }
@@ -540,6 +535,7 @@
             <h3 class="moment__title">Le matin, <em>un café</em></h3>
             <p class="moment__text">Espresso, filtre V60, flat white ou matcha latte&nbsp;: des cafés de spécialité torréfiés par Lomi et des douceurs maison pour bien commencer.</p>
             <a class="link-arrow" href="#carte" data-tab-link="coffee">Voir les cafés <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="link-arrow moment__more" href="/coffee-shop-versailles">Découvrir le coffee shop <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
         </article>
 
@@ -575,6 +571,7 @@
             <a class="btn btn--light magnetic" href="#reserver" data-book="soir" data-cursor="Le soir">
               <span class="btn__label roll"><span data-text="Réserver pour le soir">Réserver pour le soir</span></span>
             </a>
+            <a class="link-arrow moment__more" href="/bar-a-vins-naturels-versailles">Découvrir le bar à vins <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
         </article>
 
@@ -786,6 +783,7 @@
           <p data-contact="ville">78000 Versailles</p>
           <p class="info-card__muted">Quartier Saint-Louis, à quelques minutes à pied du Château.</p>
           <a class="link-arrow" data-contact-maps href="https://www.google.com/maps/search/?api=1&amp;query=31+rue+Royale+78000+Versailles" target="_blank" rel="noopener">Itinéraire <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="link-arrow info-card__more" href="/infos-pratiques">Toutes les infos pratiques <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
 
         <div class="info-card" data-reveal>
@@ -849,7 +847,10 @@
       <p translate="no">© <span data-year>2026</span> Slurp Versailles</p>
       <nav class="footer__links footer__links--pages" aria-label="Pages du site">
         <a class="link-underline" href="/brunch-versailles">Brunch à Versailles</a>
+        <a class="link-underline" href="/coffee-shop-versailles">Coffee shop</a>
+        <a class="link-underline" href="/bar-a-vins-naturels-versailles">Bar à vins naturels</a>
         <a class="link-underline" href="/carte">La carte</a>
+        <a class="link-underline" href="/infos-pratiques">Infos pratiques</a>
         <a class="link-underline" href="/en" hreflang="en" lang="en" translate="no">English</a>
       </nav>
       <nav class="footer__links" aria-label="Informations légales">
@@ -863,14 +864,15 @@
   </div>
 </footer>
 
-<script src="assets/js/config.js?v=9ed39eb7"></script>
-<script src="assets/data/carte.js?v=db2dda8e"></script>
-<script src="assets/js/gouttes.js?v=2944e5d6"></script>
-<script src="assets/vendor/gsap.min.js"></script>
-<script src="assets/vendor/ScrollTrigger.min.js"></script>
-<script src="assets/vendor/SplitText.min.js"></script>
-<script src="assets/vendor/lenis.min.js"></script>
-<script src="assets/js/main.js?v=7722ea47"></script>
-<script src="assets/js/consent.js?v=4aabf979"></script>
+<!-- Scripts différés : ils ne bloquent pas l'affichage et s'exécutent dans cet ordre -->
+<script src="assets/js/config.js?v=9ed39eb7" defer></script>
+<script src="assets/data/carte.js?v=db2dda8e" defer></script>
+<script src="assets/js/gouttes.js?v=2944e5d6" defer></script>
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/vendor/SplitText.min.js" defer></script>
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script src="assets/js/main.js?v=727a33ca" defer></script>
+<script src="assets/js/consent.js?v=4aabf979" defer></script>
 </body>
 </html>

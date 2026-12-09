@@ -73,8 +73,9 @@ Le site est statique : il suffit de déposer le dossier sur un hébergeur (Netli
 - Aucune clé secrète n'est présente dans le site. L'identifiant Zenchef et l'identifiant Formspree de `config.js` sont publics par nature. N'ajoutez jamais de mot de passe ou de clé secrète dans les fichiers du site.
 
 ## Images
-- Les photos sont compressées en plusieurs tailles (`lieu-interieur-640/960/1400/2050.webp`, `moodboard-420/708.webp`) : le navigateur charge celle qui convient à l'écran.
-- Image d'aperçu pour les réseaux sociaux : `assets/img/og-slurp.jpg` (1200 × 630).
+- Les photos sont compressées en plusieurs tailles WebP (par ex. `slurp-salon-bar-640/960/1400.webp`) avec un JPG de secours : le navigateur charge celle qui convient à l'écran.
+- Images d'aperçu pour les réseaux sociaux (1200 × 630) : `og-slurp.jpg` (accueil, infos pratiques), `og-brunch.jpg`, `og-coffee-shop.jpg`, `og-vins-naturels.jpg`, `og-carte.jpg`.
+- Les anciennes images d'illustration, plus utilisées, sont rangées dans `_archives/img/` (non publié).
 
 ## Modifier le site
 Les pages HTML, le sitemap et robots.txt sont générés : voir `_build/LISEZMOI.md`. Modifiez `index.src.html` ou les scripts de `_build/`, puis lancez `python3 _build/build.py`.

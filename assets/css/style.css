@@ -3,6 +3,14 @@
    Palette et typographies issues de la charte « identité visuelle »
    ========================================================================== */
 
+/* Lenis (défilement doux) : règles de assets/vendor/lenis.css, intégrées ici pour éviter une feuille bloquante */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
+
+
 :root {
   /* Couleurs de la charte */
   --terracotta: #ba6f46;
@@ -1023,6 +1031,8 @@ html:not([data-lang="fr"]) .legal__lang { display: block; }
 .sub-prose { font-size: clamp(1.02rem, 1.3vw, 1.15rem); line-height: 1.65; color: var(--ink-soft); }
 .sub-prose p + p, .sub-prose p + .values { margin-top: 1.1rem; }
 .sub-prose strong { font-weight: 600; color: var(--terracotta-ink); }
+/* Sur fond sable, le terracotta descend sous 4,5:1 : texte sous-bois (contraste AA) */
+.sub-section--sand .sub-prose strong { color: var(--ink); }
 .sub-media { border-radius: var(--radius-lg) 12rem var(--radius-lg) var(--radius-lg); overflow: hidden; aspect-ratio: 4 / 5; background: var(--sable); }
 .sub-gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: .6rem; }
 .sub-gallery figure { border-radius: var(--radius); overflow: hidden; aspect-ratio: 3 / 4; background: var(--sable); }
@@ -1069,3 +1079,20 @@ html:not([data-lang="fr"]) .legal__lang { display: block; }
 /* Petits textes terracotta sur fond sous-bois : teinte plus claire pour rester lisible (contraste WCAG AA) */
 .info-card .link-arrow, .info-card .hours li.is-today { color: #e3b291; }
 .info-card__muted { color: rgba(241, 231, 216, .78); }
+
+/* Pages Coffee shop, Bar à vins naturels, Infos pratiques */
+.sub-related { padding-top: clamp(2rem, 4vw, 3rem); padding-bottom: 0; }
+.sub-related .carte-page__toc { margin-top: .8rem; }
+.sub-prose--wide { max-width: 52rem; margin: .4rem 0 1.6rem; }
+.sub-list { margin-top: 1.1rem; display: grid; gap: .1rem; }
+.sub-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1rem; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.sub-list li:last-child { border-bottom: 0; }
+.sub-list li span { color: var(--ink-soft); }
+.sub-list strong { color: var(--sousbois); font-weight: 600; }
+.hours--services li { border-bottom-color: var(--line); align-items: baseline; }
+.hours--services li span:first-child { font-weight: 600; white-space: nowrap; }
+.hours--services li span:last-child { color: var(--ink-soft); text-align: right; }
+.hours--services + p { margin-top: 1.2rem; }
+.sub-prose .subhero__ctas { margin-top: 1.6rem; }
+.info-card .link-arrow.info-card__more { margin-top: .6rem; }
+.sub-related:last-child { padding-bottom: clamp(2.5rem, 5vw, 4rem); }

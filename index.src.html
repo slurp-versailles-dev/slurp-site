@@ -40,7 +40,6 @@
   <link rel="preload" as="image" type="image/webp" fetchpriority="high"
         imagesrcset="assets/img/slurp-salon-bar-640.webp 640w, assets/img/slurp-salon-bar-960.webp 960w, assets/img/slurp-salon-bar-1400.webp 1400w"
         imagesizes="(max-width: 600px) 116vw, (max-width: 900px) 92vw, 48vw">
-  <link rel="stylesheet" href="assets/vendor/lenis.css">
   <link rel="stylesheet" href="assets/css/style.css">
 
   {{JSONLD}}
@@ -359,6 +358,7 @@
             <h3 class="moment__title">Le matin, <em>un café</em></h3>
             <p class="moment__text">Espresso, filtre V60, flat white ou matcha latte&nbsp;: des cafés de spécialité torréfiés par Lomi et des douceurs maison pour bien commencer.</p>
             <a class="link-arrow" href="#carte" data-tab-link="coffee">Voir les cafés <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="link-arrow moment__more" href="/coffee-shop-versailles">Découvrir le coffee shop <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
         </article>
 
@@ -394,6 +394,7 @@
             <a class="btn btn--light magnetic" href="#reserver" data-book="soir" data-cursor="Le soir">
               <span class="btn__label roll"><span data-text="Réserver pour le soir">Réserver pour le soir</span></span>
             </a>
+            <a class="link-arrow moment__more" href="/bar-a-vins-naturels-versailles">Découvrir le bar à vins <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
         </article>
 
@@ -598,6 +599,7 @@
           <p data-contact="ville">78000 Versailles</p>
           <p class="info-card__muted">Quartier Saint-Louis, à quelques minutes à pied du Château.</p>
           <a class="link-arrow" data-contact-maps href="{{MAPS}}" target="_blank" rel="noopener">Itinéraire <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="link-arrow info-card__more" href="/infos-pratiques">Toutes les infos pratiques <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
 
         <div class="info-card" data-reveal>
@@ -661,7 +663,10 @@
       <p translate="no">© <span data-year>2026</span> Slurp Versailles</p>
       <nav class="footer__links footer__links--pages" aria-label="Pages du site">
         <a class="link-underline" href="/brunch-versailles">Brunch à Versailles</a>
+        <a class="link-underline" href="/coffee-shop-versailles">Coffee shop</a>
+        <a class="link-underline" href="/bar-a-vins-naturels-versailles">Bar à vins naturels</a>
         <a class="link-underline" href="/carte">La carte</a>
+        <a class="link-underline" href="/infos-pratiques">Infos pratiques</a>
         <a class="link-underline" href="/en" hreflang="en" lang="en" translate="no">English</a>
       </nav>
       <nav class="footer__links" aria-label="Informations légales">
@@ -675,14 +680,15 @@
   </div>
 </footer>
 
-<script src="assets/js/config.js"></script>
-<script src="assets/data/carte.js"></script>
-<script src="assets/js/gouttes.js"></script>
-<script src="assets/vendor/gsap.min.js"></script>
-<script src="assets/vendor/ScrollTrigger.min.js"></script>
-<script src="assets/vendor/SplitText.min.js"></script>
-<script src="assets/vendor/lenis.min.js"></script>
-<script src="assets/js/main.js"></script>
-<script src="assets/js/consent.js"></script>
+<!-- Scripts différés : ils ne bloquent pas l'affichage et s'exécutent dans cet ordre -->
+<script src="assets/js/config.js" defer></script>
+<script src="assets/data/carte.js" defer></script>
+<script src="assets/js/gouttes.js" defer></script>
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/vendor/SplitText.min.js" defer></script>
+<script src="assets/vendor/lenis.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/consent.js" defer></script>
 </body>
 </html>

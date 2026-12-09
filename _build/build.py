@@ -16,13 +16,15 @@ s=open(S+'index.src.html').read().replace('{{SPRITE}}',sprite).replace('{{SITE}}
 sys.path.insert(0, HERE)
 import data, faq
 _tabs, _panels = data.carte_static()
+# Title et description de l'accueil (repris dans les données WebPage)
+HOME_TITLE = re.search(r'<title>(.*?)</title>', s).group(1).replace('&amp;', '&')
+HOME_DESC = re.search(r'name="description" content="([^"]*)"', s).group(1)
 for k, v in {'{{HOURS}}': data.hours_li(), '{{CARTE_TABS}}': _tabs, '{{CARTE_PANELS}}': _panels,
              '{{FAQ}}': faq.html(faq.ACCUEIL), '{{MAPS}}': data.MAPS.replace('&', '&amp;'), '{{TEL}}': data.TEL,
              '{{TEL_HREF}}': data.TEL_HREF, '{{EMAIL}}': data.EMAIL, '{{INSTA}}': data.INSTA,
              '{{INSTA_ID}}': data.C['instagram'], '{{MAXPAX}}': str(data.CFG['reservation']['couvertsMax']),
-             '{{JSONLD}}': data.jsonld(data.restaurant(['assets/img/slurp-salon-bar-960.jpg', 'assets/img/slurp-pancakes-cocoricain-960.jpg',
-                                                         'assets/img/slurp-latte-douceur-960.jpg', 'assets/img/slurp-facade-rue-royale-700.jpg']),
-                                       data.website(), data.faq(faq.items(faq.ACCUEIL)))}.items():
+             '{{JSONLD}}': data.jsonld(data.restaurant(), data.website(),
+                                       data.webpage('/', HOME_TITLE, HOME_DESC, data.PHOTOS[0]))}.items():
     s = s.replace(k, v)
 assert '{{' not in s, re.findall(r'\{\{\w+\}\}', s)
 # strip viewBox on outer svgs whose only child is a <use> of a symbol
@@ -48,7 +50,8 @@ subprocess.run(['python3',HERE+'seo_pages.py'],check=True)
 # Google Tag Manager : en haut du <head> de chaque page, « refusé par défaut » tant que
 # le visiteur n'a pas cliqué sur « Accepter » (choix lu dans localStorage, comme consent.js).
 PAGES = ['index.html','mentions-legales.html','confidentialite.html','cgu.html','404.html',
-         'brunch-versailles/index.html','carte/index.html']
+         'brunch-versailles/index.html','carte/index.html','coffee-shop-versailles/index.html',
+         'bar-a-vins-naturels-versailles/index.html','infos-pratiques/index.html']
 GTM_IDS = ["GTM-57KJL8MS", "GTM-WJB7L4QG"]
 GTM_HEAD = (
   '\n<!-- Google Tag Manager (Consent Mode v2 : mesure refusée par défaut) -->\n'

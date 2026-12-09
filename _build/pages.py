@@ -234,7 +234,7 @@ open(S + "404.html", "w", encoding="utf-8").write(page404)
 # ---------------------------------------------------------------- sitemap & robots
 # Accueil : version française « / » et version anglaise « /en » (pages distinctes, liées par hreflang).
 # Les autres langues (?lang=de…) sont une traduction affichée au visiteur, pas des pages à indexer.
-MAJ_SITEMAP = "2026-12-08"
+MAJ_SITEMAP = "2026-12-09"
 HOME = [("fr", ""), ("en", "en")]
 alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{h}" href="{SITE}/{q}"/>' for h, q in HOME)
 alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/"/>'
@@ -245,7 +245,7 @@ urls = "".join(f"""
     <changefreq>monthly</changefreq>
     <priority>{'1.0' if not q else '0.8'}</priority>{alts}
   </url>""" for h, q in HOME)
-for f in ("brunch-versailles", "carte"):
+for f in ("brunch-versailles", "coffee-shop-versailles", "bar-a-vins-naturels-versailles", "carte", "infos-pratiques"):
     urls += f"""
   <url>
     <loc>{SITE}/{f}</loc>
@@ -266,7 +266,31 @@ open(S + "sitemap.xml", "w", encoding="utf-8").write(
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}
 </urlset>
 """)
-open(S + "robots.txt", "w", encoding="utf-8").write(f"""# Slurp Versailles
+# robots.txt : tous les robots sont autorisés (choix validé par Slurp, décembre 2026).
+# Chaque robot connu est nommé pour documenter son rôle ; « Allow: / » ne change rien au comportement par défaut.
+# Pour bloquer un robot plus tard, remplacer « Allow: / » par « Disallow: / » sous son nom.
+BOTS = [
+    ("Moteurs de recherche", [("Googlebot", "Google Search, y compris AI Overviews et AI Mode"),
+                              ("Bingbot", "Bing, utilisé aussi par Microsoft Copilot")]),
+    ("Recherche dans les assistants IA", [("OAI-SearchBot", "recherche dans ChatGPT"),
+                                          ("ChatGPT-User", "page consultée à la demande d'un utilisateur de ChatGPT"),
+                                          ("PerplexityBot", "recherche dans Perplexity"),
+                                          ("Perplexity-User", "page consultée à la demande d'un utilisateur de Perplexity"),
+                                          ("Claude-SearchBot", "recherche dans Claude"),
+                                          ("Claude-User", "page consultée à la demande d'un utilisateur de Claude")]),
+    ("Entraînement des modèles d'IA (autorisé : aide les IA à connaître Slurp)",
+     [("GPTBot", "OpenAI"), ("ClaudeBot", "Anthropic"),
+      ("Google-Extended", "Gemini ; sans effet sur Google Search ni AI Overviews")]),
+]
+rules = ""
+for title, bots in BOTS:
+    rules += f"\n# ---- {title}\n"
+    for name, why in bots:
+        rules += f"# {name} : {why}\nUser-agent: {name}\nAllow: /\n\n"
+open(S + "robots.txt", "w", encoding="utf-8").write(f"""# Slurp Versailles · https://www.slurp-versailles.com
+# Tous les robots peuvent explorer le site (sauf les fichiers de travail ci-dessous).
+{rules}
+# ---- Tous les autres robots
 User-agent: *
 Allow: /
 Disallow: /index.src.html

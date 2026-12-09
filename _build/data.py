@@ -109,7 +109,23 @@ def opening_hours():
             for (o, f), days in sorted(spec.items(), key=lambda kv: min(order[x] for x in kv[1]))]
 
 
-def restaurant(photos=()):
+def image(path, caption, w, h):
+    """ImageObject Schema.org (chemin relatif à la racine du site, légende, largeur, hauteur)."""
+    return {'@type': 'ImageObject', 'url': f'{SITE}/{path}', 'contentUrl': f'{SITE}/{path}',
+            'caption': caption, 'width': w, 'height': h}
+
+
+# Photos décrivant le lieu dans la fiche Restaurant (accueil) : chemin, légende, largeur, hauteur
+PHOTOS = [
+    ('assets/img/slurp-salon-bar-960.jpg', 'Le salon de Slurp : canapé vert, table basse en bois et comptoir du bar', 960, 1280),
+    ('assets/img/slurp-facade-rue-royale-700.jpg', 'La façade verte de Slurp, 31 rue Royale à Versailles', 700, 933),
+    ('assets/img/slurp-pancakes-cocoricain-960.jpg', 'Les pancakes Cocoricain servis au brunch', 960, 1280),
+    ('assets/img/slurp-latte-douceur-960.jpg', 'Un latte et une douceur maison', 960, 1280),
+    ('assets/img/slurp-cave-vins-naturels-960.jpg', 'La cave de vins naturels de Slurp', 960, 1280),
+]
+
+
+def restaurant(photos=PHOTOS):
     return {
         '@type': 'Restaurant', '@id': RID,
         'name': 'Slurp',
@@ -118,8 +134,8 @@ def restaurant(photos=()):
                         "brunch maison du mardi au dimanche de 10h à 14h, café de spécialité torréfié par Lomi, "
                         "cuisine de saison majoritairement végétale, vins naturels et tapas le soir."),
         'url': f'{SITE}/',
-        'logo': f'{SITE}/assets/img/icon-512.png',
-        'image': [f'{SITE}/{p}' for p in photos] or [f'{SITE}/assets/img/og-slurp.jpg'],
+        'logo': image('assets/img/icon-512.png', 'Logo de Slurp', 512, 512),
+        'image': [image(*p) for p in photos] or [image('assets/img/og-slurp.jpg', 'Slurp, rue Royale à Versailles', 1200, 630)],
         'telephone': TEL_INTL,
         'email': EMAIL,
         'address': {'@type': 'PostalAddress', 'streetAddress': '31 rue Royale', 'postalCode': '78000',
@@ -143,14 +159,21 @@ def website():
             'inLanguage': ['fr', 'en'], 'publisher': {'@id': RID}}
 
 
+def webpage(path, name, desc, img=None, kind='WebPage', lang='fr'):
+    """La page elle-même : rattachée au site et à la fiche Restaurant (déclarée une seule fois, sur l'accueil)."""
+    url = f'{SITE}{path}'
+    node = {'@type': kind, '@id': f'{url}#webpage', 'url': url, 'name': name, 'description': desc, 'inLanguage': lang,
+            'isPartOf': {'@id': f'{SITE}/#website'}, 'about': {'@id': RID}}
+    if img:
+        node['primaryImageOfPage'] = image(*img)
+    if path != '/':
+        node['breadcrumb'] = {'@id': f'{url}#breadcrumb'}
+    return node
+
+
 def breadcrumb(items):
-    return {'@type': 'BreadcrumbList', 'itemListElement': [
+    return {'@type': 'BreadcrumbList', '@id': f'{items[-1][1]}#breadcrumb', 'itemListElement': [
         {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate(items)]}
-
-
-def faq(qas):
-    return {'@type': 'FAQPage', 'mainEntity': [
-        {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in qas]}
 
 
 DIET = {'végétarien': 'https://schema.org/VegetarianDiet', 'vegan': 'https://schema.org/VeganDiet',

@@ -1,5 +1,5 @@
-"""Questions fréquentes : affichées sur l'accueil et la page brunch, et reprises telles quelles
-dans les données structurées (FAQPage). Réponses factuelles uniquement : chaque fait vient
+"""Questions fréquentes : affichées sur l'accueil et la page brunch, en HTML visible.
+Pas de balisage FAQPage : Google n'affiche plus de FAQ enrichies (mai 2026) ; seule la qualité des réponses compte. Réponses factuelles uniquement : chaque fait vient
 de config.js, carte.js ou d'une information confirmée par Slurp.
 Pour traduire une question ou une réponse modifiée, mettez à jour _build/tr/*.txt (voir LISEZMOI)."""
 from html import escape
@@ -54,9 +54,26 @@ QA = {
     'vege': ("Slurp propose-t-il des options végétariennes ?",
              "Oui, la cuisine est majoritairement végétale. Au brunch, le toast Burratissima est végétarien ; le dahl en velouté "
              "et le pudding Chia'o Bella sont vegan et sans gluten. Le lait d'avoine est inclus pour tous les cafés."),
+    'dejeuner': ("Peut-on déjeuner chez Slurp ?",
+                 "Oui : le midi, c'est l'heure du brunch, servi de 10h à 14h du mardi au dimanche. Côté salé, le toast "
+                 "Burratissima, la gaufre des Mer'veilles, les pancakes Cocoricain ou le dahl en velouté ; côté sucré, pancakes, "
+                 "gaufres, brioche perdue ou muesli maison."),
+    'vins': ("Slurp propose-t-il des vins naturels ?",
+             "Oui. La carte propose une sélection de vins naturels au verre et à la bouteille : blancs, rouges, rosé, pétillant "
+             "et macération, de domaines comme Brazilier (Loire), Les Cortis (Savoie) ou Chemin de l'Arkose (Auvergne). "
+             "La cave compte plus de 50 références à la bouteille. Le soir, du mardi au samedi de 18h30 à 22h, "
+             "on les accompagne de tapas à partager."),
+    'horaires_slurp': ("Quels sont les horaires de Slurp ?",
+                       _hours_sentence() + " Le brunch est servi de 10h à 14h du mardi au dimanche, le coffee shop sert "
+                       "jusqu'à 17h du mardi au samedi et 15h le dimanche, et les tapas de 18h30 à 22h du mardi au samedi."),
+    'contact': ("Comment contacter Slurp ?",
+                f"Par téléphone au {TEL}, par e-mail à {data.EMAIL} ou sur Instagram (@{data.C['instagram']}). "
+                "Pour réserver une table, utilisez la réservation en ligne du site ; pour un groupe ou un événement, "
+                "la demande de privatisation."),
 }
 ACCUEIL = ['ou', 'adresse', 'horaires', 'manger', 'cafe', 'reserver', 'privatiser', 'vege']
-BRUNCH = ['horaires', 'reserver', 'vege', 'cafe', 'adresse']
+# Page brunch : les 8 questions demandées par Slurp
+BRUNCH = ['ou', 'adresse', 'manger', 'cafe', 'dejeuner', 'vins', 'horaires_slurp', 'contact']
 
 
 def items(keys):
