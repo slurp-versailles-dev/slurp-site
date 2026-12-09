@@ -66,8 +66,15 @@ const out = await page.evaluate(({ SITE }) => {
   // FAQ des données structurées, dans la langue de la page
   document.querySelectorAll('script[type="application/ld+json"]').forEach((s) => {
     const j = JSON.parse(s.textContent);
+    // La fiche Restaurant et le site sont décrits sur l'accueil français : ici, seulement la page anglaise
+    if (j['@graph']) j['@graph'] = j['@graph'].filter((n) => !['Restaurant', 'WebSite'].includes(n['@type']));
     (j['@graph'] || [j]).forEach((n) => {
-      if (n['@type'] === 'WebSite') n.inLanguage = 'en';
+      if (n['@type'] === 'WebPage') {
+        n['@id'] = SITE + '/en#webpage'; n.url = SITE + '/en'; n.inLanguage = 'en';
+        n.name = document.title;
+        n.description = document.querySelector('meta[name="description"]').content;
+        if (n.primaryImageOfPage) n.primaryImageOfPage.caption = tr(n.primaryImageOfPage.caption);
+      }
       if (n['@type'] === 'FAQPage') n.mainEntity.forEach((q) => {
         q.name = tr(q.name);
         q.acceptedAnswer.text = tr(q.acceptedAnswer.text);

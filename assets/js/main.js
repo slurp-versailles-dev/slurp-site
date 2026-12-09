@@ -829,11 +829,12 @@
 
     if (firstVisit) {
       const lt = gsap.timeline({ onComplete: () => loader.remove() });
-      lt.to(".loader__emblem-fill", { clipPath: "inset(0% 0 0 0)", duration: 1.3, ease: "power2.inOut" })
-        .from(".loader__word", { y: 20, opacity: 0, duration: .9 }, .3)
-        .to(".loader__inner", { y: -40, opacity: 0, duration: .7, ease: "power3.in" }, "+=.15")
-        .to(loader, { clipPath: "inset(0 0 100% 0)", duration: 1.1, ease: "expo.inOut" }, "-=.3")
-        .add(() => intro.play(), "-=.7");
+      // Intro raccourcie (environ 1,5 s au lieu de 3 s) : la page s'affiche plus tôt (LCP), même animation
+      lt.to(".loader__emblem-fill", { clipPath: "inset(0% 0 0 0)", duration: .75, ease: "power2.inOut" })
+        .from(".loader__word", { y: 20, opacity: 0, duration: .5 }, .15)
+        .to(".loader__inner", { y: -40, opacity: 0, duration: .4, ease: "power3.in" }, "+=.05")
+        .to(loader, { clipPath: "inset(0 0 100% 0)", duration: .7, ease: "expo.inOut" }, "-=.2")
+        .add(() => intro.play(), "-=.5");
     } else {
       gsap.to(loader, { opacity: 0, duration: .5, onComplete: () => loader.remove() });
       intro.play(.15);

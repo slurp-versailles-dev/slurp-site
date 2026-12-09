@@ -1,4 +1,57 @@
-# Slurp Versailles
+# Slurp Versailles · https://www.slurp-versailles.com
+# Tous les robots peuvent explorer le site (sauf les fichiers de travail ci-dessous).
+
+# ---- Moteurs de recherche
+# Googlebot : Google Search, y compris AI Overviews et AI Mode
+User-agent: Googlebot
+Allow: /
+
+# Bingbot : Bing, utilisé aussi par Microsoft Copilot
+User-agent: Bingbot
+Allow: /
+
+
+# ---- Recherche dans les assistants IA
+# OAI-SearchBot : recherche dans ChatGPT
+User-agent: OAI-SearchBot
+Allow: /
+
+# ChatGPT-User : page consultée à la demande d'un utilisateur de ChatGPT
+User-agent: ChatGPT-User
+Allow: /
+
+# PerplexityBot : recherche dans Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Perplexity-User : page consultée à la demande d'un utilisateur de Perplexity
+User-agent: Perplexity-User
+Allow: /
+
+# Claude-SearchBot : recherche dans Claude
+User-agent: Claude-SearchBot
+Allow: /
+
+# Claude-User : page consultée à la demande d'un utilisateur de Claude
+User-agent: Claude-User
+Allow: /
+
+
+# ---- Entraînement des modèles d'IA (autorisé : aide les IA à connaître Slurp)
+# GPTBot : OpenAI
+User-agent: GPTBot
+Allow: /
+
+# ClaudeBot : Anthropic
+User-agent: ClaudeBot
+Allow: /
+
+# Google-Extended : Gemini ; sans effet sur Google Search ni AI Overviews
+User-agent: Google-Extended
+Allow: /
+
+
+# ---- Tous les autres robots
 User-agent: *
 Allow: /
 Disallow: /index.src.html
