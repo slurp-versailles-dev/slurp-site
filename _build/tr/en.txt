@@ -1,6 +1,6 @@
-0|Slurp · Coffee shop, brunch & natural wine bar in Versailles
-2|Slurp, coffee shop and natural wine bar in the heart of Versailles. Specialty coffee, generous plant-forward brunch and natural wines. Book your table for brunch or the evening.
-5|Slurp · Coffee shop, brunch & natural wines in Versailles
+0|Slurp Versailles · Brunch, specialty coffee & natural wines
+2|Slurp, coffee shop and natural wine bar on rue Royale in Versailles. Homemade brunch from 10am to 2pm, Lomi specialty coffee, natural wines. Book online.
+5|Slurp Versailles · Brunch, specialty coffee & natural wines
 6|From the first coffee to the last glass: plant-forward brunch, specialty coffee and natural wines, rue Royale in Versailles.
 8|Skip to booking
 9|Slurp, back to top
@@ -17,7 +17,7 @@
 20|Mobile menu
 21|Language
 22|Versailles · Saint-Louis district
-23|Coffee, brunch <br>&amp; <em>natural</em> wines
+23|Coffee, brunch <br>&amp; <em>natural</em> wines<small class="hero__where"> in Versailles</small>
 24|An urban oasis in the heart of Versailles. From the first coffee of the morning to the last glass of the evening: generous, plant-forward food, specialty coffee and natural wines.
 25|Brunch
 26|Book a brunch
@@ -34,7 +34,7 @@
 37|Booking
 38|Shall we save you <em>a <span class="nowrap">table?</span></em>
 39|For brunch or an evening drink, book in a few seconds. For coffee, just drop by whenever you like!
-40|More than <span data-max-pax="">8</span> people, a birthday or an event?
+40|More than <span data-max-pax="">6</span> people, a birthday or an event?
 41|Ask about private hire
 42|Which moment?
 43|Tuesday → Sunday
@@ -68,7 +68,7 @@
 71|A latte and a homemade treat on a table at Slurp
 72|From 8:30 am on weekdays, 9:30 am at weekends
 73|In the morning, <em>a coffee</em>
-74|Espresso, V60 filter, flat white or matcha latte: specialty coffee from independent roasters and homemade treats to start the day right.
+74|Espresso, V60 filter, flat white or matcha latte: specialty coffee roasted by Lomi and homemade treats to start the day right.
 75|See the coffees
 76|Cocoricain pancakes with bacon and egg, at brunch
 77|10 am to 2 pm, Tuesday to Sunday
@@ -324,3 +324,69 @@
 334|Opening on {date} from {h}
 335|Currently closed
 336|We open on {date}: first day from {h}. Until then, we're closed.
+337|Discover our brunch
+338|The full menu on one page
+339|Frequently asked questions
+340|Good to <em>know</em>
+341|Brunch, coffee, bookings, private hire: everything you need to know before visiting Slurp.
+342|Where to have brunch in Versailles?
+343|At Slurp, 31 rue Royale, in the Saint-Louis district: a homemade brunch, savoury and sweet, served Tuesday to Sunday from 10am to 2pm, with specialty coffee and seasonal produce.
+344|Where is Slurp?
+345|At 31 rue Royale, 78000 Versailles, in the Saint-Louis district, a few minutes' walk from the Palace of Versailles.
+346|What are the brunch hours?
+347|Brunch is served from 10am to 2pm, Tuesday to Sunday. Slurp is open Tuesday to Friday from 8:30am to 11pm, Saturday from 9:30am to 11pm and Sunday from 9:30am to 3pm; closed on Mondays.
+348|What can you eat at Slurp?
+349|At brunch, homemade plates, savoury or sweet: Burratissima toast, waffles, pancakes, velvety dahl, French toast, homemade granola. All day long, homemade treats with your coffee. In the evening, Tuesday to Saturday from 6:30pm to 10pm, tapas to share: Slurp board, roasted camembert, trio of dips.
+350|Does Slurp serve specialty coffee?
+351|Yes. Our coffee is roasted by Lomi: espresso, filter, flat white, latte, matcha latte… Cow's or oat milk at no extra charge, and all our lattes come iced too. The coffee shop serves until 5pm Tuesday to Saturday, 3pm on Sunday.
+352|Can I book a table?
+353|Yes, for brunch and for the evening: online on this website or by phone on +33 1 80 90 28 66. For a coffee, just drop by, no booking needed.
+354|Can Slurp be hired for a private event?
+355|Yes, for up to 25 guests: birthday, party with friends or business event. Send your request from the Private events section: we reply within 48 hours with a tailored proposal.
+356|Are there vegetarian options at Slurp?
+357|Yes, the cooking is mostly plant-based. At brunch, the Burratissima toast is vegetarian; the velvety dahl and the Chia'o Bella pudding are vegan and gluten-free. Oat milk is included with all coffees.
+358|Site pages
+359|Brunch in Versailles
+360|Brunch in Versailles · Slurp, rue Royale
+361|Homemade brunch in Versailles, Tuesday to Sunday from 10am to 2pm: pancakes, waffles, toasts and specialty coffee, rue Royale. Book your table.
+362|Skip to content
+363|Breadcrumb
+364|Home
+365|Brunch in Versailles, <em>rue Royale</em>
+366|At Slurp, 31 rue Royale, brunch is homemade and served Tuesday to Sunday, from 10am to 2pm. Savoury or sweet, with seasonal produce and specialty coffee, a few minutes' walk from the Palace.
+367|Cocoricain pancakes with bacon and a fried egg, served at brunch at Slurp in Versailles
+368|The concept
+369|A homemade brunch in the heart of <em>Versailles</em>
+370|Slurp is a coffee shop and natural wine bar designed as a true urban oasis in the heart of Versailles. Built around sharing and conviviality, it is a place to have your morning coffee, brunch at midday, a drink in the evening and, above all, <strong>take your time</strong>.
+371|Brunch is served in the dining room, at the counter or in the lounge, among terracotta ceramics, wood and green banquettes.
+372|Homemade
+373|Seasonal cooking, <em>mostly plant-based</em>
+374|The menu follows the market and changes with the harvests. Plates are generous, colourful and comforting, with carefully chosen growers, cheesemakers and roasters.
+375|Almost everything is made on site: chocolate sauce, hazelnut praline, granola, red berry compote, barbecue sauce.
+376|Our specialities
+377|Pancakes, waffles, toasts <em>and savoury plates</em>
+378|On the savoury side, the Burratissima toast, the Mer'veilles waffle, the Cocoricain pancakes or the velvety dahl. On the sweet side, the Choco Latinho pancakes, the Spécu'love waffle, La Pomme perdue or the Chia'o Bella pudding.
+379|A latte with silky milk foam and a homemade treat on a table at Slurp
+380|Specialty coffee <em>roasted by Lomi</em>
+381|At the counter, specialty coffee roasted by Lomi: espresso, filter, cappuccino, flat white, latte, and matcha latte too. Cow's or oat milk at no extra charge, and every latte comes iced too.
+382|The coffee shop serves until 5pm Tuesday to Saturday, 3pm on Sunday.
+383|See all our coffees
+384|In pictures
+385|Brunch <em>at Slurp</em>
+386|La Pomme perdue, brioche French toast with caramelised apples, with a coffee
+387|A cappuccino, a cookie and a slice of homemade marble cake
+388|A matcha latte with latte art
+389|The dining room at Slurp, with its round tables and green banquettes
+390|Practical information
+391|Opening hours and <em>directions</em>
+392|Brunch: Tuesday to Sunday, 10am to 2pm.
+393|Brunch, <em>the essentials</em>
+394|Come for brunch <em>at Slurp</em>
+395|Savoury or sweet, we'll keep a table for you Tuesday to Sunday. Book online or call us on
+396|A group or an event? Request a private hire
+397|Slurp's menu · Brunch, coffee & natural wines in Versailles
+398|Slurp's menu in Versailles: homemade brunch, Lomi specialty coffee, tapas and natural wines, with prices and vegetarian, vegan and gluten-free options.
+399|<em>Slurp's</em> menu
+400|Homemade brunch Tuesday to Sunday from 10am to 2pm, specialty coffee roasted by Lomi, tapas and natural wines Tuesday to Saturday from 6:30pm to 10pm. Recipes that change with the harvests.
+401|Menu sections
+402|Learn more about cookies

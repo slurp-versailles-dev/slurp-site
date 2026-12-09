@@ -52,7 +52,7 @@
     banner.innerHTML =
       '<p class="consent__title">' + T("Un cookie ?") + "</p>" +
       '<p class="consent__text">' + T("Avec votre accord, nous mesurons la fréquentation du site (Google Tag Manager) et affichons la carte Google Maps. Ces deux services déposent des cookies. Aucune publicité ici.") +
-      ' <a href="' + base + 'confidentialite.html#cookies">' + T("En savoir plus") + "</a></p>" +
+      ' <a href="' + base + 'confidentialite.html#cookies">' + T("En savoir plus sur les cookies") + "</a></p>" +
       '<div class="consent__actions">' +
       '<button type="button" class="consent__btn" data-consent="0">' + T("Refuser") + "</button>" +
       '<button type="button" class="consent__btn consent__btn--yes" data-consent="1">' + T("Accepter") + "</button>" +

@@ -3,29 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Slurp · Coffee shop, brunch & bar à vins nature à Versailles</title>
-  <meta name="description" content="Slurp, coffee shop et bar à vins naturels au cœur de Versailles. Cafés de spécialité, brunch généreux et végétal, vins naturels. Réservez votre table pour le brunch ou le soir.">
+  <title>Slurp Versailles · Brunch, café de spécialité & vins naturels</title>
+  <meta name="description" content="Slurp, coffee shop et bar à vins naturels rue Royale à Versailles. Brunch maison de 10h à 14h, café de spécialité Lomi, vins naturels. Réservez en ligne.">
   <meta name="theme-color" content="#f1e7d8">
   <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
   <link rel="canonical" href="{{SITE}}/">
   <link rel="alternate" hreflang="fr" href="{{SITE}}/">
-  <link rel="alternate" hreflang="en" href="{{SITE}}/?lang=en">
-  <link rel="alternate" hreflang="de" href="{{SITE}}/?lang=de">
-  <link rel="alternate" hreflang="es" href="{{SITE}}/?lang=es">
-  <link rel="alternate" hreflang="zh-Hans" href="{{SITE}}/?lang=zh">
-  <link rel="alternate" hreflang="ja" href="{{SITE}}/?lang=ja">
+  <link rel="alternate" hreflang="en" href="{{SITE}}/en">
   <link rel="alternate" hreflang="x-default" href="{{SITE}}/">
   <!-- Aperçu sur les réseaux sociaux (Facebook, WhatsApp, LinkedIn, X…) -->
-  <meta property="og:type" content="restaurant">
+  <meta property="og:type" content="website">
   <meta property="og:site_name" content="Slurp Versailles">
   <meta property="og:url" content="{{SITE}}/">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:locale:alternate" content="en_GB">
-  <meta property="og:locale:alternate" content="de_DE">
-  <meta property="og:locale:alternate" content="es_ES">
-  <meta property="og:locale:alternate" content="zh_CN">
-  <meta property="og:locale:alternate" content="ja_JP">
-  <meta property="og:title" content="Slurp · Coffee shop, brunch & vins nature à Versailles">
+  <meta property="og:title" content="Slurp Versailles · Brunch, café de spécialité & vins naturels">
   <meta property="og:description" content="Du premier café au dernier verre : brunch végétal, cafés de spécialité et vins naturels, rue Royale à Versailles.">
   <meta property="og:image" content="{{SITE}}/assets/img/og-slurp.jpg">
   <meta property="og:image:width" content="1200">
@@ -51,22 +43,7 @@
   <link rel="stylesheet" href="assets/vendor/lenis.css">
   <link rel="stylesheet" href="assets/css/style.css">
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Restaurant",
-    "name": "Slurp",
-    "url": "{{SITE}}/",
-    "image": "{{SITE}}/assets/img/og-slurp.jpg",
-    "description": "Coffee shop, brunch et bar à vins naturels à Versailles",
-    "servesCuisine": ["Brunch", "Café de spécialité", "Cuisine végétale", "Vins naturels"],
-    "address": { "@type": "PostalAddress", "streetAddress": "31 rue Royale", "postalCode": "78000", "addressLocality": "Versailles", "addressCountry": "FR" },
-    "telephone": "+33180902866",
-    "email": "slurp.versailles@gmail.com",
-    "acceptsReservations": "True",
-    "sameAs": ["https://www.instagram.com/slurp_versailles/"]
-  }
-  </script>
+  {{JSONLD}}
 </head>
 
 <body>
@@ -99,6 +76,7 @@
 
   <nav class="nav" aria-label="Navigation principale">
     <a class="nav__link" href="#lieu"><span class="roll"><span data-text="Le lieu">Le lieu</span></span></a>
+    <a class="nav__link" href="/brunch-versailles"><span class="roll"><span data-text="Brunch">Brunch</span></span></a>
     <a class="nav__link" href="#carte"><span class="roll"><span data-text="La carte">La carte</span></span></a>
     <a class="nav__link" href="#evenements"><span class="roll"><span data-text="Privatisation">Privatisation</span></span></a>
     <a class="nav__link" href="#infos"><span class="roll"><span data-text="Nous trouver">Nous trouver</span></span></a>
@@ -126,6 +104,7 @@
   <div class="menu__bg"></div>
   <nav class="menu__nav" aria-label="Menu mobile">
     <a href="#lieu"><span>Le lieu</span></a>
+    <a href="/brunch-versailles"><span>Brunch</span></a>
     <a href="#carte"><span>La carte</span></a>
     <a href="#reserver"><span>Réserver</span></a>
     <a href="#evenements"><span>Privatisation</span></a>
@@ -146,7 +125,7 @@
     <div class="hero__text">
       <p class="pill hero__eyebrow" data-hero-fade><span class="pill__dot"></span>Versailles · Quartier Saint-Louis</p>
       <h1 class="hero__title" id="hero-title" data-hero-title>
-        Café, brunch <br>&amp; vins <em>naturels</em>
+        Café, brunch <br>&amp; vins <em>naturels</em><small class="hero__where"> à Versailles</small>
       </h1>
       <p class="hero__lead" data-hero-fade>
         Une oasis urbaine au cœur de Versailles. Du premier café du matin au dernier verre du soir&nbsp;: une cuisine généreuse et végétale, des cafés de spécialité et des vins naturels.
@@ -184,7 +163,7 @@
       <div class="hero__card" data-hero-card>
         <span class="status status--light" data-status><span class="status__dot"></span><span class="status__text">Horaires</span></span>
         <p class="hero__card-hours" data-today-hours>&nbsp;</p>
-        <a class="hero__card-addr link-underline" data-contact-maps href="#infos" translate="no">31 rue Royale</a>
+        <a class="hero__card-addr link-underline" data-contact-maps href="{{MAPS}}" target="_blank" rel="noopener" translate="no">31 rue Royale</a>
       </div>
     </div>
 
@@ -216,7 +195,7 @@
         <h2 class="title-xl" id="reserver-title" data-split>On vous garde <em>une <span class="nowrap">table&nbsp;?</span></em></h2>
         <p class="reserver__text" data-reveal>Pour un brunch ou un verre le soir, réservez en quelques secondes. Pour le café, passez quand vous voulez&nbsp;!</p>
         <div class="reserver__help" data-reveal>
-          <p>Plus de <span data-max-pax>8</span> personnes, anniversaire ou événement&nbsp;?</p>
+          <p>Plus de <span data-max-pax>{{MAXPAX}}</span> personnes, anniversaire ou événement&nbsp;?</p>
           <a class="link-underline" href="#evenements">Demander une privatisation</a>
         </div>
       </div>
@@ -378,7 +357,7 @@
           <div class="moment__body">
             <p class="moment__time">Dès 8h30 en semaine, 9h30 le week-end</p>
             <h3 class="moment__title">Le matin, <em>un café</em></h3>
-            <p class="moment__text">Espresso, filtre V60, flat white ou matcha latte&nbsp;: des cafés de spécialité de torréfacteurs indépendants et des douceurs maison pour bien commencer.</p>
+            <p class="moment__text">Espresso, filtre V60, flat white ou matcha latte&nbsp;: des cafés de spécialité torréfiés par Lomi et des douceurs maison pour bien commencer.</p>
             <a class="link-arrow" href="#carte" data-tab-link="coffee">Voir les cafés <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
         </article>
@@ -397,6 +376,7 @@
             <a class="btn btn--primary magnetic" href="#reserver" data-book="brunch" data-cursor="Brunch">
               <span class="btn__label roll"><span data-text="Réserver un brunch">Réserver un brunch</span></span>
             </a>
+            <a class="link-arrow moment__more" href="/brunch-versailles">Découvrir le brunch <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
         </article>
 
@@ -434,15 +414,18 @@
 
       <div class="tabs" role="tablist" aria-label="Catégories de la carte" data-tabs data-reveal>
         <span class="tabs__indicator" aria-hidden="true"></span>
-        <!-- onglets générés depuis assets/data/carte.js -->
+        <!-- onglets écrits à la génération depuis assets/data/carte.js (_build/data.py), puis gérés par main.js -->
+        {{CARTE_TABS}}
       </div>
 
       <div class="carte__panels" data-carte-panels>
-        <!-- panneaux générés depuis assets/data/carte.js -->
+        <!-- panneaux écrits à la génération depuis assets/data/carte.js, puis gérés par main.js -->
+        {{CARTE_PANELS}}
       </div>
 
       <div class="carte__foot" data-reveal>
         <p>Carte de saison, susceptible d'évoluer. Prix nets, en euros. Allergènes disponibles sur demande.</p>
+        <a class="link-arrow" href="/carte">Toute la carte sur une page <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn--ghost magnetic" href="#reserver" data-cursor="Réserver">
           <span class="btn__label roll"><span data-text="Réserver une table">Réserver une table</span></span>
         </a>
@@ -588,6 +571,20 @@
     </div>
   </section>
 
+  <!-- ============ Questions fréquentes (textes dans _build/faq.py) ============ -->
+  <section class="faq section" id="faq" aria-labelledby="faq-title">
+    <div class="container faq__grid">
+      <div class="faq__intro">
+        <p class="eyebrow" data-reveal>Questions fréquentes</p>
+        <h2 class="title-xl" id="faq-title" data-split>Bon à <em>savoir</em></h2>
+        <p class="faq__lead" data-reveal>Brunch, café, réservation, privatisation&nbsp;: l'essentiel pour venir chez Slurp.</p>
+      </div>
+      <div class="faq__list">
+{{FAQ}}
+      </div>
+    </div>
+  </section>
+
   <!-- ============ Infos pratiques ============ -->
   <section class="infos section" id="infos" aria-labelledby="infos-title">
     <div class="container">
@@ -600,20 +597,20 @@
           <p class="info-card__big" data-contact="adresse">31 rue Royale</p>
           <p data-contact="ville">78000 Versailles</p>
           <p class="info-card__muted">Quartier Saint-Louis, à quelques minutes à pied du Château.</p>
-          <a class="link-arrow" data-contact-maps href="#" target="_blank" rel="noopener">Itinéraire <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="link-arrow" data-contact-maps href="{{MAPS}}" target="_blank" rel="noopener">Itinéraire <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
 
         <div class="info-card" data-reveal>
           <h3 class="info-card__title">Horaires</h3>
-          <ul class="hours" data-hours></ul>
+          <ul class="hours" data-hours>{{HOURS}}</ul>
         </div>
 
         <div class="info-card" data-reveal>
           <h3 class="info-card__title">Contact</h3>
           <ul class="contact-list">
-            <li data-contact-tels></li>
-            <li><a class="link-underline" data-contact-mail href="#">&nbsp;</a></li>
-            <li><a class="link-underline" data-contact-insta href="#" target="_blank" rel="noopener">&nbsp;</a></li>
+            <li data-contact-tels><a class="link-underline" href="{{TEL_HREF}}">{{TEL}}</a></li>
+            <li><a class="link-underline" data-contact-mail href="mailto:{{EMAIL}}">{{EMAIL}}</a></li>
+            <li><a class="link-underline" data-contact-insta href="{{INSTA}}" target="_blank" rel="noopener">@{{INSTA_ID}}</a></li>
           </ul>
         </div>
 
@@ -643,15 +640,18 @@
       </div>
       <div>
         <p class="footer__label">Contact</p>
-        <p><a class="link-underline" data-contact-mail href="#">&nbsp;</a></p>
+        <p><a class="link-underline" href="{{TEL_HREF}}">{{TEL}}</a></p>
+        <p><a class="link-underline" data-contact-mail href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
       </div>
       <div>
         <p class="footer__label">Suivre</p>
-        <p><a class="link-underline" data-contact-insta href="#" target="_blank" rel="noopener">&nbsp;</a></p>
+        <p><a class="link-underline" data-contact-insta href="{{INSTA}}" target="_blank" rel="noopener">@{{INSTA_ID}}</a></p>
       </div>
       <div class="footer__hours">
         <p class="footer__label">Horaires</p>
-        <ul class="hours hours--footer" data-hours></ul>
+        <ul class="hours hours--footer" data-hours>{{HOURS}}</ul>
+        <p class="footer__service"><span class="footer__service-name">Brunch</span> <span>De 10h à 14h, du mardi au dimanche</span></p>
+        <p class="footer__service"><span class="footer__service-name">Le soir</span> <span>Du mardi au samedi, de 18h30 à 22h</span></p>
       </div>
     </div>
 
@@ -659,6 +659,11 @@
 
     <div class="footer__legal">
       <p translate="no">© <span data-year>2026</span> Slurp Versailles</p>
+      <nav class="footer__links footer__links--pages" aria-label="Pages du site">
+        <a class="link-underline" href="/brunch-versailles">Brunch à Versailles</a>
+        <a class="link-underline" href="/carte">La carte</a>
+        <a class="link-underline" href="/en" hreflang="en" lang="en" translate="no">English</a>
+      </nav>
       <nav class="footer__links" aria-label="Informations légales">
         <a class="link-underline" href="mentions-legales.html">Mentions légales</a>
         <a class="link-underline" href="confidentialite.html">Confidentialité</a>

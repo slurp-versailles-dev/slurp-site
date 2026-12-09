@@ -232,16 +232,27 @@ page404 = head("Page introuvable · Slurp Versailles", "Cette page n'existe pas 
 open(S + "404.html", "w", encoding="utf-8").write(page404)
 
 # ---------------------------------------------------------------- sitemap & robots
-LANGS = [("fr", "fr", ""), ("en", "en", "?lang=en"), ("de", "de", "?lang=de"), ("es", "es", "?lang=es"), ("zh-Hans", "zh", "?lang=zh"), ("ja", "ja", "?lang=ja")]
-alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{h}" href="{SITE}/{q.replace("&", "&amp;")}"/>' for h, c, q in LANGS)
+# Accueil : version française « / » et version anglaise « /en » (pages distinctes, liées par hreflang).
+# Les autres langues (?lang=de…) sont une traduction affichée au visiteur, pas des pages à indexer.
+MAJ_SITEMAP = "2026-12-08"
+HOME = [("fr", ""), ("en", "en")]
+alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{h}" href="{SITE}/{q}"/>' for h, q in HOME)
 alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/"/>'
 urls = "".join(f"""
   <url>
     <loc>{SITE}/{q}</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>{MAJ_SITEMAP}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>{'1.0' if not q else '0.8'}</priority>{alts}
-  </url>""" for h, c, q in LANGS)
+  </url>""" for h, q in HOME)
+for f in ("brunch-versailles", "carte"):
+    urls += f"""
+  <url>
+    <loc>{SITE}/{f}</loc>
+    <lastmod>{MAJ_SITEMAP}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>"""
 for f in ("mentions-legales.html", "confidentialite.html", "cgu.html"):
     urls += f"""
   <url>
@@ -258,7 +269,6 @@ open(S + "sitemap.xml", "w", encoding="utf-8").write(
 open(S + "robots.txt", "w", encoding="utf-8").write(f"""# Slurp Versailles
 User-agent: *
 Allow: /
-Disallow: /404.html
 Disallow: /index.src.html
 Disallow: /LISEZMOI.md
 

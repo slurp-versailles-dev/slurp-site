@@ -17,9 +17,10 @@ EXTRA = ["Informations légales", "Confidentialité", "CGU", "Gestion des cookie
  "Ouverture le {date} dès {h}", "Fermé pour le moment",
  "Nous ouvrons le {date} : première journée dès {h}. D'ici là, le lieu est fermé."]
 for k in EXTRA: keys.append({'sec': 'extra', 'k': k})
+for k in json.load(open(HERE+'keys_seo.json', encoding='utf-8')): keys.append({'sec': 'seo', 'k': k})
 SKIP = {1, 3, 4, 7, 114, 134, 145}
 NAMES = {'en': 'anglais', 'de': 'allemand', 'es': 'espagnol', 'zh': 'chinois (simplifié)', 'ja': 'japonais'}
-SECT = {'extra': 'Cookies, pages légales et page 404', 'page': 'Textes des pages (accueil et mentions légales)', 'carte': 'La carte', 'js': 'Messages affichés par le site (horaires, réservation, e-mails)'}
+SECT = {'seo': 'Pages Brunch et Carte, FAQ', 'extra': 'Cookies, pages légales et page 404', 'page': 'Textes des pages (accueil et mentions légales)', 'carte': 'La carte', 'js': 'Messages affichés par le site (horaires, réservation, e-mails)'}
 tagre = re.compile(r'<(/?)(\w+)')
 phre = re.compile(r'\{(\w+)\}')
 ok = True

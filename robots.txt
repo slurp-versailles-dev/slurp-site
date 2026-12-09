@@ -1,7 +1,6 @@
 # Slurp Versailles
 User-agent: *
 Allow: /
-Disallow: /404.html
 Disallow: /index.src.html
 Disallow: /LISEZMOI.md
 

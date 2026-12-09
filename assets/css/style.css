@@ -975,3 +975,97 @@ html:not([data-lang="fr"]) .legal__lang { display: block; }
 /* Contraste : titres en relief selon le fond */
 .reserver .title-xl em, .infos .title-xl em { color: var(--terracotta-on-dark); }
 .events .title-xl em { color: var(--terracotta-ink); }
+
+/* ==========================================================================
+   Référencement : « à Versailles » sous le titre, FAQ, pages Brunch et Carte
+   ========================================================================== */
+.hero__where { display: block; margin-top: .5rem; font-family: var(--f-body); font-size: clamp(1rem, 1.35vw, 1.2rem); font-weight: 600; letter-spacing: .16em; text-transform: uppercase; line-height: 1.3; color: var(--terracotta-ink); }
+.moment__more { margin-top: 1rem; }
+.moment__body .moment__more { display: inline-flex; }
+.footer__links--pages { font-weight: 600; }
+
+/* FAQ (accordéons <details>, lisibles sans JavaScript) */
+.faq__grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+.faq__intro { position: sticky; top: calc(var(--header-h) + 1.5rem); }
+.faq__lead { color: var(--ink-soft); font-size: 1.05rem; max-width: 26rem; margin-top: 1.2rem; }
+.faq__list { border-top: 1px solid var(--line); }
+.faq__item { border-bottom: 1px solid var(--line); }
+.faq__q { position: relative; list-style: none; cursor: pointer; padding: 1.25rem 3rem 1.25rem 0; font-family: var(--f-title); font-size: clamp(1.15rem, 1.6vw, 1.4rem); font-weight: 300; letter-spacing: -.01em; line-height: 1.3; transition: color .3s; }
+.faq__q::-webkit-details-marker { display: none; }
+.faq__q::after { content: ""; position: absolute; right: .4rem; top: 50%; width: 1.6rem; height: 1.6rem; margin-top: -.8rem; border-radius: 50%; background: var(--sable) no-repeat center / 12px 12px; background-image: linear-gradient(var(--sousbois), var(--sousbois)), linear-gradient(var(--sousbois), var(--sousbois)); background-size: 12px 1.6px, 1.6px 12px; transition: transform .4s var(--ease-out); }
+.faq__item[open] .faq__q::after { transform: rotate(45deg); }
+.faq__q:hover { color: var(--terracotta-ink); }
+.faq__q:focus-visible { outline: 2px solid var(--terracotta-ink); outline-offset: 4px; border-radius: .4rem; }
+.faq__a { padding: 0 3rem 1.4rem 0; color: var(--ink-soft); font-size: 1.02rem; line-height: 1.65; max-width: 62ch; }
+
+/* Pages secondaires */
+.page-sub { background: var(--creme); }
+.page-sub .header { background: rgba(241, 231, 216, .92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.title-lg { font-family: var(--f-title); font-weight: 300; letter-spacing: -.02em; line-height: 1.05; font-size: clamp(2rem, 3.6vw, 3.3rem); margin-bottom: 1.4rem; }
+.title-lg em, .subhero__title em { font-family: var(--f-accent); font-weight: 400; letter-spacing: -.01em; color: var(--terracotta); }
+.crumbs { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: 1.4rem; font-size: .88rem; color: var(--ink-soft); }
+.crumbs a { text-decoration: underline; text-underline-offset: 3px; }
+.crumbs a:hover { color: var(--terracotta-ink); }
+.subhero { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; max-width: var(--container); margin: 0 auto; padding: calc(var(--header-h) + 2.5rem) var(--gutter) clamp(3rem, 6vw, 5rem); }
+.subhero--text { grid-template-columns: 1fr; }
+.subhero__title { font-family: var(--f-title); font-weight: 300; letter-spacing: -.02em; line-height: 1; font-size: clamp(2.8rem, 5.4vw, 5.6rem); margin: 1.2rem 0 1.4rem; }
+.subhero__lead { font-size: clamp(1.05rem, 1.4vw, 1.22rem); line-height: 1.6; max-width: 40rem; color: var(--ink-soft); }
+.subhero__ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; margin-top: 2rem; }
+.subhero__media { border-radius: 14rem 14rem var(--radius-lg) var(--radius-lg); overflow: hidden; aspect-ratio: 4 / 5; background: var(--sable); max-height: 78vh; }
+.subhero__media picture, .subhero__media img, .sub-media picture, .sub-media img, .sub-gallery picture, .sub-gallery img { width: 100%; height: 100%; object-fit: cover; }
+.sub-section--sand { background: #e8dac8; border-radius: var(--radius-lg); margin: 0 clamp(.5rem, 1.5vw, 1.25rem); }
+.sub-section--dark { background: var(--sousbois); color: var(--creme); border-radius: var(--radius-lg); margin: 0 clamp(.5rem, 1.5vw, 1.25rem); }
+.sub-section--dark .title-lg em { color: var(--terracotta-on-dark); }
+.sub-section--dark .sub-prose { color: rgba(241, 231, 216, .85); }
+.sub-section--dark .link-arrow { color: var(--terracotta-on-dark); margin-top: 1.2rem; }
+.sub-split { display: grid; grid-template-columns: 1fr 1.3fr; gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+.sub-split--media { grid-template-columns: .9fr 1.1fr; align-items: center; }
+.sub-prose { font-size: clamp(1.02rem, 1.3vw, 1.15rem); line-height: 1.65; color: var(--ink-soft); }
+.sub-prose p + p, .sub-prose p + .values { margin-top: 1.1rem; }
+.sub-prose strong { font-weight: 600; color: var(--terracotta-ink); }
+.sub-media { border-radius: var(--radius-lg) 12rem var(--radius-lg) var(--radius-lg); overflow: hidden; aspect-ratio: 4 / 5; background: var(--sable); }
+.sub-gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: .6rem; }
+.sub-gallery figure { border-radius: var(--radius); overflow: hidden; aspect-ratio: 3 / 4; background: var(--sable); }
+.sub-key { font-family: var(--f-title); font-weight: 300; font-size: clamp(1.25rem, 2vw, 1.7rem); letter-spacing: -.01em; margin: -.4rem 0 1.6rem; color: var(--terracotta-on-dark); }
+.sub-infos .info-card { min-height: 0; }
+.sub-cta { position: relative; overflow: hidden; background: var(--terracotta-ink); color: var(--creme); border-radius: var(--radius-lg); margin: clamp(2rem, 4vw, 3rem) clamp(.5rem, 1.5vw, 1.25rem) 0; padding: clamp(3.5rem, 7vw, 6rem) 0; text-align: center; }
+.sub-cta__drops { position: absolute; inset: 0; opacity: .14; pointer-events: none; }
+.sub-cta__drops svg { width: 100%; height: 100%; fill: var(--creme); }
+.sub-cta__inner { position: relative; }
+.sub-cta .title-xl em { color: var(--sable); }
+.sub-cta p { max-width: 36rem; margin: 1.2rem auto 0; font-size: 1.1rem; line-height: 1.6; }
+.sub-cta .subhero__ctas { justify-content: center; }
+.carte-page__toc { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.8rem; }
+.chip-link { padding: .6rem 1.1rem; border-radius: 999px; background: rgba(212, 184, 157, .45); font-weight: 600; font-size: .95rem; transition: background-color .3s, color .3s; }
+.chip-link:hover { background: var(--sousbois); color: var(--creme); }
+.carte-page { padding-top: 0; }
+.carte-page__cat { padding: 2rem 0 1rem; border-top: 1px solid var(--line); scroll-margin-top: var(--header-h); }
+.carte-page__cat:first-child { border-top: 0; padding-top: 0; }
+.carte-page .carte__panel { scroll-margin-top: calc(var(--header-h) + 1rem); }
+
+@media (max-width: 900px) {
+  .faq__grid, .sub-split, .sub-split--media, .subhero { grid-template-columns: 1fr; }
+  .faq__intro { position: static; }
+  .subhero__media { max-height: none; aspect-ratio: 4 / 4.4; }
+  .sub-gallery { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .faq__q { padding-right: 2.6rem; }
+  .faq__a { padding-right: 0; }
+}
+
+/* Footer : horaires du brunch et du soir sous les horaires d'ouverture */
+.footer__service { max-width: 21rem; display: flex; flex-wrap: wrap; gap: 0 .6rem; justify-content: space-between; font-size: .92rem; padding-top: .35rem; }
+.footer__service:first-of-type { margin-top: .5rem; padding-top: .6rem; border-top: 1px solid var(--line); }
+.footer__service > span:last-child { color: var(--ink-soft); }
+.footer__service-name { font-weight: 600; }
+
+/* Pages Brunch et Carte : contrastes suffisants sur les fonds sable et sous-bois */
+.sub-section--sand .eyebrow { color: #7f4a2d; }
+.sub-section--sand .title-lg em { color: var(--terracotta-ink); }
+.sub-section--dark .title-lg em { color: var(--terracotta-on-dark); }
+.sub-section--dark .link-arrow, .page-sub .sub-key { color: #e3b291; }
+.infos .title-lg em { color: var(--terracotta-on-dark); }
+/* Petits textes terracotta sur fond sous-bois : teinte plus claire pour rester lisible (contraste WCAG AA) */
+.info-card .link-arrow, .info-card .hours li.is-today { color: #e3b291; }
+.info-card__muted { color: rgba(241, 231, 216, .78); }

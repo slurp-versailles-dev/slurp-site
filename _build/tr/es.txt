@@ -1,6 +1,6 @@
-0|Slurp · Cafetería, brunch y bar de vinos naturales en Versalles
-2|Slurp, cafetería y bar de vinos naturales en el corazón de Versalles. Café de especialidad, brunch generoso y vegetal, vinos naturales. Reserva tu mesa para el brunch o para la noche.
-5|Slurp · Cafetería, brunch y vinos naturales en Versalles
+0|Slurp Versalles · Brunch, café de especialidad y vinos naturales
+2|Slurp, cafetería y bar de vinos naturales en la rue Royale de Versalles. Brunch casero de 10 h a 14 h, café de especialidad Lomi, vinos naturales. Reserva online.
+5|Slurp Versalles · Brunch, café de especialidad y vinos naturales
 6|Del primer café a la última copa: brunch vegetal, café de especialidad y vinos naturales en la rue Royale de Versalles.
 8|Ir directamente a la reserva
 9|Slurp, volver arriba
@@ -17,7 +17,7 @@
 20|Menú móvil
 21|Idioma
 22|Versalles · Barrio Saint-Louis
-23|Café, brunch <br>y vinos <em>naturales</em>
+23|Café, brunch <br>y vinos <em>naturales</em><small class="hero__where"> en Versalles</small>
 24|Un oasis urbano en el corazón de Versalles. Del primer café de la mañana a la última copa de la noche: una cocina generosa y vegetal, café de especialidad y vinos naturales.
 25|Brunch
 26|Reservar un brunch
@@ -34,7 +34,7 @@
 37|Reserva
 38|¿Te guardamos <em>una <span class="nowrap">mesa?</span></em>
 39|Para un brunch o una copa por la noche, reserva en unos segundos. Para el café, ¡pásate cuando quieras!
-40|¿Más de <span data-max-pax="">8</span> personas, un cumpleaños o un evento?
+40|¿Más de <span data-max-pax="">6</span> personas, un cumpleaños o un evento?
 41|Solicitar un evento privado
 42|¿Qué momento?
 43|Martes → domingo
@@ -68,7 +68,7 @@
 71|Un latte y un dulce casero en una mesa de Slurp
 72|Desde las 8:30 entre semana, las 9:30 el fin de semana
 73|Por la mañana, <em>un café</em>
-74|Espresso, filtro V60, flat white o matcha latte: café de especialidad de tostadores independientes y dulces caseros para empezar bien el día.
+74|Espresso, filtro V60, flat white o matcha latte: café de especialidad tostado por Lomi y dulces caseros para empezar bien el día.
 75|Ver los cafés
 76|Las tortitas Cocoricain con beicon y huevo, en el brunch
 77|De 10:00 a 14:00, de martes a domingo
@@ -308,3 +308,69 @@
 334|Apertura el {date} desde las {h}
 335|Cerrado por ahora
 336|Abrimos el {date}: primer día desde las {h}. Hasta entonces, estamos cerrados.
+337|Descubrir el brunch
+338|Toda la carta en una página
+339|Preguntas frecuentes
+340|Bueno <em>saber</em>
+341|Brunch, café, reservas, privatización: todo lo que necesitas saber para venir a Slurp.
+342|¿Dónde tomar un brunch en Versalles?
+343|En Slurp, en el 31 de la rue Royale, en el barrio de Saint-Louis: un brunch casero, salado y dulce, servido de martes a domingo de 10 h a 14 h, con café de especialidad y productos de temporada.
+344|¿Dónde está Slurp?
+345|En el 31 de la rue Royale, 78000 Versalles, en el barrio de Saint-Louis, a pocos minutos a pie del palacio de Versalles.
+346|¿Cuál es el horario del brunch?
+347|El brunch se sirve de 10 h a 14 h, de martes a domingo. Slurp abre de martes a viernes de 8:30 a 23 h, el sábado de 9:30 a 23 h y el domingo de 9:30 a 15 h; cerrado los lunes.
+348|¿Qué se puede comer en Slurp?
+349|En el brunch, platos caseros, salados o dulces: tostada Burratissima, gofres, pancakes, dahl aterciopelado, torrija de brioche, granola casera. Todo el día, dulces caseros para acompañar el café. Por la noche, de martes a sábado de 18:30 a 22 h, tapas para compartir: tabla Slurp, camembert asado, trío de dips.
+350|¿Slurp ofrece café de especialidad?
+351|Sí. Nuestro café lo tuesta Lomi: espresso, filtro, flat white, latte, matcha latte… Leche de vaca o de avena incluida, y todos nuestros lattes existen en versión fría. La cafetería sirve hasta las 17 h de martes a sábado y hasta las 15 h el domingo.
+352|¿Se puede reservar mesa?
+353|Sí, para el brunch y para la noche: online en esta web o por teléfono al +33 1 80 90 28 66. Para un café, ven cuando quieras, sin reserva.
+354|¿Se puede privatizar Slurp para un evento?
+355|Sí, hasta 25 personas: cumpleaños, fiesta con amigos o evento profesional. Envía tu solicitud desde la sección Privatización: respondemos en 48 h con una propuesta a medida.
+356|¿Slurp tiene opciones vegetarianas?
+357|Sí, la cocina es mayoritariamente vegetal. En el brunch, la tostada Burratissima es vegetariana; el dahl aterciopelado y el pudding Chia'o Bella son veganos y sin gluten. La leche de avena está incluida en todos los cafés.
+358|Páginas del sitio
+359|Brunch en Versalles
+360|Brunch en Versalles · Slurp, rue Royale
+361|Brunch casero en Versalles, de martes a domingo de 10 h a 14 h: pancakes, gofres, tostadas y café de especialidad, rue Royale. Reserva tu mesa.
+362|Ir al contenido
+363|Ruta de navegación
+364|Inicio
+365|El brunch en Versalles, <em>rue Royale</em>
+366|En Slurp, en el 31 de la rue Royale, el brunch es casero y se sirve de martes a domingo, de 10 h a 14 h. Salado o dulce, con productos de temporada y café de especialidad, a pocos minutos a pie del palacio.
+367|Pancakes Cocoricain con bacon y huevo frito, en el brunch de Slurp en Versalles
+368|El concepto
+369|Un brunch casero en el corazón de <em>Versalles</em>
+370|Slurp es una cafetería y bar de vinos naturales concebido como un verdadero oasis urbano en el corazón de Versalles. Pensado para compartir y disfrutar juntos, es un lugar para tomar el café por la mañana, el brunch a mediodía, una copa por la noche y, sobre todo, <strong>tomarse su tiempo</strong>.
+371|El brunch se toma en la sala, en la barra o en el salón, entre cerámicas de terracota, madera y banquetas verdes.
+372|Casero
+373|Una cocina de temporada, <em>mayoritariamente vegetal</em>
+374|La carta sigue el mercado y cambia al ritmo de las cosechas. Los platos son generosos, coloridos y reconfortantes, con hortelanos, queseros y tostadores elegidos con cuidado.
+375|Casi todo se prepara aquí: salsa de chocolate, praliné de avellana, granola, compota de frutos rojos, salsa barbacoa.
+376|Las especialidades
+377|Pancakes, gofres, tostadas <em>y platos salados</em>
+378|En lo salado, la tostada Burratissima, el gofre Mer'veilles, los pancakes Cocoricain o el dahl aterciopelado. En lo dulce, los pancakes Choco Latinho, el gofre Spécu'love, La Pomme perdue o el pudding Chia'o Bella.
+379|Un latte con espuma de leche y un dulce casero en una mesa de Slurp
+380|Café de especialidad <em>tostado por Lomi</em>
+381|En la barra, café de especialidad tostado por Lomi: espresso, filtro, cappuccino, flat white, latte y también matcha latte. Leche de vaca o de avena incluida, y todos los lattes existen en versión fría.
+382|La cafetería sirve hasta las 17 h de martes a sábado y hasta las 15 h el domingo.
+383|Ver todos los cafés
+384|En imágenes
+385|El brunch <em>en Slurp</em>
+386|La Pomme perdue, torrija de brioche con manzanas caramelizadas, con un café
+387|Un cappuccino, una galleta y un trozo de bizcocho marmolado casero
+388|Un matcha latte con latte art
+389|La sala de Slurp, con sus mesas redondas y banquetas verdes
+390|Información práctica
+391|Horarios y <em>cómo llegar</em>
+392|Brunch: de martes a domingo, de 10 h a 14 h.
+393|El brunch, <em>en la práctica</em>
+394|Ven a tomar el brunch <em>a Slurp</em>
+395|Salado o dulce, te guardamos una mesa de martes a domingo. Reserva online o llámanos al
+396|¿Un grupo o un evento? Solicitar una privatización
+397|La carta de Slurp · Brunch, cafés y vinos naturales en Versalles
+398|La carta de Slurp en Versalles: brunch casero, café de especialidad Lomi, tapas y vinos naturales, con precios y opciones vegetarianas, veganas y sin gluten.
+399|La carta <em>de Slurp</em>
+400|Brunch casero de martes a domingo de 10 h a 14 h, café de especialidad tostado por Lomi, tapas y vinos naturales de martes a sábado de 18:30 a 22 h. Recetas que cambian con las cosechas.
+401|Secciones de la carta
+402|Más información sobre las cookies
