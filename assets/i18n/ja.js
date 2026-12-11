@@ -393,4 +393,11 @@ window.SLURP_I18N.ja = {
   "Brunch maison du mardi au dimanche de 10h à 14h, cafés de spécialité torréfiés par Lomi, tapas et vins naturels du mardi au samedi de 18h30 à 22h. Des recettes qui changent avec les récoltes.": "自家製ブランチは火曜〜日曜の10時〜14時、Lomi 焙煎のスペシャルティコーヒー、タパスと自然派ワインは火曜〜土曜の18:30〜22:00。収穫に合わせて変わるレシピ。",
   "Rubriques de la carte": "メニューのカテゴリー",
   "En savoir plus sur les cookies": "Cookieについて詳しく見る",
+
+  /* ---------- Événement à la une (accueil) ---------- */
+  "Événement ·": "イベント ·",
+  "mercredi 16 décembre": "12月16日（水）",
+  "Dégustation de <em>champagne</em>": "<em>シャンパン</em>試飲会",
+  "Dès 19h · 3 champagnes et bouchées · 30&nbsp;€ par personne": "19時から · シャンパン3種とおつまみ · お一人様30ユーロ",
+  "Réserver ma place": "席を予約する",
 };

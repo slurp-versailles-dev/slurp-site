@@ -94,6 +94,21 @@
     };
   }
 
+  /* Événement à la une (accueil) : retiré le lendemain de data-event-fin,
+     et le lien Zenchef s'ouvre dans la langue du visiteur */
+  function renderEvent() {
+    $$("[data-event]").forEach((box) => {
+      const fin = box.getAttribute("data-event-fin");
+      if (fin && isoDate(parisNow()) > fin) { box.remove(); return; }
+      const zl = (I18N.info && I18N.info.zenchef) || "fr";
+      $$("a[href*='zenchef.com']", box).forEach((a) => {
+        const u = new URL(a.href);
+        u.searchParams.set("lang", zl);
+        a.href = u.toString();
+      });
+    });
+  }
+
   function renderHours() {
     const lists = $$("[data-hours]");
     if (!lists.length) return;
@@ -728,6 +743,7 @@
      Initialisation du contenu
      ------------------------------------------------------------------ */
   fillContacts();
+  renderEvent();
   renderHours();
   renderStatus();
   setInterval(renderStatus, 60 * 1000);

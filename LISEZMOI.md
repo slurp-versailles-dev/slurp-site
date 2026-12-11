@@ -9,6 +9,7 @@ Double-cliquez sur **index.html** : il s'ouvre dans votre navigateur (une connex
 | La carte, les plats et les prix | `assets/data/carte.js` |
 | Horaires, créneaux de réservation, adresse, téléphones, e-mail, Instagram | `assets/js/config.js` |
 | Photos | `assets/img/` (remplacez un fichier en gardant le même nom) |
+| Événement à la une (en haut de l'accueil) | textes dans `index.src.html` (bloc « ÉVÉNEMENT À LA UNE »), date, prix et lien de réservation dans `_build/data.py` (`EVENEMENT`), traductions dans `_build/mk_i18n.py` (`EVENT`) |
 
 Ouvrez ces fichiers avec TextEdit (ou VS Code), changez le texte entre guillemets, enregistrez, puis rechargez la page.
 
@@ -22,6 +23,12 @@ Ouvrez ces fichiers avec TextEdit (ou VS Code), changez le texte entre guillemet
 | `/brunch-versailles` | Page dédiée au brunch | `_build/seo_pages.py` |
 | `/carte` | Toute la carte sur une page | `_build/seo_pages.py` + `carte.js` |
 | FAQ (accueil et brunch) | Questions et réponses | `_build/faq.py` |
+
+## Événement à la une
+Un bloc en haut de l'accueil, au-dessus du titre, annonce l'événement du moment (photo, date, prix, bouton de réservation Zenchef). Il est aussi publié pour Google (données Event).
+- Il disparaît tout seul le lendemain de la date de l'événement.
+- Pour l'enlever tout de suite : dans `_build/data.py`, mettez `EVENEMENT = None`, puis relancez `python3 _build/build.py`.
+- Pour un nouvel événement : remplacez la photo (`assets/img/slurp-degustation-champagne-*`, ou de nouveaux fichiers), les textes du bloc dans `index.src.html`, la fiche `EVENEMENT` dans `_build/data.py`, puis les phrases de la liste `EVENT` dans `_build/mk_i18n.py` et leurs traductions (lignes 403 à 407 de `_build/tr/<langue>.txt`). Relancez ensuite `python3 _build/mk_i18n.py en de es zh ja` et `python3 _build/build.py`.
 
 ## Brancher Zenchef
 Dans `assets/js/config.js`, renseignez `zenchefRid: "12345"` (le nombre après `rid=` dans votre lien de réservation Zenchef).

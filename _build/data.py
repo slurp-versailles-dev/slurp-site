@@ -138,6 +138,35 @@ def restaurant(photos=()):
     }
 
 
+# Événement à la une de l'accueil (bloc au-dessus du titre, dans index.src.html).
+# Sert aussi aux données Google (Event). Mettez EVENEMENT = None quand il n'y a plus d'événement.
+EVENEMENT = {
+    'nom': 'Soirée dégustation de champagne chez Slurp',
+    'description': ("Trois champagnes de caractère (Perle Rare de Didier Langry, BD3C et BDM de Bourgeois-Diaz) "
+                    "en accords avec des petites bouchées, un verre de votre champagne préféré offert "
+                    "et -10 % sur les bouteilles à emporter. Sur réservation uniquement, places limitées."),
+    'debut': '2026-12-16T19:00:00+01:00',
+    'prix': '30',
+    'photo': 'assets/img/slurp-degustation-champagne-1200.jpg',
+    'lien': 'https://bookings.zenchef.com/results?rid=rpid_39W1JW80&pid=1001&shxpid=150257',
+}
+
+
+def event():
+    e = EVENEMENT
+    return {
+        '@type': 'Event', '@id': f'{SITE}/#evenement-{e["debut"][:10]}',
+        'name': e['nom'], 'description': e['description'],
+        'startDate': e['debut'], 'image': f'{SITE}/{e["photo"]}',
+        'eventStatus': 'https://schema.org/EventScheduled',
+        'eventAttendanceMode': 'https://schema.org/OfflineEventAttendanceMode',
+        'location': {'@id': RID}, 'organizer': {'@id': RID},
+        'offers': {'@type': 'Offer', 'price': e['prix'], 'priceCurrency': 'EUR', 'url': e['lien'],
+                   'availability': 'https://schema.org/LimitedAvailability'},
+        'inLanguage': 'fr',
+    }
+
+
 def website():
     return {'@type': 'WebSite', '@id': f'{SITE}/#website', 'url': f'{SITE}/', 'name': 'Slurp Versailles',
             'inLanguage': ['fr', 'en'], 'publisher': {'@id': RID}}

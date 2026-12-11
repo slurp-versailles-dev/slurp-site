@@ -123,6 +123,28 @@
   <section class="hero" aria-labelledby="hero-title">
 
     <div class="hero__text">
+      <!-- ÉVÉNEMENT À LA UNE : bloc affiché en haut de l'accueil, au-dessus du titre.
+           Date, heure, prix et lien de réservation : EVENEMENT dans _build/data.py (aussi publiés pour Google).
+           Le bloc disparaît tout seul le lendemain de la date ; pour l'enlever avant, supprimez ce <aside>.
+           Nouvel événement : changez la photo, les textes ci-dessous et EVENEMENT, puis traduisez
+           les nouvelles phrases (voir _build/LISEZMOI.md). -->
+      <aside class="hero-event" data-event data-event-fin="{{EVENT_FIN}}" aria-labelledby="hero-event-title" data-hero-fade>
+        <a class="hero-event__media" href="{{EVENT_URL}}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <picture>
+            <source type="image/webp" srcset="assets/img/slurp-degustation-champagne-240.webp 240w, assets/img/slurp-degustation-champagne-480.webp 480w" sizes="(max-width: 560px) 92px, 120px">
+            <img src="assets/img/slurp-degustation-champagne-480.jpg" alt="" width="480" height="640" decoding="async">
+          </picture>
+        </a>
+        <div class="hero-event__body">
+          <p class="hero-event__tag"><span class="pill__dot"></span>Événement · <time datetime="{{EVENT_ISO}}">mercredi 16 décembre</time></p>
+          <h2 class="hero-event__title" id="hero-event-title">Dégustation de <em>champagne</em></h2>
+          <p class="hero-event__meta">Dès 19h · 3 champagnes et bouchées · 30&nbsp;€ par personne</p>
+        </div>
+        <a class="btn btn--primary btn--sm magnetic hero-event__cta" href="{{EVENT_URL}}" target="_blank" rel="noopener" data-event-book data-cursor="Réserver">
+          <span class="btn__label roll"><span data-text="Réserver ma place">Réserver ma place</span></span>
+          <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </aside>
       <p class="pill hero__eyebrow" data-hero-fade><span class="pill__dot"></span>Versailles · Quartier Saint-Louis</p>
       <h1 class="hero__title" id="hero-title" data-hero-title>
         Café, brunch <br>&amp; vins <em>naturels</em><small class="hero__where"> à Versailles</small>
