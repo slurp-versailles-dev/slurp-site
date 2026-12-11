@@ -409,4 +409,11 @@ window.SLURP_I18N.en = {
   "Brunch maison du mardi au dimanche de 10h à 14h, cafés de spécialité torréfiés par Lomi, tapas et vins naturels du mardi au samedi de 18h30 à 22h. Des recettes qui changent avec les récoltes.": "Homemade brunch Tuesday to Sunday from 10am to 2pm, specialty coffee roasted by Lomi, tapas and natural wines Tuesday to Saturday from 6:30pm to 10pm. Recipes that change with the harvests.",
   "Rubriques de la carte": "Menu sections",
   "En savoir plus sur les cookies": "Learn more about cookies",
+
+  /* ---------- Événement à la une (accueil) ---------- */
+  "Événement ·": "Event ·",
+  "mercredi 16 décembre": "Wednesday 16 December",
+  "Dégustation de <em>champagne</em>": "<em>Champagne</em> tasting",
+  "Dès 19h · 3 champagnes et bouchées · 30&nbsp;€ par personne": "From 7pm · 3 champagnes and small bites · €30 per person",
+  "Réserver ma place": "Book my place",
 };

@@ -18,9 +18,13 @@ EXTRA = ["Informations légales", "Confidentialité", "CGU", "Gestion des cookie
  "Nous ouvrons le {date} : première journée dès {h}. D'ici là, le lieu est fermé."]
 for k in EXTRA: keys.append({'sec': 'extra', 'k': k})
 for k in json.load(open(HERE+'keys_seo.json', encoding='utf-8')): keys.append({'sec': 'seo', 'k': k})
+# Événement à la une de l'accueil : à remplacer à chaque nouvel événement (mêmes numéros de lignes dans tr/*.txt)
+EVENT = ["Événement ·", "mercredi 16 décembre", "Dégustation de <em>champagne</em>",
+ "Dès 19h · 3 champagnes et bouchées · 30&nbsp;€ par personne", "Réserver ma place"]
+for k in EVENT: keys.append({'sec': 'event', 'k': k})
 SKIP = {1, 3, 4, 7, 114, 134, 145}
 NAMES = {'en': 'anglais', 'de': 'allemand', 'es': 'espagnol', 'zh': 'chinois (simplifié)', 'ja': 'japonais'}
-SECT = {'seo': 'Pages Brunch et Carte, FAQ', 'extra': 'Cookies, pages légales et page 404', 'page': 'Textes des pages (accueil et mentions légales)', 'carte': 'La carte', 'js': 'Messages affichés par le site (horaires, réservation, e-mails)'}
+SECT = {'event': 'Événement à la une (accueil)', 'seo': 'Pages Brunch et Carte, FAQ', 'extra': 'Cookies, pages légales et page 404', 'page': 'Textes des pages (accueil et mentions légales)', 'carte': 'La carte', 'js': 'Messages affichés par le site (horaires, réservation, e-mails)'}
 tagre = re.compile(r'<(/?)(\w+)')
 phre = re.compile(r'\{(\w+)\}')
 ok = True

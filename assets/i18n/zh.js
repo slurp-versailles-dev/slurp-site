@@ -393,4 +393,11 @@ window.SLURP_I18N.zh = {
   "Brunch maison du mardi au dimanche de 10h à 14h, cafés de spécialité torréfiés par Lomi, tapas et vins naturels du mardi au samedi de 18h30 à 22h. Des recettes qui changent avec les récoltes.": "周二至周日 10:00–14:00 供应自制早午餐，Lomi 烘焙的精品咖啡，周二至周六 18:30–22:00 供应小食与自然葡萄酒。食谱随收获季节而变。",
   "Rubriques de la carte": "菜单分类",
   "En savoir plus sur les cookies": "了解有关 Cookie 的更多信息",
+
+  /* ---------- Événement à la une (accueil) ---------- */
+  "Événement ·": "活动 ·",
+  "mercredi 16 décembre": "12月16日（周三）",
+  "Dégustation de <em>champagne</em>": "<em>香槟</em>品鉴会",
+  "Dès 19h · 3 champagnes et bouchées · 30&nbsp;€ par personne": "19:00 起 · 3 款香槟配小食 · 每位 30 欧元",
+  "Réserver ma place": "预订名额",
 };

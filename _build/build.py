@@ -16,13 +16,21 @@ s=open(S+'index.src.html').read().replace('{{SPRITE}}',sprite).replace('{{SITE}}
 sys.path.insert(0, HERE)
 import data, faq
 _tabs, _panels = data.carte_static()
+# Événement à la une : sans EVENEMENT, le bloc est retiré de la page
+if data.EVENEMENT:
+    for k, v in {'{{EVENT_FIN}}': data.EVENEMENT['debut'][:10], '{{EVENT_ISO}}': data.EVENEMENT['debut'][:16],
+                 '{{EVENT_URL}}': data.EVENEMENT['lien'].replace('&', '&amp;')}.items():
+        s = s.replace(k, v)
+else:
+    s = re.sub(r'\s*<!-- ÉVÉNEMENT À LA UNE.*?</aside>', '', s, flags=re.S)
 for k, v in {'{{HOURS}}': data.hours_li(), '{{CARTE_TABS}}': _tabs, '{{CARTE_PANELS}}': _panels,
              '{{FAQ}}': faq.html(faq.ACCUEIL), '{{MAPS}}': data.MAPS.replace('&', '&amp;'), '{{TEL}}': data.TEL,
              '{{TEL_HREF}}': data.TEL_HREF, '{{EMAIL}}': data.EMAIL, '{{INSTA}}': data.INSTA,
              '{{INSTA_ID}}': data.C['instagram'], '{{MAXPAX}}': str(data.CFG['reservation']['couvertsMax']),
              '{{JSONLD}}': data.jsonld(data.restaurant(['assets/img/slurp-salon-bar-960.jpg', 'assets/img/slurp-pancakes-cocoricain-960.jpg',
                                                          'assets/img/slurp-latte-douceur-960.jpg', 'assets/img/slurp-facade-rue-royale-700.jpg']),
-                                       data.website(), data.faq(faq.items(faq.ACCUEIL)))}.items():
+                                       data.website(), data.faq(faq.items(faq.ACCUEIL)),
+                                       *([data.event()] if data.EVENEMENT else []))}.items():
     s = s.replace(k, v)
 assert '{{' not in s, re.findall(r'\{\{\w+\}\}', s)
 # strip viewBox on outer svgs whose only child is a <use> of a symbol

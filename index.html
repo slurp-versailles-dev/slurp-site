@@ -36,7 +36,7 @@
 
   <script>document.documentElement.classList.add('js');</script>
   <!-- Langues : FR (texte d'origine), EN, DE, ES, 中文, 日本語. Traductions dans assets/i18n/ -->
-  <script src="assets/js/i18n.js?v=296970a2"></script>
+  <script src="assets/js/i18n.js?v=d923384b"></script>
 
   <!-- Polices hébergées sur le site (assets/fonts) : National Park (texte, charte) · Fira Sans Light (titres, la plus proche d'Auster) · Caprasimo (accents, la plus proche de Decoy) -->
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/fira-sans-latin-3edac7.woff2" crossorigin>
@@ -46,7 +46,7 @@
         imagesrcset="assets/img/slurp-salon-bar-640.webp 640w, assets/img/slurp-salon-bar-960.webp 960w, assets/img/slurp-salon-bar-1400.webp 1400w"
         imagesizes="(max-width: 600px) 116vw, (max-width: 900px) 92vw, 48vw">
   <link rel="stylesheet" href="assets/vendor/lenis.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=8e12b44b">
+  <link rel="stylesheet" href="assets/css/style.css?v=f1fa29e9">
 
   <script type="application/ld+json">
 {
@@ -221,6 +221,30 @@
      }
     }
    ]
+  },
+  {
+   "@type": "Event",
+   "@id": "https://www.slurp-versailles.com/#evenement-2026-12-16",
+   "name": "Soirée dégustation de champagne chez Slurp",
+   "description": "Trois champagnes de caractère (Perle Rare de Didier Langry, BD3C et BDM de Bourgeois-Diaz) en accords avec des petites bouchées, un verre de votre champagne préféré offert et -10 % sur les bouteilles à emporter. Sur réservation uniquement, places limitées.",
+   "startDate": "2026-12-16T19:00:00+01:00",
+   "image": "https://www.slurp-versailles.com/assets/img/slurp-degustation-champagne-1200.jpg",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "location": {
+    "@id": "https://www.slurp-versailles.com/#restaurant"
+   },
+   "organizer": {
+    "@id": "https://www.slurp-versailles.com/#restaurant"
+   },
+   "offers": {
+    "@type": "Offer",
+    "price": "30",
+    "priceCurrency": "EUR",
+    "url": "https://bookings.zenchef.com/results?rid=rpid_39W1JW80&pid=1001&shxpid=150257",
+    "availability": "https://schema.org/LimitedAvailability"
+   },
+   "inLanguage": "fr"
   }
  ]
 }
@@ -304,6 +328,28 @@
   <section class="hero" aria-labelledby="hero-title">
 
     <div class="hero__text">
+      <!-- ÉVÉNEMENT À LA UNE : bloc affiché en haut de l'accueil, au-dessus du titre.
+           Date, heure, prix et lien de réservation : EVENEMENT dans _build/data.py (aussi publiés pour Google).
+           Le bloc disparaît tout seul le lendemain de la date ; pour l'enlever avant, supprimez ce <aside>.
+           Nouvel événement : changez la photo, les textes ci-dessous et EVENEMENT, puis traduisez
+           les nouvelles phrases (voir _build/LISEZMOI.md). -->
+      <aside class="hero-event" data-event data-event-fin="2026-12-16" aria-labelledby="hero-event-title" data-hero-fade>
+        <a class="hero-event__media" href="https://bookings.zenchef.com/results?rid=rpid_39W1JW80&amp;pid=1001&amp;shxpid=150257" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <picture>
+            <source type="image/webp" srcset="assets/img/slurp-degustation-champagne-240.webp 240w, assets/img/slurp-degustation-champagne-480.webp 480w" sizes="(max-width: 560px) 92px, 120px">
+            <img src="assets/img/slurp-degustation-champagne-480.jpg" alt="" width="480" height="640" decoding="async">
+          </picture>
+        </a>
+        <div class="hero-event__body">
+          <p class="hero-event__tag"><span class="pill__dot"></span>Événement · <time datetime="2026-12-16T19:00">mercredi 16 décembre</time></p>
+          <h2 class="hero-event__title" id="hero-event-title">Dégustation de <em>champagne</em></h2>
+          <p class="hero-event__meta">Dès 19h · 3 champagnes et bouchées · 30&nbsp;€ par personne</p>
+        </div>
+        <a class="btn btn--primary btn--sm magnetic hero-event__cta" href="https://bookings.zenchef.com/results?rid=rpid_39W1JW80&amp;pid=1001&amp;shxpid=150257" target="_blank" rel="noopener" data-event-book data-cursor="Réserver">
+          <span class="btn__label roll"><span data-text="Réserver ma place">Réserver ma place</span></span>
+          <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </aside>
       <p class="pill hero__eyebrow" data-hero-fade><span class="pill__dot"></span>Versailles · Quartier Saint-Louis</p>
       <h1 class="hero__title" id="hero-title" data-hero-title>
         Café, brunch <br>&amp; vins <em>naturels</em><small class="hero__where"> à Versailles</small>
@@ -870,7 +916,7 @@
 <script src="assets/vendor/ScrollTrigger.min.js"></script>
 <script src="assets/vendor/SplitText.min.js"></script>
 <script src="assets/vendor/lenis.min.js"></script>
-<script src="assets/js/main.js?v=7722ea47"></script>
+<script src="assets/js/main.js?v=895659fd"></script>
 <script src="assets/js/consent.js?v=4aabf979"></script>
 </body>
 </html>
