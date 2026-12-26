@@ -61,6 +61,29 @@
   };
   const toMin = (s) => { const [h, m] = s.split(":").map(Number); return h * 60 + m; };
 
+  const isoDate = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const longDate = (d) => new Intl.DateTimeFormat(LOCALES[LANG] || "fr-FR", { weekday: "long", day: "numeric", month: "long" }).format(d);
+  // Horaires d'une date : jour particulier (horairesSpeciaux) ou jour habituel
+  const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+  const hoursOf = (d) => {
+    const s = CFG.horairesSpeciaux || {}, k = isoDate(d);
+    return Object.prototype.hasOwnProperty.call(s, k) ? s[k] : CFG.horaires[d.getDay()];
+  };
+  const pastMidnight = (h) => !!h && toMin(h.fermeture) <= toMin(h.ouverture);
+  // Horaires en cours à cet instant (y compris une soirée de la veille qui finit après minuit), sinon null
+  const openNow = (now) => {
+    const mins = now.getHours() * 60 + now.getMinutes(), y = hoursOf(addDays(now, -1)), h = hoursOf(now);
+    if (pastMidnight(y) && mins < toMin(y.fermeture)) return y;
+    return h && mins >= toMin(h.ouverture) && (pastMidnight(h) || mins < toMin(h.fermeture)) ? h : null;
+  };
+  // Lignes « jeudi 31 décembre : … » pour les jours particuliers des 14 prochains jours
+  const specialRows = (now, label) => Object.keys(CFG.horairesSpeciaux || {}).sort()
+    .filter((k) => k >= isoDate(now) && k <= isoDate(addDays(now, 14)))
+    .map((k) => {
+      const [y, m, d] = k.split("-").map(Number), n = longDate(new Date(y, m - 1, d));
+      return `<li class="hours__special"><span>${n.charAt(0).toUpperCase() + n.slice(1)}</span><span>${label(CFG.horairesSpeciaux[k])}</span></li>`;
+    }).join("");
+
   const today = parisNow().getDay();
   const CLOSED = T("Fermé");
   const label = (h) => (h ? `${fmtH(h.ouverture)} – ${fmtH(h.fermeture)}` : CLOSED);
@@ -75,14 +98,13 @@
     const cls = [g.days.includes(today) ? "is-today" : "", g.l === CLOSED ? "is-closed" : ""].join(" ").trim();
     return `<li class="${cls}"><span>${name.charAt(0).toUpperCase() + name.slice(1)}</span><span>${g.l}</span></li>`;
   }).join("");
-  $$("[data-hours]").forEach((ul) => (ul.innerHTML = html));
+  $$("[data-hours]").forEach((ul) => (ul.innerHTML = html + specialRows(parisNow(), label)));
 
   /* ---------- Ouvert / fermé ---------- */
-  const now = parisNow(), mins = now.getHours() * 60 + now.getMinutes(), h = CFG.horaires[now.getDay()];
-  const open = !!h && mins >= toMin(h.ouverture) && mins < toMin(h.fermeture);
+  const current = openNow(parisNow()), open = !!current;
   $$("[data-status]").forEach((el) => {
     el.classList.toggle("is-open", open);
     const t = $(".status__text", el);
-    if (t) t.textContent = open ? T("Ouvert · jusqu'à {h}", { h: fmtH(h.fermeture) }) : T("Fermé");
+    if (t) t.textContent = open ? T("Ouvert · jusqu'à {h}", { h: fmtH(current.fermeture) }) : T("Fermé");
   });
 })();

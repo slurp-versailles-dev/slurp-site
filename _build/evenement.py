@@ -8,12 +8,14 @@ défilant, données Google (Event) et traductions. Tout est dans ce fichier.
 from html import escape
 
 EVENEMENT = {
-    'date': '2026-12-31',  # ajoutez l'heure si besoin : 2026-12-31T19:30:00+01:00
+    'date': '2026-12-31T19:00:00+01:00',
+    'fin': '2027-01-01T01:00:00+01:00',
+    'horaire': "Dès 19h · ouvert jusqu'à 1h00",
     'nom': 'Menu du Réveillon chez Slurp',
     'prix': '59',
     'titre': 'Menu du <em>Réveillon</em>',
     'surtitre': '31 décembre 2026 · Soirée du Nouvel An',
-    'resume': 'Menu et coupe de champagne<br>59&nbsp;€ par personne',
+    'resume': 'Dès 19h · menu et coupe de champagne<br>59&nbsp;€ par personne',
     'menu': [
         ('Mise en bouche', ['Profiterole au comté, crème délicate à la truffe']),
         ('Entrée', ['Crème de basilic, tartare de haricots rouges et tomates, feta et sésame torréfié']),
@@ -32,9 +34,12 @@ TRADUCTIONS = {
     '31 décembre 2026 · Soirée du Nouvel An': (
         "31 December 2026 · New Year's Eve", '31. Dezember 2026 · Silvesterabend', '31 de diciembre de 2026 · Nochevieja',
         '2026年12月31日 · 跨年夜', '2026年12月31日 · 年越しの夜'),
-    'Menu et coupe de champagne<br>59&nbsp;€ par personne': (
-        'Menu and a glass of champagne<br>€59 per person', 'Menü und ein Glas Champagner<br>59&nbsp;€ pro Person',
-        'Menú y copa de champán<br>59&nbsp;€ por persona', '套餐含一杯香槟<br>每位 59 欧元', 'シャンパン1杯付きのコース<br>お一人様59ユーロ'),
+    'Dès 19h · menu et coupe de champagne<br>59&nbsp;€ par personne': (
+        'From 7pm · menu and a glass of champagne<br>€59 per person', 'Ab 19 Uhr · Menü und ein Glas Champagner<br>59&nbsp;€ pro Person',
+        'Desde las 19:00 · menú y copa de champán<br>59&nbsp;€ por persona', '19:00 起 · 套餐含一杯香槟<br>每位 59 欧元', '19時から · シャンパン1杯付きのコース<br>お一人様59ユーロ'),
+    "Dès 19h · ouvert jusqu'à 1h00": (
+        'From 7pm · open until 1am', 'Ab 19 Uhr · bis 1 Uhr geöffnet', 'Desde las 19:00 · abierto hasta la 1:00',
+        '19:00 起 · 营业至次日 1:00', '19時から · 翌1時まで営業'),
     'Voir le menu': ('See the menu', 'Menü ansehen', 'Ver el menú', '查看菜单', 'メニューを見る'),
     'Menu': ('Menu', 'Menü', 'Menú', '菜单', 'メニュー'),
     'par personne': ('per person', 'pro Person', 'por persona', '每位', 'お一人様'),
@@ -116,6 +121,7 @@ def section():
         <p class="eyebrow" data-reveal>{e['surtitre']}</p>
         <h2 class="title-xl" id="reveillon-title" data-split>{e['titre']}</h2>
         <p class="reveillon__price" data-reveal><strong>{e['prix']}&nbsp;€</strong> <span class="reveillon__per">par personne</span></p>
+        <p class="reveillon__when" data-reveal>{e['horaire']}</p>
         <div data-reveal>{_bouton('Réserver pour le 31', '#reserver', 'btn--lg', 'data-book="soir" data-cursor="Réserver"')}</div>
       </div>
       <ol class="reveillon__card" data-reveal>
@@ -130,7 +136,7 @@ def jsonld(site, restaurant_id):
     plats = ' '.join(f"{t} : {' ou '.join(p)}." for t, p in e['menu'])
     return {
         '@type': 'Event', '@id': f'{site}/#evenement-{e["date"][:10]}',
-        'name': e['nom'], 'description': plats, 'startDate': e['date'],
+        'name': e['nom'], 'description': plats, 'startDate': e['date'], 'endDate': e['fin'],
         'image': f'{site}/assets/img/og-slurp.jpg',
         'eventStatus': 'https://schema.org/EventScheduled',
         'eventAttendanceMode': 'https://schema.org/OfflineEventAttendanceMode',

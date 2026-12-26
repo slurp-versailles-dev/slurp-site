@@ -33,6 +33,13 @@ window.SLURP_CONFIG = {
     6: { ouverture: "09:30", fermeture: "23:00" }, // samedi
   },
 
+  /* Jours particuliers (AAAA-MM-JJ) : remplacent les horaires habituels ce jour-là.
+     Une fermeture après minuit s'écrit telle quelle ("01:00"). null = fermé.
+     Annoncés dans la liste des horaires 14 jours avant, puis retirés tout seuls. */
+  horairesSpeciaux: {
+    "2026-12-31": { ouverture: "08:30", fermeture: "01:00" }, // Réveillon
+  },
+
   /* Services réservables et créneaux proposés selon le jour.
      Brunch : 10h–14h tous les jours d'ouverture · Bar & tapas : 18h30–22h du mardi au samedi. */
   services: {

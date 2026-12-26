@@ -58,6 +58,26 @@
   const fmtH = hourIn(LANG), fmtHM = hourIn(I18N.mailLang || "fr");
   const isoDate = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   const longDate = dateIn(LANG), longDateM = dateIn(I18N.mailLang || "fr");
+  // Horaires d'une date : jour particulier (horairesSpeciaux) ou jour habituel
+  const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+  const hoursOf = (d) => {
+    const s = CFG.horairesSpeciaux || {}, k = isoDate(d);
+    return Object.prototype.hasOwnProperty.call(s, k) ? s[k] : CFG.horaires[d.getDay()];
+  };
+  const pastMidnight = (h) => !!h && toMin(h.fermeture) <= toMin(h.ouverture);
+  // Horaires en cours à cet instant (y compris une soirée de la veille qui finit après minuit), sinon null
+  const openNow = (now) => {
+    const mins = now.getHours() * 60 + now.getMinutes(), y = hoursOf(addDays(now, -1)), h = hoursOf(now);
+    if (pastMidnight(y) && mins < toMin(y.fermeture)) return y;
+    return h && mins >= toMin(h.ouverture) && (pastMidnight(h) || mins < toMin(h.fermeture)) ? h : null;
+  };
+  // Lignes « jeudi 31 décembre : … » pour les jours particuliers des 14 prochains jours
+  const specialRows = (now, label) => Object.keys(CFG.horairesSpeciaux || {}).sort()
+    .filter((k) => k >= isoDate(now) && k <= isoDate(addDays(now, 14)))
+    .map((k) => {
+      const [y, m, d] = k.split("-").map(Number), n = longDate(new Date(y, m - 1, d));
+      return `<li class="hours__special"><span>${n.charAt(0).toUpperCase() + n.slice(1)}</span><span>${label(CFG.horairesSpeciaux[k])}</span></li>`;
+    }).join("");
   const telHref = (t) => "tel:+33" + t.replace(/\s/g, "").replace(/^0/, "");
 
   /* ------------------------------------------------------------------
@@ -124,26 +144,26 @@
     const note = beforeOpening()
       ? `<li class="hours__note">${T("Nous ouvrons le {date} : première journée dès {h}. D'ici là, le lieu est fermé.", openingInfo(true))}</li>`
       : "";
-    lists.forEach((list) => (list.innerHTML = note + html));
+    const special = specialRows(parisNow(), label);
+    lists.forEach((list) => (list.innerHTML = note + html + special));
   }
 
   function renderStatus() {
     const now = parisNow();
-    const d = now.getDay();
     const mins = now.getHours() * 60 + now.getMinutes();
-    const h = CFG.horaires[d];
+    const h = hoursOf(now), current = openNow(now);
     let open = false, text, hoursText;
 
-    if (h && mins >= toMin(h.ouverture) && mins < toMin(h.fermeture)) {
+    if (current) {
       open = true;
-      text = T("Ouvert · jusqu'à {h}", { h: fmtH(h.fermeture) });
+      text = T("Ouvert · jusqu'à {h}", { h: fmtH(current.fermeture) });
     } else if (h && mins < toMin(h.ouverture)) {
       text = T("Ouvre aujourd'hui à {h}", { h: fmtH(h.ouverture) });
     } else {
       // prochain jour d'ouverture
       let i = 1, next;
-      while (i <= 7 && !(next = CFG.horaires[(d + i) % 7])) i++;
-      const when = i === 1 ? T("demain") : JOURS[(d + i) % 7];
+      while (i <= 7 && !(next = hoursOf(addDays(now, i)))) i++;
+      const when = i === 1 ? T("demain") : JOURS[addDays(now, i).getDay()];
       text = next ? T("Fermé · ouvre {jour} à {h}", { jour: when, h: fmtH(next.ouverture) }) : T("Fermé");
     }
     hoursText = h ? T("Aujourd'hui : {de} – {a}", { de: fmtH(h.ouverture), a: fmtH(h.fermeture) }) : T("Fermé aujourd'hui");

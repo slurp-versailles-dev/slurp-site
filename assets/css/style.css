@@ -598,7 +598,8 @@ body::after {
    ========================================================================== */
 /* Menu de l'événement à la une */
 .reveillon__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
-.reveillon__price { margin: 1.4rem 0 1.8rem; font-size: 1.12rem; color: var(--ink-soft); }
+.reveillon__when { margin-bottom: 1.8rem; font-size: 1.12rem; font-weight: 600; }
+.reveillon__price { margin: 1.4rem 0 .5rem; font-size: 1.12rem; color: var(--ink-soft); }
 .reveillon__price strong { font-family: var(--f-accent); font-weight: 400; font-size: 2.6rem; line-height: 1; color: var(--terracotta-ink); margin-right: .3rem; }
 .reveillon__card {
   list-style: none; margin: 0; padding: clamp(1.8rem, 3vw, 2.4rem) clamp(1.3rem, 4vw, 3.4rem);
@@ -744,6 +745,8 @@ body::after {
 .hours li { display: flex; justify-content: space-between; gap: 1rem; padding: .45rem 0; border-bottom: 1px solid rgba(241, 231, 216, .1); font-size: .96rem; }
 .hours li:last-child { border-bottom: 0; }
 .hours li.hours__note { display: block; padding: 0 0 .7rem; margin-bottom: .3rem; font-weight: 600; line-height: 1.45; color: var(--terracotta-on-dark); }
+.hours li.hours__special, .hours li.hours__special span:last-child { font-weight: 600; color: var(--terracotta-on-dark); }
+.hours--footer li.hours__special, .hours--footer li.hours__special span:last-child { color: var(--terracotta-ink); }
 .hours--footer li.hours__note { color: var(--terracotta-ink); padding-bottom: .5rem; }
 .hours li span:last-child { color: rgba(241, 231, 216, .75); }
 .hours li.is-today { color: var(--terracotta-on-dark); font-weight: 600; }

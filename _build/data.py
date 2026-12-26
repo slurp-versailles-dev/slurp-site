@@ -109,6 +109,13 @@ def opening_hours():
             for (o, f), days in sorted(spec.items(), key=lambda kv: min(order[x] for x in kv[1]))]
 
 
+def special_hours():
+    """Jours particuliers (horairesSpeciaux de config.js)."""
+    return [{'@type': 'OpeningHoursSpecification', 'validFrom': d, 'validThrough': d,
+             'opens': h['ouverture'] if h else '00:00', 'closes': h['fermeture'] if h else '00:00'}
+            for d, h in sorted((CFG.get('horairesSpeciaux') or {}).items())]
+
+
 def restaurant(photos=()):
     return {
         '@type': 'Restaurant', '@id': RID,
@@ -127,6 +134,7 @@ def restaurant(photos=()):
         'geo': {'@type': 'GeoCoordinates', 'latitude': GEO[0], 'longitude': GEO[1]},
         'hasMap': MAPS,
         'openingHoursSpecification': opening_hours(),
+        **({'specialOpeningHoursSpecification': special_hours()} if CFG.get('horairesSpeciaux') else {}),
         'servesCuisine': ['Brunch', 'Café de spécialité', 'Cuisine de saison', 'Cuisine végétarienne', 'Vins naturels', 'Tapas'],
         'hasMenu': f'{SITE}/carte',
         'acceptsReservations': ZENCHEF,

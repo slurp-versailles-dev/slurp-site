@@ -35,7 +35,7 @@
 
   <script>document.documentElement.classList.add('js');</script>
   <!-- Langues : FR (texte d'origine), EN, DE, ES, 中文, 日本語. Traductions dans assets/i18n/ -->
-  <script src="/assets/js/i18n.js?v=8ebabd2d"></script>
+  <script src="/assets/js/i18n.js?v=55a8c714"></script>
 
   <!-- Polices hébergées sur le site (assets/fonts) : National Park (texte, charte) · Fira Sans Light (titres, la plus proche d'Auster) · Caprasimo (accents, la plus proche de Decoy) -->
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fira-sans-latin-3edac7.woff2" crossorigin="">
@@ -43,7 +43,7 @@
 
   <link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="/assets/img/slurp-salon-bar-640.webp 640w, /assets/img/slurp-salon-bar-960.webp 960w, /assets/img/slurp-salon-bar-1400.webp 1400w" imagesizes="(max-width: 600px) 116vw, (max-width: 900px) 92vw, 48vw">
   <link rel="stylesheet" href="/assets/vendor/lenis.css">
-  <link rel="stylesheet" href="/assets/css/style.css?v=017aae42">
+  <link rel="stylesheet" href="/assets/css/style.css?v=7bef002d">
 
   <script type="application/ld+json">
 {
@@ -106,6 +106,15 @@
      ],
      "opens": "09:30",
      "closes": "15:00"
+    }
+   ],
+   "specialOpeningHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "validFrom": "2026-12-31",
+     "validThrough": "2026-12-31",
+     "opens": "08:30",
+     "closes": "01:00"
     }
    ],
    "servesCuisine": [
@@ -221,7 +230,8 @@
    "@id": "https://www.slurp-versailles.com/#evenement-2026-12-31",
    "name": "Menu du Réveillon chez Slurp",
    "description": "Mise en bouche : Profiterole au comté, crème délicate à la truffe. Entrée : Crème de basilic, tartare de haricots rouges et tomates, feta et sésame torréfié. Plats au choix : Risotto aux petits pois et à la menthe, parmesan, oignons croustillants et œuf mollet ou Pavé de saumon, sauce champagne, légumes fondants et écrasé de pommes de terre. Dessert : Sablé cacao, poires confites, chantilly à la fève tonka et poire pochée. Pour célébrer la nouvelle année : Une coupe de champagne pour accueillir 2027.",
-   "startDate": "2026-12-31",
+   "startDate": "2026-12-31T19:00:00+01:00",
+   "endDate": "2027-01-01T01:00:00+01:00",
    "image": "https://www.slurp-versailles.com/assets/img/og-slurp.jpg",
    "eventStatus": "https://schema.org/EventScheduled",
    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -326,7 +336,7 @@
         <div class="hero-event__body">
           <p class="hero-event__tag">31 December 2026 · New Year's Eve</p>
           <h2 class="hero-event__title" id="hero-event-title">New Year's Eve <em>menu</em></h2>
-          <p class="hero-event__meta">Menu and a glass of champagne<br>€59 per person</p>
+          <p class="hero-event__meta">From 7pm · menu and a glass of champagne<br>€59 per person</p>
         </div>
         <a class="btn btn--primary magnetic btn--sm hero-event__cta" href="#reveillon" data-cursor="Menu"><span class="btn__label roll"><span data-text="See the menu">See the menu</span></span><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
       </aside>
@@ -395,6 +405,7 @@
         <p class="eyebrow" data-reveal="">31 December 2026 · New Year's Eve</p>
         <h2 class="title-xl" id="reveillon-title" data-split="">New Year's Eve <em>menu</em></h2>
         <p class="reveillon__price" data-reveal=""><strong>59&nbsp;€</strong> <span class="reveillon__per">per person</span></p>
+        <p class="reveillon__when" data-reveal="">From 7pm · open until 1am</p>
         <div data-reveal=""><a class="btn btn--primary magnetic btn--lg" href="#reserver" data-book="soir" data-cursor="Book"><span class="btn__label roll"><span data-text="Book for the 31st">Book for the 31st</span></span><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div>
       </div>
       <ol class="reveillon__card" data-reveal="">
@@ -896,14 +907,14 @@
   </div>
 </footer>
 
-<script src="/assets/js/config.js?v=9ed39eb7"></script>
+<script src="/assets/js/config.js?v=4e8838ba"></script>
 <script src="/assets/data/carte.js?v=db2dda8e"></script>
 <script src="/assets/js/gouttes.js?v=2944e5d6"></script>
 <script src="/assets/vendor/gsap.min.js"></script>
 <script src="/assets/vendor/ScrollTrigger.min.js"></script>
 <script src="/assets/vendor/SplitText.min.js"></script>
 <script src="/assets/vendor/lenis.min.js"></script>
-<script src="/assets/js/main.js?v=b02f4f1c"></script>
+<script src="/assets/js/main.js?v=c199b855"></script>
 <script src="/assets/js/consent.js?v=4aabf979"></script>
 
 

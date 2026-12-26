@@ -397,7 +397,8 @@ window.SLURP_I18N.ja = {
   /* ---------- Événement à la une (accueil), voir _build/evenement.py ---------- */
   "Menu du <em>Réveillon</em>": "<em>大晦日</em>メニュー",
   "31 décembre 2026 · Soirée du Nouvel An": "2026年12月31日 · 年越しの夜",
-  "Menu et coupe de champagne<br>59&nbsp;€ par personne": "シャンパン1杯付きのコース<br>お一人様59ユーロ",
+  "Dès 19h · menu et coupe de champagne<br>59&nbsp;€ par personne": "19時から · シャンパン1杯付きのコース<br>お一人様59ユーロ",
+  "Dès 19h · ouvert jusqu'à 1h00": "19時から · 翌1時まで営業",
   "Voir le menu": "メニューを見る",
   "Menu": "メニュー",
   "par personne": "お一人様",

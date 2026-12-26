@@ -7,7 +7,7 @@ Double-cliquez sur **index.html** : il s'ouvre dans votre navigateur (une connex
 | Quoi | Fichier |
 |---|---|
 | La carte, les plats et les prix | `assets/data/carte.js` |
-| Horaires, créneaux de réservation, adresse, téléphones, e-mail, Instagram | `assets/js/config.js` |
+| Horaires (habituels et jours particuliers), créneaux de réservation, adresse, téléphones, e-mail, Instagram | `assets/js/config.js` |
 | Photos | `assets/img/` (remplacez un fichier en gardant le même nom) |
 
 Ouvrez ces fichiers avec TextEdit (ou VS Code), changez le texte entre guillemets, enregistrez, puis rechargez la page.

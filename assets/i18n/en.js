@@ -413,7 +413,8 @@ window.SLURP_I18N.en = {
   /* ---------- Événement à la une (accueil), voir _build/evenement.py ---------- */
   "Menu du <em>Réveillon</em>": "New Year's Eve <em>menu</em>",
   "31 décembre 2026 · Soirée du Nouvel An": "31 December 2026 · New Year's Eve",
-  "Menu et coupe de champagne<br>59&nbsp;€ par personne": "Menu and a glass of champagne<br>€59 per person",
+  "Dès 19h · menu et coupe de champagne<br>59&nbsp;€ par personne": "From 7pm · menu and a glass of champagne<br>€59 per person",
+  "Dès 19h · ouvert jusqu'à 1h00": "From 7pm · open until 1am",
   "Voir le menu": "See the menu",
   "Menu": "Menu",
   "par personne": "per person",
