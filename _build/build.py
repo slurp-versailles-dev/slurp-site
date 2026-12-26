@@ -14,15 +14,17 @@ SITE='https://www.slurp-versailles.com'
 s=open(S+'index.src.html').read().replace('{{SPRITE}}',sprite).replace('{{SITE}}',SITE)
 # Contenu lisible sans JavaScript (moteurs de recherche, IA) : horaires, contacts, carte, FAQ, données structurées
 sys.path.insert(0, HERE)
-import data, faq
+import data, faq, evenement
 _tabs, _panels = data.carte_static()
-for k, v in {'{{HOURS}}': data.hours_li(), '{{CARTE_TABS}}': _tabs, '{{CARTE_PANELS}}': _panels,
+for k, v in {'{{EVENEMENT_ENCART}}': evenement.encart(), '{{EVENEMENT_MENU}}': evenement.section(),
+             '{{HOURS}}': data.hours_li(), '{{CARTE_TABS}}': _tabs, '{{CARTE_PANELS}}': _panels,
              '{{FAQ}}': faq.html(faq.ACCUEIL), '{{MAPS}}': data.MAPS.replace('&', '&amp;'), '{{TEL}}': data.TEL,
              '{{TEL_HREF}}': data.TEL_HREF, '{{EMAIL}}': data.EMAIL, '{{INSTA}}': data.INSTA,
              '{{INSTA_ID}}': data.C['instagram'], '{{MAXPAX}}': str(data.CFG['reservation']['couvertsMax']),
              '{{JSONLD}}': data.jsonld(data.restaurant(['assets/img/slurp-salon-bar-960.jpg', 'assets/img/slurp-pancakes-cocoricain-960.jpg',
                                                          'assets/img/slurp-latte-douceur-960.jpg', 'assets/img/slurp-facade-rue-royale-700.jpg']),
-                                       data.website(), data.faq(faq.items(faq.ACCUEIL)))}.items():
+                                       data.website(), data.faq(faq.items(faq.ACCUEIL)),
+                                       *([evenement.jsonld(data.SITE, data.RID)] if evenement.EVENEMENT else []))}.items():
     s = s.replace(k, v)
 assert '{{' not in s, re.findall(r'\{\{\w+\}\}', s)
 # strip viewBox on outer svgs whose only child is a <use> of a symbol

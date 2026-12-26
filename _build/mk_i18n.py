@@ -2,6 +2,8 @@ import os as _os
 HERE = _os.path.dirname(_os.path.abspath(__file__)) + '/'
 ROOT = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))) + '/'
 import json, re, sys
+sys.path.insert(0, HERE)
+import evenement
 keys = json.load(open(HERE+'keys.json', encoding='utf-8'))
 keys.append({'sec': 'js', 'k': 'Événement professionnel'})
 EXTRA = ["Informations légales", "Confidentialité", "CGU", "Gestion des cookies", "Cookies", "Un cookie ?",
@@ -54,6 +56,12 @@ for lang in sys.argv[1:]:
             print(lang, i, 'TAGS', fr, '=>', v); ok = False
         if k['sec'] != sec:
             sec = k['sec']; out.append(f'\n  /* ---------- {SECT[sec]} ---------- */\n')
+        out.append(f'  {json.dumps(fr, ensure_ascii=False)}: {json.dumps(v, ensure_ascii=False)},\n')
+    ev = evenement.traductions(lang)
+    if ev: out.append('\n  /* ---------- Événement à la une (accueil), voir _build/evenement.py ---------- */\n')
+    for fr, v in ev.items():
+        if sorted(tagre.findall(fr)) != sorted(tagre.findall(v)):
+            print(lang, 'TAGS', fr, '=>', v); ok = False
         out.append(f'  {json.dumps(fr, ensure_ascii=False)}: {json.dumps(v, ensure_ascii=False)},\n')
     out.append('};\n')
     extra = set(tr) - set(range(len(keys)))

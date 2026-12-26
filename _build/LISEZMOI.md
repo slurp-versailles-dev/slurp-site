@@ -5,6 +5,7 @@
 - Accueil : modifier `index.src.html` (à la racine), puis `python3 _build/build.py`.
   Le script injecte les symboles SVG, remplace `{{SITE}}`, ajoute Google Tag Manager en haut du `<head>`
   (liste `GTM_IDS` dans `build.py`), génère les pages légales, le sitemap, robots.txt et les numéros de version `?v=`.
+- Événement à la une (encart et menu détaillé de l'accueil, données Event pour Google, traductions) : tout est dans `_build/evenement.py`. Disparaît seul le lendemain de la date ; `EVENEMENT = None` retire les blocs des pages.
 - Pages légales, 404, sitemap, robots.txt : textes dans `_build/pages.py`.
 - Traductions : `_build/tr/<langue>.txt` (lignes `N|traduction`, N = position dans `keys.json`, puis liste `EXTRA` de `mk_i18n.py`),
   puis `python3 _build/mk_i18n.py en de es zh ja` et enfin `python3 _build/build.py` (pour mettre à jour les `?v=`).

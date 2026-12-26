@@ -94,6 +94,12 @@
     };
   }
 
+  /* Événement à la une (accueil) : retiré de la page le lendemain de data-event-fin */
+  function renderEvent() {
+    const today = isoDate(parisNow());
+    $$("[data-event]").forEach((el) => { if (today > el.dataset.eventFin) el.remove(); });
+  }
+
   function renderHours() {
     const lists = $$("[data-hours]");
     if (!lists.length) return;
@@ -728,6 +734,7 @@
      Initialisation du contenu
      ------------------------------------------------------------------ */
   fillContacts();
+  renderEvent();
   renderHours();
   renderStatus();
   setInterval(renderStatus, 60 * 1000);
