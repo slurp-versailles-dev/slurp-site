@@ -16,7 +16,7 @@ s=open(S+'index.src.html').read().replace('{{SPRITE}}',sprite).replace('{{SITE}}
 sys.path.insert(0, HERE)
 import data, faq, evenement
 _tabs, _panels = data.carte_static()
-for k, v in {'{{EVENEMENT_ENCART}}': evenement.encart(), '{{EVENEMENT_MENU}}': evenement.section(),
+for k, v in {'{{EVENEMENT_ENCART}}': evenement.encart(), '{{EVENEMENT_MENU}}': evenement.section(), '{{EVENEMENT_LIEN}}': evenement.lien_pied(),
              '{{HOURS}}': data.hours_li(), '{{CARTE_TABS}}': _tabs, '{{CARTE_PANELS}}': _panels,
              '{{FAQ}}': faq.html(faq.ACCUEIL), '{{MAPS}}': data.MAPS.replace('&', '&amp;'), '{{TEL}}': data.TEL,
              '{{TEL_HREF}}': data.TEL_HREF, '{{EMAIL}}': data.EMAIL, '{{INSTA}}': data.INSTA,
@@ -51,6 +51,7 @@ subprocess.run(['python3',HERE+'seo_pages.py'],check=True)
 # le visiteur n'a pas cliqué sur « Accepter » (choix lu dans localStorage, comme consent.js).
 PAGES = ['index.html','mentions-legales.html','confidentialite.html','cgu.html','404.html',
          'brunch-versailles/index.html','carte/index.html']
+if evenement.EVENEMENT: PAGES.append(evenement.EVENEMENT['page'].strip('/')+'/index.html')
 GTM_IDS = ["GTM-57KJL8MS", "GTM-WJB7L4QG"]
 GTM_HEAD = (
   '\n<!-- Google Tag Manager (Consent Mode v2 : mesure refusée par défaut) -->\n'

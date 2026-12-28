@@ -175,6 +175,10 @@
     if (/^\/(index\.html|en\/?(index\.html)?)?$/.test(location.pathname)) {
       return (code === "en" ? "/en" : code === "fr" ? "/" : "/?lang=" + code) + location.hash;
     }
+    // Page écrite dans une seule langue (data-lang-page) : les autres langues mènent à l'accueil traduit
+    if (document.documentElement.hasAttribute("data-lang-page")) {
+      return code === lang ? location.pathname : code === "en" ? "/en" : "/?lang=" + code;
+    }
     var u = location.pathname + location.search.replace(/([?&])lang=[a-z]{2}&?/i, "$1").replace(/[?&]$/, "");
     return u + (u.indexOf("?") > -1 ? "&" : "?") + "lang=" + code + location.hash;
   };

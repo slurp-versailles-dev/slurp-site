@@ -12,6 +12,9 @@ EVENEMENT = {
     'fin': '2027-01-01T01:00:00+01:00',
     'horaire': "Dès 19h · ouvert jusqu'à 1h00",
     'nom': 'Menu du Réveillon chez Slurp',
+    'page': '/nouvel-an-versailles-reservation',  # page dédiée (textes dans _build/seo_pages.py)
+    'zenchef_offre': 151719,  # offre « 31 Décembre » créée dans Zenchef (paramètre shxpid)
+    'lien': 'Nouvel An à Versailles',  # texte du lien vers cette page, dans le pied de page
     'prix': '59',
     'titre': 'Menu du <em>Réveillon</em>',
     'surtitre': '31 décembre 2026 · Soirée du Nouvel An',
@@ -123,6 +126,7 @@ def section():
         <p class="reveillon__price" data-reveal><strong>{e['prix']}&nbsp;€</strong> <span class="reveillon__per">par personne</span></p>
         <p class="reveillon__when" data-reveal>{e['horaire']}</p>
         <div data-reveal>{_bouton('Réserver pour le 31', '#reserver', 'btn--lg', 'data-book="soir" data-cursor="Réserver"')}</div>
+        <p class="reveillon__more only-fr"><a class="link-underline" href="{e['page']}">Nouvel An à Versailles&nbsp;: menu, réservation et infos pratiques</a></p>
       </div>
       <ol class="reveillon__card" data-reveal>
         {''.join(services)}
@@ -131,17 +135,23 @@ def section():
   </section>'''
 
 
+def lien_pied():
+    """Lien vers la page dédiée, dans le pied de page (page en français uniquement)."""
+    if not EVENEMENT: return ''
+    return f'<a class="link-underline only-fr" {_fin()} href="{EVENEMENT["page"]}">{EVENEMENT["lien"]}</a>'
+
+
 def jsonld(site, restaurant_id):
     e = EVENEMENT
     plats = ' '.join(f"{t} : {' ou '.join(p)}." for t, p in e['menu'])
     return {
         '@type': 'Event', '@id': f'{site}/#evenement-{e["date"][:10]}',
-        'name': e['nom'], 'description': plats, 'startDate': e['date'], 'endDate': e['fin'],
+        'name': e['nom'], 'description': plats, 'url': site + e['page'], 'startDate': e['date'], 'endDate': e['fin'],
         'image': f'{site}/assets/img/og-slurp.jpg',
         'eventStatus': 'https://schema.org/EventScheduled',
         'eventAttendanceMode': 'https://schema.org/OfflineEventAttendanceMode',
         'location': {'@id': restaurant_id}, 'organizer': {'@id': restaurant_id},
-        'offers': {'@type': 'Offer', 'price': e['prix'], 'priceCurrency': 'EUR', 'url': f'{site}/#reveillon'},
+        'offers': {'@type': 'Offer', 'price': e['prix'], 'priceCurrency': 'EUR', 'url': site + e['page']},
         'inLanguage': 'fr',
     }
 

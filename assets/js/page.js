@@ -84,6 +84,14 @@
       return `<li class="hours__special"><span>${n.charAt(0).toUpperCase() + n.slice(1)}</span><span>${label(CFG.horairesSpeciaux[k])}</span></li>`;
     }).join("");
 
+  /* ---------- Événement daté : retiré tout seul le lendemain ---------- */
+  $$("[data-event]").forEach((el) => {
+    if (isoDate(parisNow()) <= el.dataset.eventFin) return;
+    if (el.tagName === "IFRAME") el.src = el.dataset.srcApres; // réservation habituelle, sans date imposée
+    else el.remove();
+  });
+  $$("[data-event-apres]").forEach((el) => (el.hidden = isoDate(parisNow()) <= el.dataset.eventApres));
+
   const today = parisNow().getDay();
   const CLOSED = T("Fermé");
   const label = (h) => (h ? `${fmtH(h.ouverture)} – ${fmtH(h.fermeture)}` : CLOSED);

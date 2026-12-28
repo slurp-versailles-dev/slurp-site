@@ -143,7 +143,7 @@ legal_page("confidentialite.html", "Politique de confidentialité",
     <ul>
       <li><strong>Google Tag Manager et Google Analytics</strong> (mesure de fréquentation) : l'outil est chargé sur chaque page en mode « mesure refusée » (mode de consentement de Google). Tant que vous n'avez pas cliqué sur « Accepter », aucun cookie de mesure n'est déposé ; Google peut seulement recevoir des signaux techniques sans cookie (par exemple le chargement d'une page), qui ne permettent pas de vous suivre d'une visite à l'autre. Avec votre accord, les cookies de mesure (par exemple <em>_ga</em>) sont conservés 13 mois au plus. Si vous retirez votre accord, la mesure s'arrête et ces cookies sont effacés.</li>
       <li><strong>Google Maps</strong> (carte de la section « Nous trouver ») : la carte n'est chargée que si vous l'acceptez dans le bandeau ou en cliquant sur « Afficher la carte ». Sans votre accord, aucune donnée n'est envoyée à Google ; le lien « Itinéraire » reste disponible.</li>
-      <li><strong>Zenchef</strong> (module de réservation intégré à la section « Réservation ») : il se charge lorsque vous arrivez sur cette partie de la page, et Zenchef peut alors déposer les cookies nécessaires à son fonctionnement et à votre réservation.</li>
+      <li><strong>Zenchef</strong> (module de réservation intégré à la section « Réservation » et à la page « Nouvel An ») : il se charge lorsque vous arrivez sur cette partie de la page, ou dès l'ouverture de la page « Nouvel An », et Zenchef peut alors déposer les cookies nécessaires à son fonctionnement et à votre réservation.</li>
     </ul>
     <p>Vous pouvez modifier votre choix à tout moment avec le lien « Gestion des cookies » en bas de chaque page.</p>
 
@@ -234,7 +234,7 @@ open(S + "404.html", "w", encoding="utf-8").write(page404)
 # ---------------------------------------------------------------- sitemap & robots
 # Accueil : version française « / » et version anglaise « /en » (pages distinctes, liées par hreflang).
 # Les autres langues (?lang=de…) sont une traduction affichée au visiteur, pas des pages à indexer.
-MAJ_SITEMAP = "2026-12-08"
+MAJ_SITEMAP = "2026-12-28"
 HOME = [("fr", ""), ("en", "en")]
 alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{h}" href="{SITE}/{q}"/>' for h, q in HOME)
 alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/"/>'
@@ -245,7 +245,10 @@ urls = "".join(f"""
     <changefreq>monthly</changefreq>
     <priority>{'1.0' if not q else '0.8'}</priority>{alts}
   </url>""" for h, q in HOME)
-for f in ("brunch-versailles", "carte"):
+sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import evenement  # noqa: E402
+EVT = [evenement.EVENEMENT["page"].strip("/")] if evenement.EVENEMENT else []
+for f in EVT + ["brunch-versailles", "carte"]:
     urls += f"""
   <url>
     <loc>{SITE}/{f}</loc>

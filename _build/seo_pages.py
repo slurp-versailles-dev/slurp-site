@@ -8,6 +8,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import data  # noqa: E402
+import evenement  # noqa: E402
 import faq  # noqa: E402
 
 S = data.ROOT
@@ -47,10 +48,10 @@ def picture(name, sizes_w, alt, w, h, sizes, eager=False, fallback=None):
             f'<img src="{fb}" alt="{alt}" width="{w}" height="{h}" {load}></picture>')
 
 
-def head(path, title, desc, image, jsonld, preload=''):
+def head(path, title, desc, image, jsonld, preload='', lang_page=False):
     url = f'{SITE}{path}'
     return f"""<!DOCTYPE html>
-<html lang="fr">
+<html lang="fr"{' data-lang-page="fr"' if lang_page else ''}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -80,8 +81,8 @@ def head(path, title, desc, image, jsonld, preload=''):
 """
 
 
-def page(path, file, title, desc, image, jsonld, main, nav_href, preload=''):
-    html = (head(path, title, desc, image, jsonld, preload) + f"""<body class="page-sub">
+def page(path, file, title, desc, image, jsonld, main, nav_href, preload='', lang_page=False):
+    html = (head(path, title, desc, image, jsonld, preload, lang_page) + f"""<body class="page-sub">
 {SPRITE}
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 {mark_current(HEADER, nav_href)}
@@ -315,4 +316,166 @@ page('/carte', 'carte/index.html', C_TITLE, C_DESC, '/assets/img/slurp-pancakes-
      data.jsonld(data.restaurant(PHOTOS_JSONLD), data.menu(),
                  data.breadcrumb([('Accueil', f'{SITE}/'), ('La carte', f'{SITE}/carte')])),
      carte_main, '/carte')
+
+# ================================================================ /nouvel-an-versailles-reservation
+# Page de l'événement à la une (date, prix et menu lus dans evenement.py). Écrite en français uniquement :
+# data-lang-page="fr" évite un mélange de langues ; le sélecteur renvoie vers l'accueil traduit.
+if evenement.EVENEMENT:
+    E = evenement.EVENEMENT
+    JOUR = E['date'][:10]
+    N_URL = SITE + E['page']
+    ZC = (f"https://bookings.zenchef.com/results?rid={data.CFG['reservation']['zenchefRid']}&amp;lang=fr&amp;sdk=1"
+          f"&amp;primaryColor={data.CFG['reservation']['zenchefCouleur']}")
+    ZC_JOUR = f"{ZC}&amp;day={JOUR}&amp;pax=2&amp;shxpid={E['zenchef_offre']}"  # soirée du 31 présélectionnée
+    MAXPAX = data.CFG['reservation']['couvertsMax']
+    N_TITLE = f"Nouvel An à Versailles : menu à {E['prix']} € et réservation | Slurp"
+    N_DESC = (f"Réveillon du Nouvel An à Versailles, jeudi 31 décembre 2026 dès 19h : menu à {E['prix']} € par personne, "
+              "coupe de champagne comprise. Réservez votre table en ligne chez Slurp.")
+    N_FAQ = [
+        ("Où fêter le Nouvel An à Versailles ?",
+         "Slurp, restaurant et bar à vins naturels du 31 rue Royale, dans le quartier Saint-Louis, propose un dîner de réveillon "
+         "le jeudi 31 décembre 2026, dès 19h et jusqu'à 1h du matin."),
+        ("Comment réserver une table pour le réveillon du 31 décembre ?",
+         "Directement sur cette page, avec le module de réservation en ligne : choisissez le nombre de personnes et votre heure "
+         f"d'arrivée. Vous pouvez aussi réserver par téléphone au {data.TEL}."),
+        ("Quel est le prix du menu du Nouvel An ?",
+         f"Le menu du Réveillon est à {E['prix']} € par personne. Il comprend la mise en bouche, l'entrée, un plat au choix, "
+         "le dessert et une coupe de champagne."),
+        ("À quelle heure commence la soirée du 31 décembre ?",
+         "Nous vous accueillons dès 19h et nous restons ouverts jusqu'à 1h du matin, pour passer minuit à table et trinquer à 2027."),
+        ("Y a-t-il un plat sans viande ni poisson au menu du réveillon ?",
+         "Oui, le risotto aux petits pois et à la menthe, avec parmesan, oignons croustillants et œuf mollet. "
+         f"Pour une allergie ou un régime particulier, appelez-nous au {data.TEL} avant de réserver."),
+        ("Peut-on réserver pour un groupe le soir du Nouvel An ?",
+         f"Pour une tablée de plus de {MAXPAX} personnes, appelez-nous au {data.TEL} : nous regardons ensemble ce qui est possible."),
+        ("Slurp est-il ouvert en journée le 31 décembre ?",
+         "Oui, Slurp ouvre à 8h30 le jeudi 31 décembre 2026. Le menu du Réveillon est servi le soir, dès 19h."),
+    ]
+    faq_html = '\n'.join(
+        f'<details class="faq__item" open><summary class="faq__q">{q}</summary><p class="faq__a">{a}</p></details>' for q, a in N_FAQ)
+    rows = ''.join(
+        f'<li class="nye-menu__row"><h3 class="nye-menu__label">{t}</h3><div>'
+        + '<p class="nye-menu__or">ou</p>'.join(f'<p class="nye-menu__dish">{p}</p>' for p in plats) + '</div></li>'
+        for t, plats in E['menu'])
+    fin = f'data-event data-event-fin="{JOUR}"'
+    hours = hours_card().replace('data-hours>', 'data-hours><li class="hours__special"><span>Jeudi 31 décembre</span><span>08h30 – 01h00</span></li>')
+    nye_main = f"""  <section class="nye" aria-labelledby="page-title">
+    <div class="nye__menu">
+      <h1 class="nye__title" id="page-title">Nouvel An à Versailles&nbsp;: <em>réservez votre réveillon</em></h1>
+      <p class="nye__meta"><span>Jeudi 31 décembre <span class="nye__year">2026</span></span> <span>Dès 19h</span> <strong>{E['prix']}&nbsp;€ par personne</strong></p>
+      <h2 class="sr-only">Menu du Réveillon</h2>
+      <ol class="nye-menu">{rows}</ol>
+    </div>
+    <div class="nye__book" id="reserver">
+      <h2 class="sr-only">Réservez votre table</h2>
+      <p class="nye__past" data-event-apres="{JOUR}" hidden>Le réveillon du 31 décembre 2026 est passé. Merci à toutes et à tous&nbsp;! Vous pouvez réserver ici pour un brunch ou une soirée chez Slurp.</p>
+      <iframe class="nye__frame" src="{ZC_JOUR}" data-src-apres="{ZC}" {fin} title="Réserver une table chez Slurp pour le réveillon du 31 décembre"></iframe>
+      <p class="nye__help">Le module ne s'affiche pas&nbsp;? <a class="link-underline" href="{data.ZENCHEF.replace('&', '&amp;')}&amp;day={JOUR}&amp;shxpid={E['zenchef_offre']}" target="_blank" rel="noopener">Ouvrir la réservation</a> ou <a class="link-underline" href="{data.TEL_HREF}">{data.TEL}</a></p>
+    </div>
+  </section>
+
+  <section class="section sub-section" id="soiree" aria-labelledby="soiree-title">
+    <div class="container sub-split">
+      <div>
+        {crumbs('Nouvel An à Versailles')}
+        <p class="eyebrow">La soirée du 31 décembre</p>
+        <h2 class="title-lg" id="soiree-title">Un réveillon du Nouvel An <em>au cœur de Versailles</em></h2>
+      </div>
+      <div class="sub-prose">
+        <p>Vous cherchez un <strong>restaurant pour le Nouvel An à Versailles</strong>&nbsp;? Le jeudi 31 décembre 2026, Slurp dresse ses tables pour le dîner de la Saint-Sylvestre. Au 31 rue Royale, dans le quartier Saint-Louis, on s'installe dès 19h et on reste jusqu'à 1h du matin&nbsp;: le temps de dîner tranquillement, de passer minuit ensemble et de lever son verre à 2027.</p>
+        <p>Le reste de l'année, Slurp est un coffee shop, une table de brunch et un <strong>bar à vins naturels</strong>. Pour le réveillon, le lieu garde ce qui fait son caractère&nbsp;: une salle à taille humaine, du bois, des céramiques terracotta, des banquettes vertes et une cuisine de saison.</p>
+        <p>Dîner en amoureux, soirée entre amis ou réveillon en famille&nbsp;: réservez votre table en ligne, le menu est le même pour tous, à {E['prix']}&nbsp;€ par personne.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sub-section sub-section--sand" id="menu-reveillon" aria-labelledby="menu-title">
+    <div class="container sub-split">
+      <div>
+        <p class="eyebrow">Le dîner</p>
+        <h2 class="title-lg" id="menu-title">Le menu du Nouvel An, <em>de la truffe au champagne</em></h2>
+      </div>
+      <div class="sub-prose">
+        <p>Le <strong>menu du réveillon du 31 décembre</strong> s'ouvre sur une profiterole au comté et sa crème délicate à la truffe. L'entrée joue la fraîcheur, avec une crème de basilic, un tartare de haricots rouges et tomates, de la feta et du sésame torréfié.</p>
+        <p>Vient ensuite le plat, à choisir entre deux assiettes&nbsp;: un <strong>risotto aux petits pois et à la menthe</strong>, avec parmesan, oignons croustillants et œuf mollet, ou un <strong>pavé de saumon sauce champagne</strong>, servi avec des légumes fondants et un écrasé de pommes de terre.</p>
+        <p>En dessert, la poire se décline confite et pochée sur un sablé cacao, avec une chantilly à la fève tonka. Et pour fêter la nouvelle année, une <strong>coupe de champagne</strong> est comprise dans le menu.</p>
+        <ul class="values">
+          <li class="value"><span class="value__num">01</span><h3>Menu à {E['prix']}&nbsp;€</h3><p>Mise en bouche, entrée, plat au choix, dessert et coupe de champagne.</p></li>
+          <li class="value"><span class="value__num">02</span><h3>Sans viande ni poisson</h3><p>Avec le risotto, tout le dîner peut se faire sans viande ni poisson.</p></li>
+          <li class="value"><span class="value__num">03</span><h3>Minuit à table</h3><p>Ouvert jusqu'à 1h du matin, exceptionnellement pour le 31 décembre.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sub-section" id="lieu" aria-labelledby="lieu-title">
+    <div class="container sub-split sub-split--media">
+      <figure class="sub-media">
+        {picture('slurp-salon-bar', [640, 960, 1400], "Le salon et le bar de Slurp, restaurant du quartier Saint-Louis à Versailles", 960, 1280, '(max-width: 900px) 92vw, 40vw', fallback='/assets/img/slurp-salon-bar-960.jpg')}
+      </figure>
+      <div>
+        <p class="eyebrow">Le lieu</p>
+        <h2 class="title-lg" id="lieu-title">Dîner le 31 décembre <em>près du Château</em></h2>
+        <div class="sub-prose">
+          <p>Slurp se trouve <strong>rue Royale, à quelques minutes à pied du château de Versailles</strong>, dans le quartier Saint-Louis. On peut commencer la soirée par une promenade autour du Château, puis venir dîner sans reprendre la voiture.</p>
+          <p>En transports, descendez à la gare Versailles Château Rive Gauche (RER&nbsp;C), à quelques minutes à pied du restaurant. Pour le retour après minuit, pensez à vérifier les horaires de la nuit du 31 décembre.</p>
+        </div>
+        <p class="nye__link"><a class="link-arrow" href="{data.MAPS.replace('&', '&amp;')}" target="_blank" rel="noopener">Voir l'itinéraire {ARROW}</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section infos sub-section" id="infos" aria-labelledby="infos-title">
+    <div class="container">
+      <p class="eyebrow">Infos pratiques</p>
+      <h2 class="title-lg" id="infos-title">Votre soirée du Nouvel An <em>en pratique</em></h2>
+      <p class="sub-key" {fin}>Réveillon&nbsp;: jeudi 31 décembre 2026, de 19h à 1h du matin.</p>
+      <div class="infos__grid sub-infos">
+          {hours}
+          {address_card()}
+          {contact_card()}
+      </div>
+    </div>
+  </section>
+
+  <section class="section sub-section" id="faq" aria-labelledby="faq-title">
+    <div class="container faq__grid">
+      <div class="faq__intro">
+        <p class="eyebrow">Questions fréquentes</p>
+        <h2 class="title-lg" id="faq-title">Réserver son réveillon <em>à Versailles</em></h2>
+      </div>
+      <div class="faq__list">
+{faq_html}
+      </div>
+    </div>
+  </section>
+
+  <section class="sub-cta" {fin} aria-labelledby="cta-title">
+    <div class="sub-cta__drops drops" data-drops="bg" aria-hidden="true"></div>
+    <div class="container sub-cta__inner">
+      <h2 class="title-xl" id="cta-title">On trinque <em>à 2027&nbsp;?</em></h2>
+      <p>Réservez votre table pour le réveillon du Nouvel An à Versailles, en ligne ou par téléphone au <a class="link-underline" href="{data.TEL_HREF}">{data.TEL}</a>.</p>
+      <div class="subhero__ctas">
+        <a class="btn btn--light" href="#reserver"><span class="btn__label">Réserver pour le 31</span><span class="btn__icon" aria-hidden="true">{ARROW}</span></a>
+        <a class="link-underline" href="/carte">Voir la carte habituelle</a>
+      </div>
+    </div>
+  </section>"""
+
+    n_menu = {'@type': 'Menu', '@id': f'{N_URL}#menu', 'name': "Menu du Réveillon du Nouvel An", 'url': N_URL, 'inLanguage': 'fr',
+              'offers': {'@type': 'Offer', 'price': E['prix'], 'priceCurrency': 'EUR'},
+              'hasMenuSection': [{'@type': 'MenuSection', 'name': t, 'hasMenuItem': [{'@type': 'MenuItem', 'name': p} for p in plats]}
+                                 for t, plats in E['menu']]}
+    page(E['page'], E['page'].strip('/') + '/index.html', N_TITLE, N_DESC, '/assets/img/og-slurp.jpg',
+         data.jsonld(evenement.jsonld(SITE, data.RID), n_menu, data.restaurant(PHOTOS_JSONLD),
+                     data.breadcrumb([('Accueil', f'{SITE}/'), ('Nouvel An à Versailles', N_URL)]),
+                     data.faq(N_FAQ)),
+         nye_main, E['page'], lang_page=True,
+         preload='\n  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/caprasimo-latin-fb781f.woff2" crossorigin>'
+                 '\n  <link rel="preconnect" href="https://bookings.zenchef.com">')
+    # Les boutons « Réserver » de l'en-tête et du menu mobile mènent au module de cette page
+    f = S + E['page'].strip('/') + '/index.html'
+    t = open(f, encoding='utf-8').read().replace('href="/#reserver"', 'href="#reserver"')
+    open(f, 'w', encoding='utf-8').write(t)
+
 print('pages seo ok')
