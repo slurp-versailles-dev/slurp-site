@@ -35,7 +35,7 @@
 
   <script>document.documentElement.classList.add('js');</script>
   <!-- Langues : FR (texte d'origine), EN, DE, ES, 中文, 日本語. Traductions dans assets/i18n/ -->
-  <script src="/assets/js/i18n.js?v=6e74e473"></script>
+  <script src="/assets/js/i18n.js?v=296970a2"></script>
 
   <!-- Polices hébergées sur le site (assets/fonts) : National Park (texte, charte) · Fira Sans Light (titres, la plus proche d'Auster) · Caprasimo (accents, la plus proche de Decoy) -->
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/fira-sans-latin-3edac7.woff2" crossorigin="">
@@ -43,7 +43,7 @@
 
   <link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="/assets/img/slurp-salon-bar-640.webp 640w, /assets/img/slurp-salon-bar-960.webp 960w, /assets/img/slurp-salon-bar-1400.webp 1400w" imagesizes="(max-width: 600px) 116vw, (max-width: 900px) 92vw, 48vw">
   <link rel="stylesheet" href="/assets/vendor/lenis.css">
-  <link rel="stylesheet" href="/assets/css/style.css?v=d3b19d85">
+  <link rel="stylesheet" href="/assets/css/style.css?v=7bef002d">
 
   <script type="application/ld+json">
 {
@@ -106,15 +106,6 @@
      ],
      "opens": "09:30",
      "closes": "15:00"
-    }
-   ],
-   "specialOpeningHoursSpecification": [
-    {
-     "@type": "OpeningHoursSpecification",
-     "validFrom": "2026-12-31",
-     "validThrough": "2026-12-31",
-     "opens": "08:30",
-     "closes": "01:00"
     }
    ],
    "servesCuisine": [
@@ -224,31 +215,6 @@
      }
     }
    ]
-  },
-  {
-   "@type": "Event",
-   "@id": "https://www.slurp-versailles.com/#evenement-2026-12-31",
-   "name": "Menu du Réveillon chez Slurp",
-   "description": "Mise en bouche : Profiterole au comté, crème délicate à la truffe. Entrée : Crème de basilic, tartare de haricots rouges et tomates, feta et sésame torréfié. Plats au choix : Risotto aux petits pois et à la menthe, parmesan, oignons croustillants et œuf mollet ou Pavé de saumon, sauce champagne, légumes fondants et écrasé de pommes de terre. Dessert : Sablé cacao, poires confites, chantilly à la fève tonka et poire pochée. Pour célébrer la nouvelle année : Une coupe de champagne pour accueillir 2027.",
-   "url": "https://www.slurp-versailles.com/nouvel-an-versailles-reservation",
-   "startDate": "2026-12-31T19:00:00+01:00",
-   "endDate": "2027-01-01T01:00:00+01:00",
-   "image": "https://www.slurp-versailles.com/assets/img/og-slurp.jpg",
-   "eventStatus": "https://schema.org/EventScheduled",
-   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-   "location": {
-    "@id": "https://www.slurp-versailles.com/#restaurant"
-   },
-   "organizer": {
-    "@id": "https://www.slurp-versailles.com/#restaurant"
-   },
-   "offers": {
-    "@type": "Offer",
-    "price": "59",
-    "priceCurrency": "EUR",
-    "url": "https://www.slurp-versailles.com/nouvel-an-versailles-reservation"
-   },
-   "inLanguage": "fr"
   }
  ]
 }
@@ -332,15 +298,7 @@
   <section class="hero" aria-labelledby="hero-title">
 
     <div class="hero__text">
-      <aside class="hero-event" data-event="" data-event-fin="2026-12-31" aria-labelledby="hero-event-title" data-hero-fade="">
-        <span class="hero-event__media" aria-hidden="true"><svg><use href="#sym-emblem"></use></svg></span>
-        <div class="hero-event__body">
-          <p class="hero-event__tag">31 December 2026 · New Year's Eve</p>
-          <h2 class="hero-event__title" id="hero-event-title">New Year's Eve <em>menu</em></h2>
-          <p class="hero-event__meta">From 7pm · menu and a glass of champagne<br>€59 per person</p>
-        </div>
-        <a class="btn btn--primary magnetic btn--sm hero-event__cta" href="#reveillon" data-cursor="Menu"><span class="btn__label roll"><span data-text="See the menu">See the menu</span></span><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
-      </aside>
+      
       <p class="pill hero__eyebrow" data-hero-fade=""><span class="pill__dot"></span>Versailles · Saint-Louis district</p>
       <h1 class="hero__title" id="hero-title" data-hero-title="">Coffee, brunch <br>&amp; <em>natural</em> wines<small class="hero__where"> in Versailles</small></h1>
       <p class="hero__lead" data-hero-fade="">
@@ -399,22 +357,7 @@
     </div>
   </div>
 
-  <!-- ============ Événement à la une (voir _build/evenement.py) ============ -->
-  <section class="reveillon section" id="reveillon" data-event="" data-event-fin="2026-12-31" aria-labelledby="reveillon-title">
-    <div class="container reveillon__grid">
-      <div class="reveillon__intro">
-        <p class="eyebrow" data-reveal="">31 December 2026 · New Year's Eve</p>
-        <h2 class="title-xl" id="reveillon-title" data-split="">New Year's Eve <em>menu</em></h2>
-        <p class="reveillon__price" data-reveal=""><strong>59&nbsp;€</strong> <span class="reveillon__per">per person</span></p>
-        <p class="reveillon__when" data-reveal="">From 7pm · open until 1am</p>
-        <div data-reveal=""><a class="btn btn--primary magnetic btn--lg" href="#reserver" data-book="soir" data-cursor="Book"><span class="btn__label roll"><span data-text="Book for the 31st">Book for the 31st</span></span><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a></div>
-        <p class="reveillon__more only-fr"><a class="link-underline" href="/nouvel-an-versailles-reservation">Nouvel An à Versailles&nbsp;: menu, réservation et infos pratiques</a></p>
-      </div>
-      <ol class="reveillon__card" data-reveal="">
-        <li class="reveillon__course"><h3 class="reveillon__course-title">Amuse-bouche</h3><p class="reveillon__dish">Comté cheese profiterole, delicate truffle cream</p></li><li class="reveillon__course"><h3 class="reveillon__course-title">Starter</h3><p class="reveillon__dish">Basil cream, red kidney bean and tomato tartare, feta and toasted sesame</p></li><li class="reveillon__course"><h3 class="reveillon__course-title">Choice of main course</h3><p class="reveillon__dish">Pea and mint risotto, parmesan, crispy onions and soft-boiled egg</p><p class="reveillon__or">or</p><p class="reveillon__dish">Salmon fillet, champagne sauce, meltingly tender vegetables and crushed potatoes</p></li><li class="reveillon__course"><h3 class="reveillon__course-title">Dessert</h3><p class="reveillon__dish">Cocoa shortbread, candied pears, tonka bean whipped cream and poached pear</p></li><li class="reveillon__course"><h3 class="reveillon__course-title">To celebrate the New Year</h3><p class="reveillon__dish">A glass of champagne to welcome 2027</p></li>
-      </ol>
-    </div>
-  </section>
+  
 
   <!-- ============ Réservation ============ -->
   <section class="reserver section" id="reserver" aria-labelledby="reserver-title">
@@ -896,7 +839,6 @@
       <nav class="footer__links footer__links--pages" aria-label="Site pages">
         <a class="link-underline" href="/brunch-versailles">Brunch in Versailles</a>
         <a class="link-underline" href="/carte">Menu</a>
-        <a class="link-underline only-fr" data-event="" data-event-fin="2026-12-31" href="/nouvel-an-versailles-reservation">Nouvel An à Versailles</a>
         <a class="link-underline" href="/" hreflang="fr" lang="fr" translate="no">Français</a>
       </nav>
       <nav class="footer__links" aria-label="Legal information">
@@ -910,14 +852,14 @@
   </div>
 </footer>
 
-<script src="/assets/js/config.js?v=4e8838ba"></script>
+<script src="/assets/js/config.js?v=c7b5579e"></script>
 <script src="/assets/data/carte.js?v=db2dda8e"></script>
 <script src="/assets/js/gouttes.js?v=2944e5d6"></script>
 <script src="/assets/vendor/gsap.min.js"></script>
 <script src="/assets/vendor/ScrollTrigger.min.js"></script>
 <script src="/assets/vendor/SplitText.min.js"></script>
 <script src="/assets/vendor/lenis.min.js"></script>
-<script src="/assets/js/main.js?v=c199b855"></script>
+<script src="/assets/js/main.js?v=2343d9f1"></script>
 <script src="/assets/js/consent.js?v=4aabf979"></script>
 
 

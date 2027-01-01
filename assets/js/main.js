@@ -71,7 +71,7 @@
     if (pastMidnight(y) && mins < toMin(y.fermeture)) return y;
     return h && mins >= toMin(h.ouverture) && (pastMidnight(h) || mins < toMin(h.fermeture)) ? h : null;
   };
-  // Lignes « jeudi 31 décembre : … » pour les jours particuliers des 14 prochains jours
+  // Lignes « mercredi 14 juillet : … » pour les jours particuliers des 14 prochains jours
   const specialRows = (now, label) => Object.keys(CFG.horairesSpeciaux || {}).sort()
     .filter((k) => k >= isoDate(now) && k <= isoDate(addDays(now, 14)))
     .map((k) => {

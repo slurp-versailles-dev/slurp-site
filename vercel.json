@@ -3,7 +3,8 @@
   "cleanUrls": false,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/", "has": [{ "type": "query", "key": "lang", "value": "en" }], "destination": "/en", "permanent": true }
+    { "source": "/", "has": [{ "type": "query", "key": "lang", "value": "en" }], "destination": "/en", "permanent": true },
+    { "source": "/nouvel-an-versailles-reservation", "destination": "/", "permanent": false }
   ],
   "headers": [
     {

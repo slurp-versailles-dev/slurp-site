@@ -21,7 +21,6 @@ Ouvrez ces fichiers avec TextEdit (ou VS Code), changez le texte entre guillemet
 | `/en` | Accueil en anglais, traduit à la génération | `_build/mk_en.mjs` + `assets/i18n/en.js` |
 | `/brunch-versailles` | Page dédiée au brunch | `_build/seo_pages.py` |
 | `/carte` | Toute la carte sur une page | `_build/seo_pages.py` + `carte.js` |
-| `/nouvel-an-versailles-reservation` | Réveillon du 31 : menu et réservation Zenchef (français uniquement) | `_build/seo_pages.py` ; date, prix, menu et offre Zenchef dans `_build/evenement.py` |
 | FAQ (accueil et brunch) | Questions et réponses | `_build/faq.py` |
 
 ## Brancher Zenchef

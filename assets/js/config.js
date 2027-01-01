@@ -37,7 +37,7 @@ window.SLURP_CONFIG = {
      Une fermeture après minuit s'écrit telle quelle ("01:00"). null = fermé.
      Annoncés dans la liste des horaires 14 jours avant, puis retirés tout seuls. */
   horairesSpeciaux: {
-    "2026-12-31": { ouverture: "08:30", fermeture: "01:00" }, // Réveillon
+    // "2027-07-14": { ouverture: "10:00", fermeture: "01:00" },
   },
 
   /* Services réservables et créneaux proposés selon le jour.
